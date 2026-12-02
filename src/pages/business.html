@@ -1,0 +1,49 @@
+<div class="head">
+  {{nav}}
+  <div class="wrap">
+    <h1>for businesses</h1>
+    <p>Local spots, brands and organizations that want to welcome people new to town. Tell us a little, and we'll get back to you within a few days.</p>
+  </div>
+</div>
+
+<main id="main" class="wrap cols single">
+  <div>
+    <ul class="tiles">
+      <li><b>get featured</b>Shown first, always labeled.</li>
+      <li><b>host an event</b>A newbie* night, run or class.</li>
+      <li><b>partner with us</b>Buildings, employers, schools.</li>
+    </ul>
+
+    <!-- No backend: without JavaScript the browser hands the form to the mail app; with it,
+         business.js builds a tidy email to partners@joinnewbie.com and shows the thank-you. -->
+    <form class="form" id="biz-form" action="mailto:partners@joinnewbie.com" method="post" enctype="text/plain">
+      <div class="two">
+        <div class="field"><label for="f-name">your name</label><input type="text" id="f-name" name="name" autocomplete="name" placeholder="first and last name" required></div>
+        <div class="field"><label for="f-business">business or organization</label><input type="text" id="f-business" name="business" autocomplete="organization" placeholder="e.g. go get coffee" required></div>
+      </div>
+      <div class="two">
+        <div class="field"><label for="f-email">email</label><input type="email" id="f-email" name="email" autocomplete="email" placeholder="you@yourbusiness.com" required></div>
+        <div class="field"><label for="f-city">city</label><input type="text" id="f-city" name="city" autocomplete="address-level2" placeholder="e.g. los angeles" required></div>
+      </div>
+      <fieldset class="field">
+        <legend>what are you interested in?</legend>
+        <div class="opts">
+          <input type="checkbox" id="i-featured" name="interest" value="get featured"><label for="i-featured">get featured</label>
+          <input type="checkbox" id="i-event" name="interest" value="host an event"><label for="i-event">host an event</label>
+          <input type="checkbox" id="i-partner" name="interest" value="partner with us"><label for="i-partner">partner with us</label>
+          <input type="checkbox" id="i-else" name="interest" value="something else"><label for="i-else">something else</label>
+        </div>
+      </fieldset>
+      <div class="field"><label for="f-more">tell us more</label><textarea id="f-more" name="more" maxlength="1500" placeholder="what you do, and what you have in mind"></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="f-website">leave this empty</label><input type="text" id="f-website" name="website" tabindex="-1" autocomplete="off"></div>
+      <div><button class="btn navy" type="submit">send</button></div>
+      <p class="sm">Goes to partners@joinnewbie.com. We only use your details to reply.</p>
+    </form>
+
+    <div class="thanks" id="biz-thanks" role="status" tabindex="-1" hidden>
+      <h2>thanks! one more tap</h2>
+      <p>Your email app should open with your message to partners@joinnewbie.com. Press send there, and we'll get back to you within a few days.</p>
+      <p class="sm">Nothing opened? Email <a href="mailto:partners@joinnewbie.com">partners@joinnewbie.com</a> directly.</p>
+    </div>
+  </div>
+</main>
