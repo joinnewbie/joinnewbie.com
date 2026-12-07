@@ -1,0 +1,29 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "7HFKZB5R48.com.joinnewbie.app"
+        ],
+        "components": [
+          {
+            "/": "/e/*",
+            "comment": "a shared event: /e/?id=<id>"
+          },
+          {
+            "/": "/e",
+            "comment": "the same, without the trailing slash"
+          },
+          {
+            "/": "/c/*",
+            "comment": "a shared club: /c/?id=<id>"
+          },
+          {
+            "/": "/c",
+            "comment": "the same, without the trailing slash"
+          }
+        ]
+      }
+    ]
+  }
+}

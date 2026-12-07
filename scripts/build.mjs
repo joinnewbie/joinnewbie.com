@@ -1,6 +1,7 @@
 // Builds joinnewbie.com: plain HTML files GitHub Pages serves as they are (no Jekyll, no Actions).
 // `npm run build` writes index.html, business/, support/, privacy/, terms/, community-rules/,
-// 404.html and sitemap.xml from src/pages/*.html and content/*.md. Commit the output.
+// the share fallback pages e/ and c/, .well-known/apple-app-site-association, 404.html and
+// sitemap.xml from src/pages/*.html and content/*.md. Commit the output.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -13,7 +14,40 @@ const SITE = {
   // The App Store listing, once the app is live (https://apps.apple.com/us/app/...). Until then the
   // badge shows with "coming soon" and links nowhere.
   appStoreUrl: '',
+  // The iOS app that joinnewbie.com links open (universal links): Apple team ID and bundle id.
+  // The team is the one TestFlight builds are signed with (the app repo's eas.json, "testflight").
+  // If the app moves to another Apple team, change it here, rebuild and deploy.
+  appleAppId: '7HFKZB5R48.com.joinnewbie.app',
 };
+
+// Links shared from the app (app repo, src/lib/shareLinks.ts): /e/?id=<event> and /c/?id=<club>.
+// With the app, iPhone opens them in newbie* (the apple-app-site-association file below); without
+// it, the fallback page here. The pages show no event or club data: one static page per kind,
+// the same for every id, and its script only reads the id from the address to build the
+// "open in newbie*" link (connect-src 'none': it can't fetch anything). Showing the event's name
+// or day would need a public read of events, and side-only events must not leak.
+const SHARE_PAGES = [
+  {
+    slug: 'e',
+    app: 'events',
+    title: "you're invited · newbie*",
+    description: "Someone sent you a plan on newbie*. Open it in the app to see what it is and say you're going.",
+    h1: 'a friend sent you a plan',
+    intro: "It's on newbie*, an app for meeting people when you're new in town.",
+    store: "get newbie* to say you're going",
+    fine: "What it is, when and where, and who's going are in the app.",
+  },
+  {
+    slug: 'c',
+    app: 'clubs',
+    title: 'a club on newbie*',
+    description: 'Someone sent you a club on newbie*. Open it in the app to see it and join.',
+    h1: 'a friend sent you a club',
+    intro: "It's on newbie*, an app for meeting people when you're new in town.",
+    store: 'get newbie* to see the club and join',
+    fine: 'Its events, announcements and members are in the app.',
+  },
+];
 
 // Text pages stay marked as drafts until the lawyer signs off. Set `draft: false` per page then.
 const TEXT_PAGES = [
@@ -110,7 +144,7 @@ function footer(base) {
 </footer>`;
 }
 
-function layout({ base, path, title, description, body, scripts = [] }) {
+function layout({ base, path, title, description, body, scripts = [], noindex = false }) {
   const url = `${SITE.url}/${path}`;
   return `<!doctype html>
 <html lang="en">
@@ -121,7 +155,7 @@ function layout({ base, path, title, description, body, scripts = [] }) {
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<link rel="canonical" href="${url}">
+${noindex ? '<meta name="robots" content="noindex">\n' : ''}<link rel="canonical" href="${url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="newbie*">
 <meta property="og:title" content="${esc(title)}">
@@ -261,6 +295,48 @@ ${draftNote}${article}  </article>
   }));
 }
 
+// Share fallback pages (round T3): not in the sitemap, and not indexed.
+for (const page of SHARE_PAGES) {
+  const base = '../';
+  write(`${page.slug}/index.html`, layout({
+    base,
+    path: `${page.slug}/`,
+    title: page.title,
+    description: page.description,
+    noindex: true,
+    scripts: ['assets/open-app.js'],
+    body: `<div class="head">
+  ${nav(base)}
+  <div class="wrap">
+    <h1>${esc(page.h1)}</h1>
+    <p>${esc(page.intro)}</p>
+  </div>
+</div>
+<main id="main" class="wrap shared">
+  <p class="get">${esc(page.store)}</p>
+  ${store(base)}
+  <p class="fine">${esc(page.fine)}</p>
+  <p class="fine">already have it? <a id="open-app" data-app-route="${page.app}" href="newbie://">open in newbie*</a></p>
+</main>`,
+  }));
+}
+
+// Universal links (round T3): which paths open the app. Only the share pages; the rest of the
+// site stays in the browser. GitHub Pages serves dot folders because of .nojekyll.
+write('.well-known/apple-app-site-association', `${JSON.stringify({
+  applinks: {
+    details: [
+      {
+        appIDs: [SITE.appleAppId],
+        components: SHARE_PAGES.flatMap((p) => [
+          { '/': `/${p.slug}/*`, comment: `a shared ${p.app === 'events' ? 'event' : 'club'}: /${p.slug}/?id=<id>` },
+          { '/': `/${p.slug}`, comment: 'the same, without the trailing slash' },
+        ]),
+      },
+    ],
+  },
+}, null, 2)}\n`);
+
 // 404: GitHub Pages serves it at any depth, so it uses root paths (right on joinnewbie.com).
 write('404.html', layout({
   base: '/',
@@ -280,4 +356,4 @@ ${pages.map((p) => `  <url><loc>${SITE.url}/${p.path}</loc></url>`).join('\n')}
 </urlset>
 `);
 
-console.log(`built ${pages.length} pages + 404.html + sitemap.xml`);
+console.log(`built ${pages.length} pages + ${SHARE_PAGES.length} share pages + apple-app-site-association + 404.html + sitemap.xml`);

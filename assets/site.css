@@ -221,3 +221,10 @@ fieldset.field { border: 0; margin: 0; padding: 0; min-width: 0; }
   .prose td { border: 0; padding: 4px 14px; }
   .prose td[data-label]::before { content: attr(data-label); display: block; font-size: 13px; font-weight: 600; color: var(--muted); }
 }
+
+/* ---------- share fallback pages, /e/ and /c/ (round T3) ---------- */
+.shared { padding-top: 36px; padding-bottom: 60px; }
+.shared .get { font: 700 22px/1.25 var(--head); margin: 0 0 14px; }
+.shared .fine { font-size: 16px; color: var(--muted); margin: 18px 0 0; max-width: 560px; }
+.shared .fine + .fine { margin-top: 8px; }
+.shared .fine a { color: var(--navy); font-weight: 600; display: inline-flex; min-height: 44px; align-items: center; }
