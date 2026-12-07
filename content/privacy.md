@@ -267,11 +267,15 @@ within a side.
 - **When:** it opens a day before the event starts and closes a day after it ends, or when the
   event is canceled. Before it opens and after it closes, nobody can write in it.
 - **What:** text only, no photos. Each message is checked before it shows, like a group post
-  (see "How posts, photos and messages are checked"). We don't send notifications for new
-  messages.
+  (see "How posts, photos and messages are checked").
+- **One notification:** when a chat gets its first message, the others in it get one
+  notification ("[event] · someone said hi in the chat"), never one for every message. It
+  doesn't include the message or who wrote it. Not the person who wrote it, not across a block,
+  and not if you've muted the chat or turned "event chats" off in settings → notifications.
 - **Who can read it:** the people in it, and newbie*'s admins, as for groups (unlike private
-  messages between friends). People going on the other side can't, and people who aren't going
-  see only that there's a chat.
+  messages between friends). The chat says so, under the pinned note: "people going and newbie*
+  can read this chat". People going on the other side can't, and people who aren't going see
+  only that there's a chat.
 - **Report and block** work as in groups. If you've blocked someone, or they've blocked you,
   neither of you sees the other's messages. The host or our admins can remove a message, or
   remove or ban someone from the chat; a ban from the chat stays even if they say they're going
@@ -280,9 +284,12 @@ within a side.
 - **When you leave:** if you cancel, are taken off the event or are banned from the chat, you
   can't read it any more. What you wrote stays for the others, under your first name. If you
   say you're going again, you can read the whole chat again, unless you were banned from it.
-- **After it closes**, it stays readable for the people in it. Its messages are kept until the
-  event is deleted (which deletes the chat), or, for your own messages, until you delete your
-  account.
+- **After it closes**, it stays readable for the people in it for 30 days. Then its messages
+  are deleted, with the copies sent for the check (a message whose review you asked for waits,
+  with its copy, until the review is decided); the decision on each check stays in our
+  moderation log, without any reason that could quote it. A report keeps its own snapshot.
+  Sooner if the event is deleted (which deletes the chat), or, for your own messages, if you
+  delete your account.
 
 ## Featured places
 
@@ -382,12 +389,14 @@ rules say).
     plus a day;
   - our hosting provider's sign-in log (your email, IP address and the time of each sign-in),
     after 90 days;
-  - copies of reported photos, 180 days after the report is closed (below).
+  - copies of reported photos, 180 days after the report is closed (below);
+  - messages in an event's chat, 30 days after the chat closes (a day after the event, or when
+    it's canceled), with the copies sent for the check (one with an open review request goes
+    once the review is decided).
 
   These periods are newbie*'s defaults.
 
-  Still not deleted on a schedule: delivered messages, messages in event chats (kept until the
-  event is deleted, or your account is), notifications, past RSVPs and check-ins,
+  Still not deleted on a schedule: delivered messages, notifications, past RSVPs and check-ins,
   friend requests that were accepted, the decision on each thing you submitted, reports and
   their snapshots, and lifted restrictions. They stay until your account is deleted (reports
   and decisions about you stay longer, below).
