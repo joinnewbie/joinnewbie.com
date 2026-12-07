@@ -4,8 +4,8 @@
 
 newbie* is an iPhone app for people who are new to a city (or just looking for their people)
 to find in-person events, activities, clubs, groups and places, and to make friends there. It is
-run by [newbie LLC: exact registered name], a [state] limited liability company, [postal
-address] ("newbie*", "we", "us"). Our website is joinnewbie.com.
+run by newbie LLC, a Minnesota limited liability company, 4624 Tower St, Edina, MN [ZIP]
+("newbie*", "we", "us"). Our website is joinnewbie.com.
 
 Questions about this policy or your data: **privacy@joinnewbie.com**. Help with the app:
 support@joinnewbie.com.
@@ -32,6 +32,8 @@ support@joinnewbie.com.
 - Some places are "featured": a local business paid for them to be shown first, and they say
   so. Businesses never get your data. We don't sell your data, use advertising networks, or
   track you across other apps.
+- When you share an event or invite a friend, it goes from your own phone to whoever you
+  pick. We don't read your contacts and don't learn who you sent it to.
 - You can delete your account in the app at any time, and it's gone right away.
 
 ## What we collect, and why
@@ -48,6 +50,7 @@ support@joinnewbie.com.
 | **Photos of you** (up to 6) | Sign-up (one) and edit profile; you pick them with the iPhone's photo picker | Shown on your profile so people can recognise you. An approved photo is needed before you can post, send friend requests or messages, or start a club |
 | **Side** (the girls' side or the guys' side) | Sign-up; only we can change it later, if you ask | Decides which events, clubs and groups you see and post to, and who you can friend and message (only your own side) |
 | **City, and the month you moved there** | Sign-up (editable); you pick from a list of US cities. If yours isn't listed, you can tell us its name | To show what's on in your city, and "new to [city] since [month]" on your profile |
+| **A visit to another city** (optional) | When you tap your city on home, pick "visiting somewhere" and choose a city and dates (up to 2 weeks, starting up to 30 days ahead, one at a time) | From the moment you set it up, you can see that city's events and places, read its club pages and RSVP to its events on the visit's days; home switches to that city on the visit's first day (before it, home shows a "your trip to [city]" card). **Only you can see your visit**: not your friends, not other members, not our admins. When you RSVP to an event there, the people going and its host see "[your name] · visiting from [your city]" on who's going, for that event only. Ending a visit cancels the plans you made on it that haven't happened yet. Visits you've been on are kept for 8 days after they end, so you can't visit the same city again for 7 days; only the system reads them |
 | **Neighborhoods you pick** (up to 8, optional) | Sign-up ("which areas do you want to see first?") and settings, for cities that have a list | To show what's in those areas first. **Only you can see them**: not your friends, not other members, not our admins, and never on your profile. Cleared when you change city |
 | **Interests** (at least 3) | Sign-up (editable) | To pick events, clubs and places for you, including which featured place you see (below); shown on your profile, with the ones you share highlighted |
 | **Short bio** (optional) | Sign-up and edit profile | Shown on your profile |
@@ -74,6 +77,8 @@ support@joinnewbie.com.
 | **Events and activities you host**: title, details, time, place and address, neighborhood, cover photo, ticket link (organizers and verified clubs only), "how to find us" note, whether it's 21+, whether the exact spot shows on the map, and the map point found for the place, announcements you post on it, and the reason you give if you cancel | When you post, edit, announce on or cancel an event or activity | To publish it to the side you chose, and to tell people going when it changes |
 | **"My city isn't here" requests** | When you name a city that isn't on the list | So an admin can add it. Deleted once an admin adds the city or dismisses the request |
 | **Counts for daily limits** | Each time you post, report, add a photo, ask for a review, and similar | To enforce daily limits (for example 3 events a day), so one account can't flood the app |
+| **Events found by newbie* you go to** | When you RSVP, check in or say hi, as for any event | The same as any event (above). A found event has no member host (the admin who posted it is recorded as its host), so no member sees its guest list as a host; nothing about you goes to the original organizer or listing |
+| **Sharing an event or club, and inviting a friend** | When you tap share, "bring a friend?", or "invite a friend" (sign-up, community, settings, and empty screens) | Nothing new is stored on our servers. The app opens iPhone's share sheet with a short message you can change: for an event or club, with a joinnewbie.com link to it (the link carries the event's or club's ID, not yours); for an invite, with joinnewbie.com itself (no ID). You pick who gets it. We don't see who you send it to, or whether you send it. The phone remembers which events it showed "bring a friend?" for, so it shows once per event |
 
 ### Safety and moderation
 
@@ -103,7 +108,8 @@ support@joinnewbie.com.
   the map, only when you tap "show me" and allow it, and it's used **on your phone only**: the
   map draws the dot and centers on it, and the location is never sent to us or anyone else,
   never stored, never in analytics, and never shown to other members.
-- **Your contacts, phone number or last name.**
+- **Your contacts, phone number or last name.** Inviting a friend opens iPhone's share
+  sheet; newbie* doesn't read your contacts or learn who you invited.
 - **Payment details.** There are no payments in the app. Some events link to a ticket page run
   by someone else. Businesses pay for featured places outside the app, under a contract.
 - **Voice or video in messages.** Chats are text, photos, and links to events and places.
@@ -152,12 +158,14 @@ companies' own policies apply there.
 | **People on the other side** | Your profile only if you're going to the same event (until 30 days after it), if you host something they can see, or if they host something you're going to. In groups and clubs open to everyone, your first name and initial only: no photo, no profile, no friend request, no message |
 | **Someone you send a friend request to** | Your profile, and where you met (the event, group or club) |
 | **Hosts** | Who's going to their event and who's on its waitlist, the profiles of people going for 30 days after it, and who checked in (they can correct it for 7 days). Not your age or birthday, including for 21+ events |
+| **People going to an event you RSVP to on a visit**, and its host | That you're visiting and the city you're visiting from ("maya · visiting from LA"), next to your name on that event's who's going. Not your visit's dates, and nothing on your profile. Before your visit's first day you show only once you RSVP, and a visitor who hasn't RSVPed sees how many are going, not who |
+| **People who see an event found by newbie*** | The usual who's-going faces on your side (above). There's no member host: the admin who posted it is recorded as its host, and newbie*'s admins see who's going, as for every event |
 | **Members who haven't RSVPed** | How many people are going; on your own side, some first names and first photos (above) |
 | **The friend you message** | Your messages and photos to them, once checked. If either of you blocks the other, the chat (photos too) disappears for both. If you unfriend, it stays readable but nobody can send |
 | **Club teams** (owner, admins, editors) | The club's members (with the month each joined), its team, its banned list and invites, and the club's numbers (members, growth, going counts) |
 | **Group admins** (club owners and admins, or the host of a repeating event) | The group's members and bans; they can remove posts and members |
 | **Everyone in your city** | Places, but never who posted them |
-| **Only you** | Your birthday, email, terms record, neighborhoods, dashboard, check-ins, saved places, chats, friend list, restrictions, settings, and things you've submitted that are still being checked. People on a waitlist don't appear in who's going. You can't see anyone you've blocked or who has blocked you, or banned members |
+| **Only you** | Your birthday, email, terms record, neighborhoods, visits to other cities, dashboard, check-ins, saved places, chats, friend list, restrictions, settings, and things you've submitted that are still being checked. People on a waitlist don't appear in who's going. You can't see anyone you've blocked or who has blocked you, or banned members |
 | **Your age** | Shown as the age you turn this year, which reveals your birth year but never your birthday |
 | **Your photos** | Stored privately. The app gets a link that works for about an hour, and only when the person asking is allowed to see your profile right now (or the club page or place the photo is on, or, for a photo sent in a chat or group, the message or post it's in). Anyone who has that link can open it until it expires, and a phone that has shown your photo keeps a copy in the app's image cache |
 | **Event covers and details** | Once approved: members of the event's side (or everyone, if it's for everyone) |
@@ -227,6 +235,42 @@ information about you and don't learn who saw or opened their place. We don't re
 featured place. Businesses pay newbie* directly under a contract; nothing is sold in the app.
 This is paid placement inside newbie*, not a sale of your data.
 
+## Events found by newbie*
+
+Some events are **found by newbie***: newbie* finds them in public listings (such as a city's
+park calendar or an official event listing) and posts them, so there's something to do in
+every city. They're labeled "found by newbie*", and the event page shows where each came from,
+with "details" to the original listing. An admin posts each one by hand: they paste the
+listing's link, and our server opens **that one page** (following at most 3 redirects) to fill
+in its name, date, place and picture from the page's public details, which the admin then
+checks. Those requests come from our server and carry nothing about any member; we don't crawl
+or collect other pages. Only when the admin says the source allows it, our server also fetches
+the listing's photo and keeps a copy as the event's cover, checked like any cover; otherwise the
+app shows the interest's icon.
+
+Going to a found event works like any other event (RSVPs, who's going on your side, check-ins
+and "say hi"), except that it has no member host. Nothing about you is sent to the original
+organizer or the listing's site. Tapping "details" opens the original listing in Safari,
+outside newbie*, where that site's own policy applies.
+
+## Sharing links and joinnewbie.com
+
+**Sharing an event or a club** opens iPhone's share sheet with a short message you can change
+and a joinnewbie.com link to it (joinnewbie.com/e/?id=… for an event, /c/?id=… for a club: the
+link carries the event's or club's ID, never yours). **Inviting a friend** opens the share sheet
+with a short message you can change and joinnewbie.com itself, with no ID. You pick who gets it
+and which app sends it (Messages, for example), and it's sent from your phone, not by us. We
+don't read your contacts, and we don't learn who you sent it to or whether you sent it.
+
+When someone opens a shared link, iPhone opens it in newbie* if they have the app (iPhone checks
+joinnewbie.com's app-link file to know it may; that check isn't about anyone). If they don't,
+the link opens a page on joinnewbie.com with a way to get the app. **That page shows no event or
+club details**: no name, time, place, photo, side or who's going, and it fetches nothing. Like
+the rest of the site (see "This website" below), the host of joinnewbie.com receives the
+visitor's IP address and the address asked for, which includes the event's or club's ID.
+Messaging apps may open the link to show a preview; they see the same general page ("you're
+invited · newbie*").
+
 ## Companies that handle data for us
 
 We use these companies to run newbie*. They process data for us, under contract, and only to
@@ -240,7 +284,8 @@ provide their service.
 | **OpenAI**: the moderation model | Checks everything listed in "How posts, photos and messages are checked", and reported content again | Text (including **private messages**) and photos as links that expire after 120 seconds (the link's path contains your account ID). No names or emails |
 | **OpenAI**: a general model, as the second opinion | Reads content the first check isn't sure about, and reported content, against the community rules | The same text and photos, plus a report's reason and up to 500 characters of the reporter's words. Sent with storage off |
 | **Google** (Google Workspace) | Our email: support@joinnewbie.com, privacy@joinnewbie.com, and club ownership proof sent by email | Whatever you send us by email |
-| **Apple** | The App Store; push delivery (above); turning a host's typed place text into map coordinates, and drawing the map | Apple's own data about your App Store account (under Apple's privacy policy); the place text a host types |
+| **Apple** | The App Store; push delivery (above); turning a host's typed place text into map coordinates, and drawing the map; opening shared joinnewbie.com links in the app | Apple's own data about your App Store account (under Apple's privacy policy); the place text a host types; joinnewbie.com's app-link file (nothing about members) |
+| **GitHub** (GitHub Pages) | Hosts joinnewbie.com, including the page a shared link opens without the app | The visitor's IP address and the page they open (for a shared link, the event's or club's ID) |
 
 **Instagram (Meta).** If you prove a club is yours by messaging newbie*'s Instagram account, that message goes through Instagram, under Instagram's terms. We don't connect
 the app to Instagram.
@@ -263,6 +308,9 @@ rules say).
     reports as no longer working;
   - "my city isn't here" requests, once an admin handles them;
   - your neighborhoods, when you change city;
+  - a visit to another city, when you end it or set up another (a visit that has ended stays
+    until then, seen only by you, and does nothing); the record of a visit you went on (city
+    and dates), 8 days after it ended (it's what keeps a week between visits to one city);
   - the text of a message that was never delivered (the check stopped it or never answered, a
     report hid it, or it was withdrawn when its sender was banned), 30 days after it was
     stopped; until then only you see it;
@@ -350,6 +398,10 @@ rules say).
 - **See and change your profile**: profile → edit profile (name, photos, bio, hometown and job or
   school, interests, city, Instagram).
 - **Choose your neighborhoods**: settings → your areas, or "change" on home.
+- **Visit another city**, or end a visit: tap your city on home. Only you see your visit; people
+  going to an event you RSVP to on it see "visiting from [your city]".
+- **Share an event or club, or invite a friend**: iPhone's share sheet; you pick who gets it and
+  can change the message. It's sent from your phone.
 - **Choose who can see your profile**: settings → privacy.
 - **Choose who can send you friend requests**: settings → privacy ("people I've met" or "anyone
   on my side").
@@ -404,7 +456,8 @@ by the CPRA ("CCPA").
 | Sensitive personal information | **The contents of your private messages** (newbie* isn't the intended recipient); your account log-in (email with a one-time code) | Supabase; OpenAI (messages, for the check) |
 
 - **Sources:** you; other members (reports about you, a host correcting who came, friend
-  requests); our systems (logs, moderation results).
+  requests); our systems (logs, moderation results). (Found events come from public listings,
+  but they hold no personal information about members.)
 - **Why:** the purposes in "What we collect, and why": providing the app, safety and moderation,
   security, and improving newbie*.
 - **Sold or shared** (for cross-context behavioral advertising): **none**, in the last 12 months
@@ -455,11 +508,13 @@ effect, and update the "last updated" date above.
 
 joinnewbie.com has no accounts, cookies, analytics, ads or tracking scripts. It's hosted by
 GitHub Pages, which, like any web host, receives your IP address and the pages you request to
-serve and protect the site (GitHub's privacy statement applies to that). The business inquiry
+serve and protect the site (GitHub's privacy statement applies to that). That includes the page
+a shared newbie* link opens when the app isn't installed, whose address carries the event's or
+club's ID; that page shows no event or club details. The business inquiry
 form on joinnewbie.com/business doesn't send anything to us by itself: it opens your own email
 app with a message to partners@joinnewbie.com, and nothing is sent until you press send there.
 We only use the details in that email to reply.
 
 ## Contact
 
-[newbie LLC: exact registered name], [postal address], privacy@joinnewbie.com.
+newbie LLC, 4624 Tower St, Edina, MN [ZIP], privacy@joinnewbie.com.

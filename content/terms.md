@@ -2,8 +2,8 @@
 
 ## 1. Agreeing to these terms
 
-newbie* is an app for making friends in a new city. It's run by [newbie LLC, exact registered
-name] ("newbie*", "we", "us"). By creating an account you agree to these terms, our community
+newbie* is an app for making friends in a new city. It's run by newbie LLC, a Minnesota limited
+liability company ("newbie*", "we", "us"). By creating an account you agree to these terms, our community
 rules and our privacy policy. You agree in the app during sign-up ("I'm 18 or older and agree to
 the terms, privacy policy and community rules."), and we record which version you accepted and
 when.
@@ -48,6 +48,13 @@ account, write to support@joinnewbie.com.
 - **newbie* is for making friends.** The sides don't promise anything about who you'll meet;
   unwanted advances break the community rules (section 16).
 
+### Visiting another city
+
+You can visit another city for up to 14 days and set a visit up to 30 days ahead. While a visit
+is set up, you can see that city's events and places, read its club pages and RSVP to its
+events; posting, joining clubs and groups stay in your home city. Members going to an event see
+that you're visiting from your home city once you RSVP. Section 6 applies to every city.
+
 ## 5. Posting events and activities
 
 - **Who can post.** Any member with an approved photo of themselves can post events and
@@ -80,10 +87,34 @@ account, write to support@joinnewbie.com.
   went and send them a friend request.
 - **We are not the host.** Unless an event says it's hosted by newbie*, we don't organize,
   supervise or attend it, and we don't check venues, hosts or the people who go. A member's
-  event shows who hosts it; a club's event shows the club.
+  event shows who hosts it; a club's event shows the club; an event found by newbie* shows where
+  it came from (below).
 - **Meeting people in person is up to you.** Meet in a public place the first time, tell a
   friend where you're going, and get yourself there and back on your own. If something feels
   off, leave. If someone is in danger, call 911, then report it to us.
+- **No background checks.** We don't run criminal background checks, check identity documents
+  or verify what members tell us about themselves, apart from checking that profile photos
+  follow our rules. We can't promise that anyone is who they say they are or will behave well.
+- **Your choice, your risk.** Meeting people you don't know, going to events and visiting places
+  carry risks, including injury, illness, loss of or damage to property, and harm caused by
+  other people. You decide which events you go to, who you meet and what you do there, and you
+  accept those risks. To the fullest extent the law allows, you release newbie LLC and its
+  owners, employees and contractors from claims arising from events, activities, places, clubs
+  or meetings with other members, including events found or posted by newbie*.
+- **If you live in California:** you waive California Civil Code section 1542, which says: "A
+  general release does not extend to claims that the creditor or releasing party does not know
+  or suspect to exist in his or her favor at the time of executing the release and that, if
+  known by him or her, would have materially affected his or her settlement with the debtor or
+  released party."
+
+### Events found by newbie*
+
+Some events in newbie* are **found by newbie*** from public listings, such as a city's park
+calendar or an official event listing, so there's something to do in every city. newbie*
+doesn't organize, host, run or attend these events, and doesn't check their venues, organizers
+or the people who go. The details come from the original listing and can change or be wrong:
+check "details" (the original listing) before you go. The original organizer's own terms apply
+to the event. Everything in section 6 applies to found events too.
 
 ## 7. Events with alcohol (21+)
 
@@ -158,6 +189,15 @@ account, write to support@joinnewbie.com.
   messages. Messaging can be paused for an account while our team reviews reports about it.
 - **We may switch messaging off** for everyone for a time (for example while a safety feature
   is being fixed). Your chats stay; nobody can send until it's back.
+
+### Sharing and invites
+
+When you share an event or a club, or invite a friend to newbie*, you choose who gets the
+message and what it says. It's sent from your own phone, through iPhone's share sheet, not by
+newbie*. Only send invites to people you know, who'd want them. A shared link opens
+newbie* if your friend has it; if not, it opens a page on joinnewbie.com with a way to get the
+app. That page doesn't show the event's details, and it never shows the exact place or who is
+going.
 
 ## 12. Your profile
 
@@ -235,7 +275,7 @@ short: be kind, meet in public, and speak up. Don't use newbie* to:
   post, announcement, message, friend request or place. Tap "…" and pick a reason. Reports are
   private: the person you report isn't told who reported them. Reports about content are checked
   again automatically and may be hidden at once; reports about a person always go to a person at
-  newbie*, usually within [a day].
+  newbie*, usually within a day.
 - **You can block** anyone you've come across in newbie*. You're hidden from each other
   everywhere, right away: profiles, chats (which disappear for both of you), and each other's
   posts and names in groups. A block ends a friendship and any friend request. If you block a
@@ -294,21 +334,59 @@ change matters, we'll tell you in the app before it takes effect.
 
 ## 22. Legal terms
 
-[To be written with our lawyer:]
+**newbie* as it is.** newbie* is provided "as is" and "as available". To the fullest extent the
+law allows, newbie LLC makes no promises or warranties, express or implied, including that
+newbie* will be uninterrupted, error-free or secure; that events, places, listings or profiles
+are accurate; or about the conduct of any member, host, club, venue or organizer. Some states
+don't allow some of these exclusions, so some may not apply to you.
 
-- [Disclaimers of warranties.]
-- [Limitation of liability.]
-- [Indemnity, including for events you host and clubs you run.]
-- [Dispute resolution: arbitration or courts; if arbitration, the provider and rules, small
-  claims, opt-out, and a class-action waiver if any.]
-- [Governing law: the State of [state]. Venue: [county], [state].]
-- [Severability; entire agreement; assignment; no waiver.]
-- [Apple's minimum terms if a custom EULA: acknowledgement, scope of license, maintenance and
-  support, warranty, product claims, intellectual property claims, legal compliance, developer
-  name and address, third-party terms, third-party beneficiary. Verify against Apple's current
-  "Instructions for Minimum Terms of Developer's End-User License Agreement".]
+**Limits on our liability.** To the fullest extent the law allows, newbie LLC won't be liable
+for any indirect, incidental, special, consequential, exemplary or punitive damages, or for lost
+profits, data or goodwill, arising from newbie* or these terms, or from any event, meeting or
+conduct of any member or third party, even if we were told such damages were possible. Our total
+liability for all claims about newbie* is limited to the greater of $100 or the amount you paid
+us in the 12 months before the claim (newbie* is free, so usually $100). These limits apply to
+every legal theory. Nothing here limits liability that the law doesn't allow us to limit, such
+as for our own fraud or, where the law says so, gross negligence.
+
+**You'll cover us for what you do.** You agree to defend, cover and hold harmless newbie LLC and
+its owners, employees and contractors from claims, losses and costs (including reasonable
+lawyers' fees) arising from your content, events or activities you host, clubs you run, your
+conduct with other members, or your breaking these terms or the law.
+
+**Sorting out disagreements.** If you have a problem with newbie*, email support@joinnewbie.com
+first, and we'll try to resolve it within 30 days. If we can't, any dispute is decided by
+binding individual arbitration under the American Arbitration Association's Consumer
+Arbitration Rules, not in court, except that either of us can use small-claims court for a claim
+that qualifies. **No class actions:** claims are brought only individually, not as part of a
+class or group, and you and newbie LLC each give up a jury trial. You can opt out of arbitration
+by emailing support@joinnewbie.com within 30 days of first agreeing to these terms. A claim must
+be brought within one year after it arose, or it's barred, where the law allows that limit.
+
+**Minnesota law.** These terms are governed by the laws of the State of Minnesota and of the
+United States, without regard to conflict-of-law rules.
+
+**The rest.**
+
+- If part of these terms can't be enforced, the rest still applies.
+- These terms, the community rules and the privacy policy are the whole agreement between you
+  and us about newbie*.
+- We can transfer these terms, for example if newbie* is sold or merged. You can't transfer
+  them without our written OK.
+- If we don't enforce part of these terms right away, we haven't given it up.
+- We aren't responsible for delays or failures caused by things outside our control, like
+  outages, natural disasters or a provider's failure.
+
+**Apple.** If you got newbie* from Apple's App Store: these terms are between you and newbie LLC,
+not Apple. Apple isn't responsible for newbie* or its content, doesn't provide maintenance or
+support for it, and, to the fullest extent the law allows, has no other warranty obligation for
+it. newbie LLC, not Apple, handles any claims about newbie* (product liability, legal compliance,
+consumer protection or intellectual property). You confirm you aren't in a country under a US
+government embargo or on a US government list of prohibited or restricted parties. Apple and its
+subsidiaries are third-party beneficiaries of these terms and can enforce them against you.
+Apple's standard EULA also applies, and where the two differ about Apple, Apple's wins.
 
 ## 23. Contact
 
-[newbie LLC, exact registered name], [mailing address].
+newbie LLC, 4624 Tower St, Edina, MN [ZIP].
 Help: support@joinnewbie.com. Privacy: privacy@joinnewbie.com. Website: joinnewbie.com.
