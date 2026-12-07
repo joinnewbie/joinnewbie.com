@@ -46,8 +46,11 @@ for (const file of htmlFiles(ROOT)) {
 for (const page of ['support', 'privacy', 'terms', 'community-rules']) {
   const file = join(ROOT, page, 'index.html');
   if (!existsSync(file)) { errors.push(`${page}/index.html is missing`); continue; }
-  if (!readFileSync(file, 'utf8').includes('draft, pending legal review')) {
-    console.warn(`note: ${page} has no draft note (fine once the lawyer has signed off)`);
+  const html = readFileSync(file, 'utf8');
+  if (!html.includes('draft, pending legal review')) {
+    // A live page can't show an unfilled [blank] (Apple's reviewers read these pages).
+    const blanks = html.match(/<mark class="blank">[^<]*<\/mark>/g) || [];
+    if (blanks.length) errors.push(`${page}: no draft note, but unfilled blanks: ${blanks.join(', ')}`);
   }
 }
 for (const required of ['index.html', 'business/index.html', '404.html', 'robots.txt', 'sitemap.xml', '.nojekyll']) {

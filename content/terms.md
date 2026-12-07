@@ -388,5 +388,5 @@ Apple's standard EULA also applies, and where the two differ about Apple, Apple'
 
 ## 23. Contact
 
-newbie LLC, 4624 Tower St, Edina, MN.
+newbie LLC, 18202 Minnetonka Boulevard, Deephaven, MN 55391.
 Help: support@joinnewbie.com. Privacy: privacy@joinnewbie.com. Website: joinnewbie.com.
