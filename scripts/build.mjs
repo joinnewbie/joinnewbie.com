@@ -58,7 +58,7 @@ const TEXT_PAGES = [
     intro: "Questions, problems, or something that doesn't feel right: tell us. A real person reads every email.",
     description: 'Help with newbie*: answers to common questions, and how to reach a real person.',
     sos: true,
-    draft: true,
+    draft: false,
   },
   {
     slug: 'privacy',
@@ -66,7 +66,7 @@ const TEXT_PAGES = [
     h1: 'privacy',
     intro: 'What we collect, why, and what we never do. The short version first.',
     description: 'The newbie* privacy policy: what we collect, why, and what we never do.',
-    draft: true,
+    draft: false,
   },
   {
     slug: 'terms',
@@ -74,7 +74,7 @@ const TEXT_PAGES = [
     h1: 'terms of use',
     intro: 'The agreement between you and newbie* when you use the app.',
     description: 'The newbie* terms of use.',
-    draft: true,
+    draft: false,
   },
   {
     slug: 'community-rules',
@@ -82,7 +82,7 @@ const TEXT_PAGES = [
     h1: 'community rules',
     intro: "How we look out for each other. Everyone agrees to these when they join newbie*.",
     description: 'The newbie* community rules: be kind, meet in public, speak up.',
-    draft: true,
+    draft: false,
   },
 ];
 

@@ -1,10 +1,10 @@
-**Effective date:** [date]  ·  **Last updated:** [date]
+**Effective date:** December 7, 2026  ·  **Last updated:** December 7, 2026
 
 ## Who we are
 
 newbie* is an iPhone app for people who are new to a city (or just looking for their people)
 to find in-person events, activities, clubs, groups and places, and to make friends there. It is
-run by newbie LLC, a Minnesota limited liability company, 4624 Tower St, Edina, MN [ZIP]
+run by newbie LLC, a Minnesota limited liability company, 4624 Tower St, Edina, MN
 ("newbie*", "we", "us"). Our website is joinnewbie.com.
 
 Questions about this policy or your data: **privacy@joinnewbie.com**. Help with the app:
@@ -577,4 +577,4 @@ We only use the details in that email to reply.
 
 ## Contact
 
-newbie LLC, 4624 Tower St, Edina, MN [ZIP], privacy@joinnewbie.com.
+newbie LLC, 4624 Tower St, Edina, MN, privacy@joinnewbie.com.

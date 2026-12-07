@@ -1,4 +1,4 @@
-**Last updated:** [date]
+**Last updated:** December 7, 2026
 
 ## contact us
 
