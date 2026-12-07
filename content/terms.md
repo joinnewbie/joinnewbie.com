@@ -1,4 +1,4 @@
-**Effective date:** [date]  ·  **Last updated:** [date]
+**Effective date:** December 7, 2026  ·  **Last updated:** December 7, 2026
 
 ## 1. Agreeing to these terms
 
@@ -388,5 +388,5 @@ Apple's standard EULA also applies, and where the two differ about Apple, Apple'
 
 ## 23. Contact
 
-newbie LLC, 4624 Tower St, Edina, MN [ZIP].
+newbie LLC, 4624 Tower St, Edina, MN.
 Help: support@joinnewbie.com. Privacy: privacy@joinnewbie.com. Website: joinnewbie.com.
