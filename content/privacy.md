@@ -27,6 +27,9 @@ support@joinnewbie.com.
 - Messages are only between friends on the same side: text, photos, and events or places you
   share. Each one, photos included, is checked by an automatic service before it arrives. Nobody
   at newbie* reads your messages or sees the photos in them unless one is reported.
+- Before an event, the people going on your side (and the host) can chat in its event chat.
+  It's text only, open from a day before to a day after, and our admins can read it, as they
+  can groups.
 - We check events, clubs, posts, places, bios, Instagram handles, photos and messages before
   other members see them, and anyone can report or block.
 - Some places are "featured": a local business paid for them to be shown first, and they say
@@ -161,6 +164,7 @@ companies' own policies apply there.
 | **People going to an event you RSVP to on a visit**, and its host | That you're visiting and the city you're visiting from ("maya · visiting from LA"), next to your name on that event's who's going. Not your visit's dates, and nothing on your profile. Before your visit's first day you show only once you RSVP, and a visitor who hasn't RSVPed sees how many are going, not who |
 | **People who see an event found by newbie*** | The usual who's-going faces on your side (above). There's no member host: the admin who posted it is recorded as its host, and newbie*'s admins see who's going, as for every event |
 | **Members who haven't RSVPed** | How many people are going; on your own side, some first names and first photos (above) |
+| **People going to an event on your side, and its host** | Your messages in its event chat, under your first name, and your messages stay there for them after you leave it (below) |
 | **The friend you message** | Your messages and photos to them, once checked. If either of you blocks the other, the chat (photos too) disappears for both. If you unfriend, it stays readable but nobody can send |
 | **Club teams** (owner, admins, editors) | The club's members (with the month each joined), its team, its banned list and invites, and the club's numbers (members, growth, going counts) |
 | **Group admins** (club owners and admins, or the host of a repeating event) | The group's members and bans; they can remove posts and members |
@@ -171,7 +175,7 @@ companies' own policies apply there.
 | **Event covers and details** | Once approved: members of the event's side (or everyone, if it's for everyone) |
 | **The "how to find us" note** | The host, admins, and people going (not the waitlist). Never copied into notifications |
 | **Reports** | You (your own) and our admins. The person you report is never told who reported them |
-| **newbie* admins** (the people newbie* appoints) | All profiles, including banned ones; every event, club, group and place, including ones waiting for review; who posted each place; every RSVP and waitlist; every "how to find us" note; all reports and their snapshots; posts and photos waiting for review; everyone's moderation history and the reasons admins recorded; limits on accounts; "my city isn't here" requests. photos in groups (like group posts); **not** your messages or the photos in them (unless one is reported: then the admin sees that message's snapshot, and the photo), your birthday, your email in the app, or your neighborhoods |
+| **newbie* admins** (the people newbie* appoints) | All profiles, including banned ones; every event, club, group and place, including ones waiting for review; who posted each place; every RSVP and waitlist; every "how to find us" note; all reports and their snapshots; posts and photos waiting for review; everyone's moderation history and the reasons admins recorded; limits on accounts; "my city isn't here" requests. photos in groups (like group posts); every event chat (below); **not** your messages or the photos in them (unless one is reported: then the admin sees that message's snapshot, and the photo), your birthday, your email in the app, or your neighborhoods |
 
 Your side isn't written on your profile, but members can infer it from the events, clubs and
 groups you're in.
@@ -181,7 +185,7 @@ groups you're in.
 Before other members see these, they're sent to an automatic moderation service (OpenAI's
 moderation model): a new or edited event or activity (its text and cover photo), a "how to find
 us" note, a host's announcement on an event, your bio (and hometown and job or school), each profile photo, your Instagram handle, a club page (its text, logo and banner), a
-club announcement, a group post, a place (its text and photo), every message, and every photo
+club announcement, a group post, a message in an event's chat, a place (its text and photo), every message, and every photo
 sent in a chat or a group. Your name and email aren't sent. Photos are sent as a link that
 expires after two minutes; the link's address includes your account ID.
 
@@ -224,6 +228,35 @@ cancelling an event. Members can report either. The check also doesn't look for 
 or spam.
 
 **Club ownership proof is checked by a person**, not by software (above).
+
+## Chat before an event
+
+Every one-time event has a **"chat with people going"**, one for each side, so messages stay
+within a side.
+
+- **Who's in it:** the people going on that side, and the host, in their own side's chat only.
+  An event found by newbie* has no host in its chats. You're in it by saying you're
+  going (not from the waitlist); there's no other way in. If we change your side, you move to
+  your new side's chat.
+- **When:** it opens a day before the event starts and closes a day after it ends, or when the
+  event is canceled. Before it opens and after it closes, nobody can write in it.
+- **What:** text only, no photos. Each message is checked before it shows, like a group post
+  (see "How posts, photos and messages are checked"). We don't send notifications for new
+  messages.
+- **Who can read it:** the people in it, and newbie*'s admins, as for groups (unlike private
+  messages between friends). People going on the other side can't, and people who aren't going
+  see only that there's a chat.
+- **Report and block** work as in groups. If you've blocked someone, or they've blocked you,
+  neither of you sees the other's messages. The host or our admins can remove a message, or
+  remove or ban someone from the chat; a ban from the chat stays even if they say they're going
+  again. A ban from newbie* takes you out of every chat and withdraws your messages still
+  waiting for the check.
+- **When you leave:** if you cancel, are taken off the event or are banned from the chat, you
+  can't read it any more. What you wrote stays for the others, under your first name. If you
+  say you're going again, you can read the whole chat again, unless you were banned from it.
+- **After it closes**, it stays readable for the people in it. Its messages are kept until the
+  event is deleted (which deletes the chat), or, for your own messages, until you delete your
+  account.
 
 ## Featured places
 
@@ -327,7 +360,8 @@ rules say).
 
   These periods are newbie*'s defaults.
 
-  Still not deleted on a schedule: delivered messages, notifications, past RSVPs and check-ins,
+  Still not deleted on a schedule: delivered messages, messages in event chats (kept until the
+  event is deleted, or your account is), notifications, past RSVPs and check-ins,
   friend requests that were accepted, the decision on each thing you submitted, reports and
   their snapshots, and lifted restrictions. They stay until your account is deleted (reports
   and decisions about you stay longer, below).
@@ -337,7 +371,7 @@ rules say).
   your dashboard, the events you host (upcoming ones are cancelled first, and everyone going gets
   a notice), your repeating events and their groups, your friendships and friend requests (both
   ways), **your chats, including the other person's messages and photos in them** (there's
-  nobody left to talk to), your group memberships and the posts and photos you wrote in groups, places you saved, places
+  nobody left to talk to), your group memberships and the posts and photos you wrote in groups and your messages in event chats, places you saved, places
   you posted that never went live, notifications, push tokens, blocks, reports you filed, reviews
   you asked for, limits on your account, and everything you submitted for checking (a log of the
   decisions stays, without any reason that could quote what you wrote; below). Every file you
@@ -417,6 +451,7 @@ rules say).
 - **Unfriend or block someone**: from the "…" on their profile, a chat, a group post, an
   announcement or a friend request. They aren't told.
 - **Leave a group or a club** any time.
+- **Leave an event's chat** by cancelling your RSVP (what you wrote stays for the others).
 - **Unsend a message** you sent: hold it, then "unsend".
 - **Report something**: tap "…" on any profile, event, update, club, group, post, announcement,
   message or place.
