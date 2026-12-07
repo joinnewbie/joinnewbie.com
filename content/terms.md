@@ -193,8 +193,8 @@ to the event. Everything in section 6 applies to found events too.
 ### Sharing and invites
 
 When you share an event or a club, or invite a friend to newbie*, you choose who gets the
-message and what it says. It's sent from your own phone (iPhone's share sheet or your messages
-app), not by newbie*. Only send invites to people you know, who'd want them. A shared link opens
+message and what it says. It's sent from your own phone, through iPhone's share sheet, not by
+newbie*. Only send invites to people you know, who'd want them. A shared link opens
 newbie* if your friend has it; if not, it opens a page on joinnewbie.com with a way to get the
 app. That page doesn't show the event's details, and it never shows the exact place or who is
 going.

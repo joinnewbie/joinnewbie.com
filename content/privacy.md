@@ -50,7 +50,7 @@ support@joinnewbie.com.
 | **Photos of you** (up to 6) | Sign-up (one) and edit profile; you pick them with the iPhone's photo picker | Shown on your profile so people can recognise you. An approved photo is needed before you can post, send friend requests or messages, or start a club |
 | **Side** (the girls' side or the guys' side) | Sign-up; only we can change it later, if you ask | Decides which events, clubs and groups you see and post to, and who you can friend and message (only your own side) |
 | **City, and the month you moved there** | Sign-up (editable); you pick from a list of US cities. If yours isn't listed, you can tell us its name | To show what's on in your city, and "new to [city] since [month]" on your profile |
-| **A visit to another city** (optional) | When you tap your city on home, pick "visiting somewhere" and choose a city and dates (up to 2 weeks, starting up to 30 days ahead, one at a time) | From the moment you set it up, you can see that city's events and places, read its club pages and RSVP to its events on the visit's days; home switches to that city on the visit's first day. **Only you can see your visit**: not your friends, not other members, not our admins. When you RSVP to an event there, the people going and its host see "[your name] · visiting from [your city]" on who's going, for that event only. Ending a visit cancels the plans you made on it that haven't happened yet. Visits you've been on are kept for 8 days after they end, so you can't visit the same city again for 7 days; only the system reads them |
+| **A visit to another city** (optional) | When you tap your city on home, pick "visiting somewhere" and choose a city and dates (up to 2 weeks, starting up to 30 days ahead, one at a time) | From the moment you set it up, you can see that city's events and places, read its club pages and RSVP to its events on the visit's days; home switches to that city on the visit's first day (before it, home shows a "your trip to [city]" card). **Only you can see your visit**: not your friends, not other members, not our admins. When you RSVP to an event there, the people going and its host see "[your name] · visiting from [your city]" on who's going, for that event only. Ending a visit cancels the plans you made on it that haven't happened yet. Visits you've been on are kept for 8 days after they end, so you can't visit the same city again for 7 days; only the system reads them |
 | **Neighborhoods you pick** (up to 8, optional) | Sign-up ("which areas do you want to see first?") and settings, for cities that have a list | To show what's in those areas first. **Only you can see them**: not your friends, not other members, not our admins, and never on your profile. Cleared when you change city |
 | **Interests** (at least 3) | Sign-up (editable) | To pick events, clubs and places for you, including which featured place you see (below); shown on your profile, with the ones you share highlighted |
 | **Short bio** (optional) | Sign-up and edit profile | Shown on your profile |
@@ -77,8 +77,8 @@ support@joinnewbie.com.
 | **Events and activities you host**: title, details, time, place and address, neighborhood, cover photo, ticket link (organizers and verified clubs only), "how to find us" note, whether it's 21+, whether the exact spot shows on the map, and the map point found for the place, announcements you post on it, and the reason you give if you cancel | When you post, edit, announce on or cancel an event or activity | To publish it to the side you chose, and to tell people going when it changes |
 | **"My city isn't here" requests** | When you name a city that isn't on the list | So an admin can add it. Deleted once an admin adds the city or dismisses the request |
 | **Counts for daily limits** | Each time you post, report, add a photo, ask for a review, and similar | To enforce daily limits (for example 3 events a day), so one account can't flood the app |
-| **Events found by newbie* you go to** | When you RSVP, check in or say hi, as for any event | The same as any event (above). A found event has no member host, so no member sees its guest list as a host; nothing about you goes to the original organizer or listing |
-| **Sharing an event or club, and inviting a friend** | When you tap share, "bring a friend?", or "invite a friend" (sign-up, community, settings) | Nothing new is stored. The app opens iPhone's share sheet or your messages app with a joinnewbie.com link (it carries the event's or club's ID, not yours) or the invite message; you pick who gets it and can change the words. We don't see who you send it to, or whether you send it |
+| **Events found by newbie* you go to** | When you RSVP, check in or say hi, as for any event | The same as any event (above). A found event has no member host (the admin who posted it is recorded as its host), so no member sees its guest list as a host; nothing about you goes to the original organizer or listing |
+| **Sharing an event or club, and inviting a friend** | When you tap share, "bring a friend?", or "invite a friend" (sign-up, community, settings, and empty screens) | Nothing new is stored on our servers. The app opens iPhone's share sheet with a short message you can change: for an event or club, with a joinnewbie.com link to it (the link carries the event's or club's ID, not yours); for an invite, with joinnewbie.com itself (no ID). You pick who gets it. We don't see who you send it to, or whether you send it. The phone remembers which events it showed "bring a friend?" for, so it shows once per event |
 
 ### Safety and moderation
 
@@ -108,8 +108,8 @@ support@joinnewbie.com.
   the map, only when you tap "show me" and allow it, and it's used **on your phone only**: the
   map draws the dot and centers on it, and the location is never sent to us or anyone else,
   never stored, never in analytics, and never shown to other members.
-- **Your contacts, phone number or last name.** Inviting a friend opens your phone's own
-  messages app or share sheet; newbie* doesn't read your contacts or learn who you invited.
+- **Your contacts, phone number or last name.** Inviting a friend opens iPhone's share
+  sheet; newbie* doesn't read your contacts or learn who you invited.
 - **Payment details.** There are no payments in the app. Some events link to a ticket page run
   by someone else. Businesses pay for featured places outside the app, under a contract.
 - **Voice or video in messages.** Chats are text, photos, and links to events and places.
@@ -159,7 +159,7 @@ companies' own policies apply there.
 | **Someone you send a friend request to** | Your profile, and where you met (the event, group or club) |
 | **Hosts** | Who's going to their event and who's on its waitlist, the profiles of people going for 30 days after it, and who checked in (they can correct it for 7 days). Not your age or birthday, including for 21+ events |
 | **People going to an event you RSVP to on a visit**, and its host | That you're visiting and the city you're visiting from ("maya · visiting from LA"), next to your name on that event's who's going. Not your visit's dates, and nothing on your profile. Before your visit's first day you show only once you RSVP, and a visitor who hasn't RSVPed sees how many are going, not who |
-| **People who see an event found by newbie*** | The usual who's-going faces on your side (above). There's no member host; newbie*'s admins see who's going, as for every event |
+| **People who see an event found by newbie*** | The usual who's-going faces on your side (above). There's no member host: the admin who posted it is recorded as its host, and newbie*'s admins see who's going, as for every event |
 | **Members who haven't RSVPed** | How many people are going; on your own side, some first names and first photos (above) |
 | **The friend you message** | Your messages and photos to them, once checked. If either of you blocks the other, the chat (photos too) disappears for both. If you unfriend, it stays readable but nobody can send |
 | **Club teams** (owner, admins, editors) | The club's members (with the month each joined), its team, its banned list and invites, and the club's numbers (members, growth, going counts) |
@@ -241,11 +241,12 @@ Some events are **found by newbie***: newbie* finds them in public listings (suc
 park calendar or an official event listing) and posts them, so there's something to do in
 every city. They're labeled "found by newbie*", and the event page shows where each came from,
 with "details" to the original listing. An admin posts each one by hand: they paste the
-listing's link, and our server opens **that one page** to fill in its name, date and picture
-from the page's public details, which the admin then checks. That request comes from our
-server and carries nothing about any member; we don't crawl or collect other pages. A found
-event's photo is the listing's own only where the source allows it; otherwise the app shows an
-icon.
+listing's link, and our server opens **that one page** (following at most 3 redirects) to fill
+in its name, date, place and picture from the page's public details, which the admin then
+checks. Those requests come from our server and carry nothing about any member; we don't crawl
+or collect other pages. Only when the admin says the source allows it, our server also fetches
+the listing's photo and keeps a copy as the event's cover, checked like any cover; otherwise the
+app shows the interest's icon.
 
 Going to a found event works like any other event (RSVPs, who's going on your side, check-ins
 and "say hi"), except that it has no member host. Nothing about you is sent to the original
@@ -254,19 +255,21 @@ outside newbie*, where that site's own policy applies.
 
 ## Sharing links and joinnewbie.com
 
-**Sharing an event or a club** opens iPhone's share sheet with a joinnewbie.com link to it (the
-link carries the event's or club's ID, never yours) and a short message you can change ("come
-to this with me?"). **Inviting a friend** opens your messages app with our suggested message and
-a link to joinnewbie.com. You pick who gets it, and it's sent from your phone, not by us. We
+**Sharing an event or a club** opens iPhone's share sheet with a short message you can change
+and a joinnewbie.com link to it (joinnewbie.com/e/?id=… for an event, /c/?id=… for a club: the
+link carries the event's or club's ID, never yours). **Inviting a friend** opens the share sheet
+with a short message you can change and joinnewbie.com itself, with no ID. You pick who gets it
+and which app sends it (Messages, for example), and it's sent from your phone, not by us. We
 don't read your contacts, and we don't learn who you sent it to or whether you sent it.
 
 When someone opens a shared link, iPhone opens it in newbie* if they have the app (iPhone checks
 joinnewbie.com's app-link file to know it may; that check isn't about anyone). If they don't,
 the link opens a page on joinnewbie.com with a way to get the app. **That page shows no event or
-club details**: no name, time, place, photo, side or who's going. Like the rest of the site
-(see "This website" below), the host of joinnewbie.com receives the visitor's IP address and the
-page asked for, which includes the event's or club's ID. Messaging apps may open the link to
-show a preview; they see the same page.
+club details**: no name, time, place, photo, side or who's going, and it fetches nothing. Like
+the rest of the site (see "This website" below), the host of joinnewbie.com receives the
+visitor's IP address and the address asked for, which includes the event's or club's ID.
+Messaging apps may open the link to show a preview; they see the same general page ("you're
+invited · newbie*").
 
 ## Companies that handle data for us
 
@@ -397,8 +400,8 @@ rules say).
 - **Choose your neighborhoods**: settings → your areas, or "change" on home.
 - **Visit another city**, or end a visit: tap your city on home. Only you see your visit; people
   going to an event you RSVP to on it see "visiting from [your city]".
-- **Share an event or club, or invite a friend**: you pick who gets it and can change the
-  message. It's sent from your phone.
+- **Share an event or club, or invite a friend**: iPhone's share sheet; you pick who gets it and
+  can change the message. It's sent from your phone.
 - **Choose who can see your profile**: settings → privacy.
 - **Choose who can send you friend requests**: settings → privacy ("people I've met" or "anyone
   on my side").
