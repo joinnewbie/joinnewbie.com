@@ -59,5 +59,9 @@ Set `appStoreUrl` in `scripts/build.mjs` to the listing's URL. The badge becomes
 - Headings use the system's SF Pro Rounded (`ui-rounded`) and fall back to Nunito, served from
   `assets/fonts/` (SIL Open Font License, `assets/fonts/OFL-Nunito.txt`).
 - The logo images come from the app repo's `design/brand/`.
+- `assets/img/email-logo.png` is the app's sign-in email logo (the app repo's
+  `design/brand/email-logo.png`, made by `scripts/render-logo.py`): cream "Newbie" and the coral
+  star on navy, 480 × 142, shown 160 wide. The app repo's `supabase/templates/sign-in-code.html`
+  loads it from `https://joinnewbie.com/assets/img/email-logo.png`, so keep that path.
 - The App Store badge is Apple's official artwork, unaltered, used under Apple's marketing
   guidelines.
