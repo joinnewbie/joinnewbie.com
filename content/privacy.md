@@ -123,6 +123,31 @@ support@joinnewbie.com.
   and we don't track you across other companies' apps or websites.
 - **Marketing email.** We don't send any.
 
+### Permissions on your phone
+
+- **Photos:** the iPhone's photo picker, which shares only the photos you choose. The app doesn't
+  ask for access to your library. Photos (for your profile, events, places, clubs, and chats
+  and groups) are resized and re-saved on your phone before upload, which drops location data
+  stored in the photo.
+- **Notifications:** asked near the end of sign-up. Everything also shows inside the app (the
+  bell, the counts on the community tab), so newbie* works with notifications off.
+- **Calendar:** only if you tap "add to calendar". The app opens iOS's own add-event sheet, filled
+  in with that event. newbie* doesn't read your calendar.
+- **Location:** asked only when you tap "show me" on explore's map, "while using the app" only
+  (never in the background). The iPhone's question says "Shows where you are on the map. Your
+  location stays on your phone." If you say no, the map stays on your neighborhoods with one
+  line pointing to Settings, and we don't ask again. It's used on your phone only (above).
+
+What stays on your phone: your sign-in session, unfinished drafts (sign-up answers, an event
+you're writing), the events "bring a friend?" has already shown for, and an image cache of photos
+you've seen. Signing out wipes the session, drafts and cache. A few small notes about the app
+itself stay after signing out, on the phone only and never sent to us: your light or dark
+choice; whether you've hidden "your first week" and which of its items it has already shown
+ticked; and when the phone last showed Apple's rating prompt (or you last reported, blocked or
+canceled a plan, so it doesn't ask right after). "Your first week" works out its items from what
+newbie* already knows (your RSVPs, events you host, friends and friend requests); it stores
+nothing new on our servers.
+
 ## The map, and where things are
 
 The app shows events and places on a map in explore, with a list underneath. The map starts on
@@ -235,7 +260,7 @@ Every one-time event has a **"chat with people going"**, one for each side, so m
 within a side.
 
 - **Who's in it:** the people going on that side, and the host, in their own side's chat only.
-  An event found by newbie* has no host in its chats. You're in it by saying you're
+  A found event's chat is just the people going. You're in it by saying you're
   going (not from the waitlist); there's no other way in. If we change your side, you move to
   your new side's chat.
 - **When:** it opens a day before the event starts and closes a day after it ends, or when the
