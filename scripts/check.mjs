@@ -1,6 +1,7 @@
 // Checks the built site: no third-party scripts, fonts or trackers; every local link and image
 // resolves; the legal pages carry the draft note until the lawyer signs off; Apple's required
-// pages exist. Run after `npm run build`.
+// pages exist; the share pages and the apple-app-site-association file are right (round T3). Run
+// after `npm run build`.
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -30,7 +31,8 @@ for (const file of htmlFiles(ROOT)) {
     else if (/^(https?:)?\/\//.test(src[1])) errors.push(`${rel}: third-party script ${src[1]}`);
   }
   for (const [, attr, url] of html.matchAll(/\b(href|src)="([^"]+)"/g)) {
-    if (/^(https?:|mailto:|#)/.test(url)) {
+    // newbie:// opens the app ("open in newbie*" on the share pages).
+    if (/^(https?:|mailto:|#|newbie:\/\/)/.test(url)) {
       if (attr === 'src' && /^https?:/.test(url)) errors.push(`${rel}: remote ${attr} ${url}`);
       continue;
     }
@@ -50,6 +52,34 @@ for (const page of ['support', 'privacy', 'terms', 'community-rules']) {
 }
 for (const required of ['index.html', 'business/index.html', '404.html', 'robots.txt', 'sitemap.xml', '.nojekyll']) {
   if (!existsSync(join(ROOT, required))) errors.push(`${required} is missing`);
+}
+
+// Universal links (round T3): the file Apple reads, with the app and only the share paths.
+const AASA = '.well-known/apple-app-site-association';
+if (!existsSync(join(ROOT, AASA))) {
+  errors.push(`${AASA} is missing`);
+} else {
+  try {
+    const details = JSON.parse(readFileSync(join(ROOT, AASA), 'utf8')).applinks?.details ?? [];
+    const ids = details.flatMap((d) => d.appIDs ?? []);
+    const paths = details.flatMap((d) => (d.components ?? []).map((c) => c['/']));
+    if (!ids.includes('7HFKZB5R48.com.joinnewbie.app')) errors.push(`${AASA}: no appID for com.joinnewbie.app`);
+    for (const p of ['/e/*', '/c/*']) if (!paths.includes(p)) errors.push(`${AASA}: no ${p}`);
+    for (const p of paths) if (!/^\/[ec](\/\*)?$/.test(p)) errors.push(`${AASA}: ${p} would open the app for more than a shared link`);
+  } catch (error) {
+    errors.push(`${AASA}: not valid JSON (${error.message})`);
+  }
+}
+
+// The share pages: no event or club data (round T3), nothing fetched, kept out of search.
+for (const page of ['e', 'c']) {
+  const file = join(ROOT, page, 'index.html');
+  if (!existsSync(file)) { errors.push(`${page}/index.html is missing`); continue; }
+  const html = readFileSync(file, 'utf8');
+  if (!html.includes('connect-src \'none\'')) errors.push(`${page}/index.html: may fetch data (connect-src)`);
+  if (!html.includes('name="robots" content="noindex"')) errors.push(`${page}/index.html: not marked noindex`);
+  if (!html.includes('id="open-app"')) errors.push(`${page}/index.html: no "open in newbie*" link`);
+  if (readFileSync(join(ROOT, 'sitemap.xml'), 'utf8').includes(`/${page}/<`)) errors.push(`sitemap.xml lists /${page}/`);
 }
 
 if (errors.length) {
