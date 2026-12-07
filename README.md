@@ -12,7 +12,7 @@ The newbie\* website: a static site for GitHub Pages, built from the approved de
 | `/terms/` | Terms of use |
 | `/community-rules/` | Community rules |
 
-The four text pages show **"draft, pending legal review"** until the lawyer signs off.
+The four text pages went live without the "draft, pending legal review" label on 2026-12-07 (#5). A page can be marked as a draft again with `draft: true` in `scripts/build.mjs`.
 
 ## Rules
 

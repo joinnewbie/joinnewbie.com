@@ -33,9 +33,9 @@ const SHARE_PAGES = [
     title: "you're invited · newbie*",
     description: "Someone sent you a plan on newbie*. Open it in the app to see what it is and say you're going.",
     h1: 'a friend sent you a plan',
-    intro: "It's on newbie*, an app for meeting people when you're new in town.",
-    store: "get newbie* to say you're going",
-    fine: "What it is, when and where, and who's going are in the app.",
+    intro: "newbie* is for meeting people when you're new in town.",
+    store: 'get newbie*',
+    fine: 'see the plan in the app',
   },
   {
     slug: 'c',
@@ -43,9 +43,9 @@ const SHARE_PAGES = [
     title: 'a club on newbie*',
     description: 'Someone sent you a club on newbie*. Open it in the app to see it and join.',
     h1: 'a friend sent you a club',
-    intro: "It's on newbie*, an app for meeting people when you're new in town.",
-    store: 'get newbie* to see the club and join',
-    fine: 'Its events, announcements and members are in the app.',
+    intro: "newbie* is for meeting people when you're new in town.",
+    store: 'get newbie*',
+    fine: 'see the club in the app',
   },
 ];
 
@@ -87,7 +87,7 @@ const TEXT_PAGES = [
 ];
 
 // Placeholders that are part of the wording ("hi [first name]"), not blanks for the lawyer.
-const PLACEHOLDERS = new Set(['city', 'first name', 'club', 'event', 'month', 'your club', 'name']);
+const PLACEHOLDERS = new Set(['city', 'first name', 'club', 'event', 'month', 'your club', 'name', 'your city', 'your name']);
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const read = (p) => readFileSync(join(ROOT, p), 'utf8');
@@ -316,7 +316,7 @@ for (const page of SHARE_PAGES) {
   <p class="get">${esc(page.store)}</p>
   ${store(base)}
   <p class="fine">${esc(page.fine)}</p>
-  <p class="fine">already have it? <a id="open-app" data-app-route="${page.app}" href="newbie://">open in newbie*</a></p>
+  <p class="fine"><a id="open-app" data-app-route="${page.app}" href="newbie://">open in newbie*</a></p>
 </main>`,
   }));
 }

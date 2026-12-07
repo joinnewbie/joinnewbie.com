@@ -21,7 +21,7 @@ app and you're in. It's the same for signing up and signing back in.
 
 ### i didn't get my code {#no-code}
 
-- Check your spam or junk folder. The email comes from newbie\* [sender address].
+- Check your spam or junk folder. The email comes from newbie\*, from an address ending in @joinnewbie.com.
 - Make sure the email address is spelled right. If it isn't, tap "use a different email".
 - Codes expire after 10 minutes. Tap "resend code" for a new one (it opens 60 seconds after the
   last one).
@@ -312,7 +312,8 @@ since they belong to your old city.
 ### can i change my email?
 
 Not in the app yet. Email [support@joinnewbie.com](mailto:support@joinnewbie.com) from your
-current email [whether support can change it, and how we confirm it's you].
+current email and tell us the new one. We'll write to both addresses to check it's you, then
+change it for you.
 
 ### how do i delete my account? {#delete-account}
 
@@ -331,8 +332,8 @@ blocks and the reports you sent.
   upcoming events are canceled. To choose who takes over, hand the club to an admin first.
 - **Places you posted** that are live stay up. They never showed your name.
 - **Announcements you sent** for a club stay as the club's.
-- Reports other members sent, and our records of moderation decisions, are kept for safety
-  [how long]. Anything in those records that could quote what you wrote is removed when
+- Reports other members sent, and our records of moderation decisions, are kept for safety,
+  with no fixed end date (copies of reported photos go 180 days after the report is closed). Anything in those records that could quote what you wrote is removed when
   your account is deleted.
 - You can sign up again with the same email, as a new account, unless the account was banned.
   A ban stays with the email even after the account is deleted (see "my account is suspended"
@@ -344,7 +345,7 @@ If your account is suspended, you can still sign in and tap "delete account" on 
 account is suspended" screen. Otherwise, or if you'd rather, email
 [privacy@joinnewbie.com](mailto:privacy@joinnewbie.com) from the email address you signed up
 with, and ask us to delete your account. We'll confirm it's you and delete it within
-[how many days].
+30 days.
 
 ### my account is suspended. what now? {#suspended}
 
@@ -353,7 +354,8 @@ You can't use newbie\* while it's suspended, but you can still sign in to that s
 
 - **Think it's a mistake?** Tap "email us" or write to
   [support@joinnewbie.com](mailto:support@joinnewbie.com) from your account's email and tell us
-  what happened. A person will look at it [how long an appeal takes, and who decides]. If
+  what happened. A person at newbie\* (not the automatic check) will look at it and answer by email
+  within 7 days. If
   we lift the ban, you can use your account again (events that were canceled stay canceled).
 - **Want to delete your account?** Tap "delete account" on that screen. It's the same as
   deleting from settings, and it happens right away.

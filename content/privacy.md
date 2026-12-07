@@ -4,7 +4,7 @@
 
 newbie* is an iPhone app for people who are new to a city (or just looking for their people)
 to find in-person events, activities, clubs, groups and places, and to make friends there. It is
-run by newbie LLC, a Minnesota limited liability company, 4624 Tower St, Edina, MN
+run by newbie LLC, a Minnesota limited liability company, 18202 Minnetonka Boulevard, Deephaven, MN 55391
 ("newbie*", "we", "us"). Our website is joinnewbie.com.
 
 Questions about this policy or your data: **privacy@joinnewbie.com**. Help with the app:
@@ -73,7 +73,7 @@ support@joinnewbie.com.
 | **Messages** (text, photos, and events or places you share) | When you send one to a friend | To deliver it to your friend. Each message is checked before it arrives (below). We also keep when you last read each chat and whether you muted it. Sharing an event or place sends a link to it (your friend sees it only if they can see the event or place) |
 | **Photos you send in chats and groups** | When you pick one with the "+" in a chat or group (from your photo library; up to 20 a day) | To show it to your friend, or to members of the group on your side, once the automatic check passes it. It's resized and re-saved on your phone first, which drops location data stored in the photo. We keep its size and which message or group post it belongs to |
 | **Clubs you start, run or join** | When you start a club (name, about, category, who it's for, neighborhood, logo, banner, Instagram, website), join or leave one, or are invited to its team | To show the club page, its events and announcements, and its members |
-| **Proof that a club is yours** | When you start a club, by the method you pick: a message from the club's Instagram account to newbie*'s Instagram, or an email from an address at the club's website domain | So a person at newbie* can check the club is really yours before it goes live. We keep which method you used, the Instagram handle or email address it came from, who checked it, when, and the answer [confirm what's stored]. The message itself stays in newbie*'s Instagram inbox or email inbox |
+| **Proof that a club is yours** | When you start a club, by the method you pick: a message from the club's Instagram account to newbie*'s Instagram, or an email from an address at the club's website domain | So a person at newbie* can check the club is really yours before it goes live. We keep which method you used, the Instagram handle or email address it came from, who checked it, when, and the answer (approved or not, with the reason), plus the short code we ask you to include and any note you add (up to 500 characters). These are deleted if the club is deleted. The message itself stays in newbie*'s Instagram inbox or email inbox |
 | **Groups and group posts** | When you join or leave a group (a club's, or a repeating event's: RSVPing offers "join the group", already ticked), post in it, or read it | To show posts to the group's members, unread dots, and who's in it |
 | **Places you post** (name, category, neighborhood, address, a photo, a description, website, Instagram) | When you post or edit a place | To show the place to everyone in your city, labeled "added by a member". **Your name isn't shown on places you post**; newbie* admins can see who posted each one |
 | **Places you save or have been to** | When you tap "want to try" or "been here" | To keep your lists and count places on your dashboard |
@@ -220,7 +220,8 @@ expires after two minutes; the link's address includes your account ID.
 - If the check passes it clearly, it's published (a message is delivered, usually within a
   second or two).
 - If the check isn't sure, a **second automatic opinion** reads it against the community rules
-  and says allow, remove or unsure. [Whether the second opinion is on at launch.] While it's
+  and says allow, remove or unsure. The second opinion is off for now; we'll update this policy
+  before we turn it on. While it's
   off, and whenever the second opinion is also unsure, a post or photo goes to a newbie* admin,
   and **a message is delivered** (it's between two friends, and report is one tap away). **A
   photo in a chat isn't**: it's delivered only if the check or the second opinion clearly allows
@@ -337,7 +338,7 @@ provide their service.
 | Provider | What they do for us | What they receive |
 |---|---|---|
 | **Supabase** | Database, sign-in, photo storage, live chat updates and server functions | Everything listed above, plus technical logs. Live chat updates carry only ids, never message text. Stored in the United States (AWS us-east-2, Ohio) |
-| **[Resend: confirm]** (the sign-in email service) | Sends the sign-in code email, on Supabase's behalf | Your email address and the code email |
+| **Resend** (the sign-in email service) | Sends the sign-in code email, on Supabase's behalf | Your email address and the code email |
 | **Expo** (Expo Push Service) and **Apple** (Apple Push Notification service) | Deliver notifications to your phone | Your push token and the notification's text, for example an event's title and "starts in 2 hours", "[first name] sent you a message" (never the message), "[first name] wants to be friends", "[club]: new announcement" (never the text), or a badge's name. Getting a token sends your phone's Apple push token to Expo |
 | **OpenAI**: the moderation model | Checks everything listed in "How posts, photos and messages are checked", and reported content again | Text (including **private messages**) and photos as links that expire after 120 seconds (the link's path contains your account ID). No names or emails |
 | **OpenAI**: a general model, as the second opinion | Reads content the first check isn't sure about, and reported content, against the community rules | The same text and photos, plus a report's reason and up to 500 characters of the reporter's words. Sent with storage off |
@@ -427,8 +428,8 @@ rules say).
     email itself; see "Banned accounts");
   - our hosting provider's sign-in log (email address, IP address, time) for up to 90 days after
     each sign-in, then it's deleted;
-  - anything in our hosting provider's backups and logs until those expire [backup period: N
-    days; log period: N days].
+  - anything in our hosting provider's backups and logs until those expire (backups after up to 7
+    days, logs after up to 7 days).
 
 - **Banned accounts.** A ban cancels the upcoming events the member hosts (people going get the
   usual notice, without saying why), takes them off their RSVPs, hands their clubs to the next
@@ -492,9 +493,9 @@ Depending on where you live, you may have the right to know what personal inform
 about you and get a copy, to correct it, to delete it, and to opt out of its sale, sharing or use
 for targeted advertising or profiling (we don't do these). We won't treat you differently for
 using these rights. Email privacy@joinnewbie.com from the address on your account; we'll confirm
-it's you by [sending a code to that address] and answer within [45 days]. You can ask someone to
-act for you with your written permission. If we turn down your request, you can [appeal by
-replying to our answer].
+it's you by writing back to that address and answer within 45 days. You can ask someone to
+act for you with your written permission. If we turn down your request, you can appeal by
+replying to our answer.
 
 ### California residents
 
@@ -556,8 +557,8 @@ of storing data is perfectly secure.
 
 ## Where we operate
 
-newbie* is available in the United States [confirm App Store availability] and stores data in
-the United States (Supabase, AWS us-east-2 [verify]; OpenAI and Expo process data in [verify]).
+newbie* is available on the App Store in the United States only, and stores data in the United
+States (Supabase, AWS us-east-2, Ohio). OpenAI and Expo also process data in the United States.
 
 ## Changes to this policy
 
@@ -577,4 +578,4 @@ We only use the details in that email to reply.
 
 ## Contact
 
-newbie LLC, 4624 Tower St, Edina, MN, privacy@joinnewbie.com.
+newbie LLC, 18202 Minnetonka Boulevard, Deephaven, MN 55391, privacy@joinnewbie.com.
