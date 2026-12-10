@@ -20,6 +20,18 @@ const SITE = {
   appleAppId: '7HFKZB5R48.com.joinnewbie.app',
 };
 
+// What a texted https://joinnewbie.com shows (the app's "invite a friend"): Lucy's navy envelope
+// (the app repo's design/mockups/envelope.html, "B, classier, no words"). Home page only: event
+// and club links keep their own preview, and so does every other page. Messages and WhatsApp keep
+// a picture by its address, so a new one needs a new file name (og-invite-v2.png).
+const INVITE_PREVIEW = {
+  title: "you're invited to newbie*",
+  image: `${SITE.url}/assets/img/og-invite-v1.png`,
+  width: 1200,
+  height: 630,
+  alt: 'a navy envelope with the newbie* logo and a coral seal',
+};
+
 // Links shared from the app (app repo, src/lib/shareLinks.ts): /e/?id=<event> and /c/?id=<club>.
 // With the app, iPhone opens them in newbie* (the apple-app-site-association file below); without
 // it, the fallback page here. The pages show no event or club data: one static page per kind,
@@ -144,8 +156,20 @@ function footer(base) {
 </footer>`;
 }
 
-function layout({ base, path, title, description, body, scripts = [], noindex = false }) {
+function layout({ base, path, title, description, body, scripts = [], noindex = false, preview = null }) {
   const url = `${SITE.url}/${path}`;
+  const previewTags = preview
+    ? `
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="${preview.width}">
+<meta property="og:image:height" content="${preview.height}">
+<meta property="og:image:alt" content="${esc(preview.alt)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(preview.title)}">
+<meta name="twitter:description" content="${esc(description)}">
+<meta name="twitter:image" content="${preview.image}">
+<meta name="twitter:image:alt" content="${esc(preview.alt)}">`
+    : '';
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -158,10 +182,10 @@ function layout({ base, path, title, description, body, scripts = [], noindex = 
 ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<link rel="canonical" href="${url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="newbie*">
-<meta property="og:title" content="${esc(title)}">
+<meta property="og:title" content="${esc(preview?.title ?? title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${SITE.url}/assets/img/og.png">
+<meta property="og:image" content="${preview?.image ?? `${SITE.url}/assets/img/og.png`}">${previewTags}
 <meta name="theme-color" content="#E2F1FF">
 <link rel="icon" type="image/png" href="${base}assets/img/favicon.png">
 <link rel="apple-touch-icon" href="${base}assets/img/apple-touch-icon.png">
@@ -245,6 +269,7 @@ write('index.html', layout({
   title: 'newbie* · you won\'t be "new" for long',
   description: 'Find your people, plans and places in a new city. Events, clubs and spots near you, picked from what you love.',
   body: fill(read('src/pages/home.html'), { nav: nav(''), store: store(''), base: '' }),
+  preview: INVITE_PREVIEW,
 }));
 
 // Business inquiries
