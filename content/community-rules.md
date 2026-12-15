@@ -1,8 +1,8 @@
-**Last updated:** December 7, 2026
+**Last updated:** December 14, 2026
 
 ## the short version
 
-newbie* is for making friends in a new city. it works because everyone looks out for each other.
+newbie* is for making friends in your city. it works because everyone looks out for each other.
 
 - **be kind.** no harassment, no hate, no pressure.
 - **meet in public.** first meetups happen in public places.
@@ -19,7 +19,7 @@ If someone is in danger, call 911.
 
 ## be kind
 
-- Treat people the way you'd want to be treated at your first event in a new city.
+- Treat people the way you'd want to be treated at your first event.
 - No harassment, bullying, threats or hate of any kind, including about race, ethnicity,
   religion, gender, gender identity, sexual orientation, disability, age or where someone is
   from.

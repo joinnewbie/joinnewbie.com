@@ -1,8 +1,8 @@
-**Effective date:** December 7, 2026  ·  **Last updated:** December 7, 2026
+**Effective date:** December 14, 2026  ·  **Last updated:** December 14, 2026
 
 ## 1. Agreeing to these terms
 
-newbie* is an app for making friends in a new city. It's run by newbie LLC, a Minnesota limited
+newbie* is an app for making friends in your city. It's run by newbie LLC, a Minnesota limited
 liability company ("newbie*", "we", "us"). By creating an account you agree to these terms, our community
 rules and our privacy policy. You agree in the app during sign-up ("I'm 18 or older and agree to
 the terms, privacy policy and community rules."), and we record which version you accepted and
@@ -270,6 +270,8 @@ short: be kind, meet in public, and speak up. Don't use newbie* to:
 - get around our safety features with scripts, automation or other accounts.
 
 ## 17. Reporting, blocking and enforcement
+
+We have no tolerance for objectionable content or abusive people. If you post something hateful, sexual, threatening or illegal, or mistreat anyone here, we take it down and can ban you, usually within a day.
 
 - **You can report** anything in the app: a profile, event, activity, update, photo, club, group,
   post, announcement, message, friend request or place. Tap "…" and pick a reason. Reports are
