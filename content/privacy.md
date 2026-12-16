@@ -625,7 +625,7 @@ of storing data is perfectly secure.
 ## Where we operate
 
 newbie* is available on the App Store in the United States only, and stores data in the United
-States (Supabase, AWS us-east-2, Ohio). OpenAI and Expo also process data in the United States.
+States (Supabase, AWS us-east-2, Ohio). OpenAI, Expo, Sentry and PostHog also process data in the United States.
 
 ## Changes to this policy
 
