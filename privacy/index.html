@@ -65,7 +65,7 @@
     </ul>
   </nav>
   <article class="prose">
-<p><strong>Effective date:</strong> December 7, 2026  ·  <strong>Last updated:</strong> December 7, 2026</p>
+<p><strong>Effective date:</strong> December 15, 2026  ·  <strong>Last updated:</strong> December 15, 2026</p>
 <h2 id="who-we-are">Who we are</h2>
 <p>newbie* is an iPhone app for people who are new to a city (or just looking for their people)
 to find in-person events, activities, clubs, groups and places, and to make friends there. It is
@@ -101,6 +101,9 @@ track you across other apps.</li>
 <li>When you share an event or invite a friend, it goes from your own phone to whoever you
 pick. We don&#39;t read your contacts and don&#39;t learn who you sent it to.</li>
 <li>You can delete your account in the app at any time, and it&#39;s gone right away.</li>
+<li>When the app crashes, it sends us a report about what went wrong (not what you wrote), and it
+counts which features get used (like &quot;RSVPed&quot; or &quot;opened an event&quot;, never which event or who).
+Both use your account ID, never your name or email, and only once you&#39;ve agreed to the terms.</li>
 </ul>
 <h2 id="what-we-collect-and-why">What we collect, and why</h2>
 <h3 id="your-account-and-profile">Your account and profile</h3>
@@ -167,8 +170,11 @@ pick. We don&#39;t read your contacts and don&#39;t learn who you sent it to.</l
 <tr><td data-label="What"><strong>Push token</strong></td><td data-label="When we get it">When you allow notifications. The phone gets it from Apple and Expo</td><td data-label="Why">To deliver the notifications you&#39;ve switched on</td></tr>
 <tr><td data-label="What"><strong>Notifications we&#39;ve sent you</strong></td><td data-label="When we get it">When something happens you asked to hear about</td><td data-label="Why">Shown in the app&#39;s bell, so you see them even with push off</td></tr>
 <tr><td data-label="What"><strong>Technical logs</strong></td><td data-label="When we get it">Every request to our servers</td><td data-label="Why">Our hosting provider keeps logs (such as IP address, time and the request made) to run and secure the service</td></tr>
+<tr><td data-label="What"><strong>Crash reports</strong>: what went wrong (the error&#39;s type and a cleaned-up message), where in the app&#39;s code, which screen (its kind, such as &quot;an event&quot;, never which one), the app version, phone model and iOS version, with your account ID once you&#39;ve agreed to the terms</td><td data-label="When we get it">When the app crashes or something fails</td><td data-label="Why">To find and fix bugs</td></tr>
+<tr><td data-label="What"><strong>How you use the app</strong>: actions such as RSVPing, filing a report, posting, changing a setting, and which kinds of screens you open, with your account ID</td><td data-label="When we get it">From the moment you agree to the terms (never before)</td><td data-label="Why">To understand which features work and whether people come back</td></tr>
 </tbody>
 </table>
+<p>See &quot;Crash reports and app stats&quot; below for exactly what is and isn&#39;t sent.</p>
 <h3 id="what-we-dont-collect">What we don&#39;t collect</h3>
 <ul>
 <li><strong>Your location.</strong> We don&#39;t collect it: no GPS on our servers, no distances, nothing sorted by
@@ -189,6 +195,43 @@ connect to Instagram or read anything from it.</li>
 and we don&#39;t track you across other companies&#39; apps or websites.</li>
 <li><strong>Marketing email.</strong> We don&#39;t send any.</li>
 </ul>
+<h3 id="crash-reports-and-app-stats">Crash reports and app stats</h3>
+<p>The app sends crash reports to Sentry and app stats to PostHog, starting with its next version;
+earlier versions send neither.</p>
+<p><strong>Who it&#39;s about.</strong> Your account ID, and only once you&#39;ve agreed to the terms (the end of
+sign-up). Before that, the app sends no app stats at all, and a crash report says only
+&quot;anonymous&quot;. When you sign out or delete your account, the app forgets the ID and starts a new,
+unlinked one for whoever signs in next.</p>
+<p><strong>Crash reports (Sentry)</strong> contain: the error&#39;s type and its message with anything that could be
+personal taken out (email addresses, @handles, phone numbers, IDs, codes and long numbers, links&#39;
+details, anything in quotes of any kind; a database error is only its code), the lines of
+newbie*&#39;s code it happened in, the kind of screen (for example &quot;an event&quot;, never which event),
+where in the app (a code name such as &quot;saveDraft&quot;), the app version, phone model, iOS version,
+and whether the app was in a test build.</p>
+<p><strong>App stats (PostHog)</strong> contain: the name of an action from a fixed list (for example
+&quot;event_rsvp&quot;, &quot;report_filed&quot;, &quot;club_joined&quot;), a few yes/no or category details fixed for each
+action (for example a report&#39;s reason, or whether a club is for everyone; never your side), the
+kind of screen opened, the app version, phone model and iOS version, and a random ID for the app
+on your phone, linked to your account ID.</p>
+<p><strong>Never sent to either:</strong> your email, name, birthday, side, photos, bio or other profile text,
+messages, posts, announcements, what you search for, your city, neighborhoods or location, which
+event, club, person or place it was, what you typed into any form, web addresses with their
+details, or anything a server sent back. Also off: screen recording or screenshots, a record of
+your taps, the app&#39;s network requests, performance tracing, your phone&#39;s name, language or time
+zone, and turning your IP address into a place.</p>
+<p><strong>IP address.</strong> Your phone&#39;s internet address reaches Sentry and PostHog with each report, as it
+does with any connection. Both are set not to store it, and the app turns off PostHog&#39;s lookup
+of a place from it.</p>
+<p><strong>How long they keep it:</strong> Sentry keeps crash reports for 30 days, and PostHog keeps app stats
+for 1 year, both in the United States. Deleting your account stops anything new being sent;
+what&#39;s already there stays until those periods end, under your old account ID, which no longer
+matches any account.</p>
+<p><strong>Only crashes in the app&#39;s JavaScript are reported.</strong> Sentry&#39;s iOS part can&#39;t run our scrubber,
+so it sends nothing of its own: no reports of crashes in Apple&#39;s or native code, no app-hang or
+&quot;killed by iOS&quot; reports, and no usage sessions. It only adds the phone model and iOS version to
+the app&#39;s own reports. No device identifier goes to Sentry: the report&#39;s user is your account ID
+or &quot;anonymous&quot;, never an ID for your phone, and the per-device app code Sentry&#39;s iOS part makes
+is taken out.</p>
 <h3 id="permissions-on-your-phone">Permissions on your phone</h3>
 <ul>
 <li><strong>Photos:</strong> the iPhone&#39;s photo picker, which shares only the photos you choose. The app doesn&#39;t
@@ -396,6 +439,8 @@ provide their service.</p>
 <tr><td data-label="Provider"><strong>Google</strong> (Google Workspace)</td><td data-label="What they do for us">Our email: <a href="mailto:support@joinnewbie.com">support@joinnewbie.com</a>, <a href="mailto:privacy@joinnewbie.com">privacy@joinnewbie.com</a>, and club ownership proof sent by email</td><td data-label="What they receive">Whatever you send us by email</td></tr>
 <tr><td data-label="Provider"><strong>Apple</strong></td><td data-label="What they do for us">The App Store; push delivery (above); turning a host&#39;s typed place text into map coordinates, and drawing the map; opening shared joinnewbie.com links in the app</td><td data-label="What they receive">Apple&#39;s own data about your App Store account (under Apple&#39;s privacy policy); the place text a host types; joinnewbie.com&#39;s app-link file (nothing about members)</td></tr>
 <tr><td data-label="Provider"><strong>GitHub</strong> (GitHub Pages)</td><td data-label="What they do for us">Hosts joinnewbie.com, including the page a shared link opens without the app</td><td data-label="What they receive">The visitor&#39;s IP address and the page they open (for a shared link, the event&#39;s or club&#39;s ID)</td></tr>
+<tr><td data-label="Provider"><strong>Sentry</strong> (Functional Software, Inc.)</td><td data-label="What they do for us">Crash and error reports</td><td data-label="What they receive">Crash reports as described in &quot;Crash reports and app stats&quot;: cleaned-up error, code location, kind of screen, app version, phone model, iOS version, your account ID (after the terms). Stored in the United States, kept 30 days</td></tr>
+<tr><td data-label="Provider"><strong>PostHog</strong> (PostHog, Inc.)</td><td data-label="What they do for us">App stats</td><td data-label="What they receive">Actions from a fixed list, kinds of screens, app version, phone model, iOS version, a random ID for the app on your phone, your account ID (after the terms); never content. Stored in the United States, kept 1 year</td></tr>
 </tbody>
 </table>
 <p><strong>Instagram (Meta).</strong> If you prove a club is yours by messaging newbie*&#39;s Instagram account, that message goes through Instagram, under Instagram&#39;s terms. We don&#39;t connect
@@ -484,6 +529,9 @@ These keep your old account ID, which no longer matches any account;</li>
 email itself; see &quot;Banned accounts&quot;);</li>
 <li>our hosting provider&#39;s sign-in log (email address, IP address, time) for up to 90 days after
 each sign-in, then it&#39;s deleted;</li>
+<li>crash reports and app stats the app already sent: crash reports, 30 days (Sentry); app
+stats, 1 year (PostHog). They keep your old account ID, which no longer matches any
+account, and nothing new is sent once the account is deleted;</li>
 <li>anything in our hosting provider&#39;s backups and logs until those expire (backups after up to 7
 days, logs after up to 7 days).</li>
 </ul>
@@ -561,10 +609,10 @@ by the CPRA (&quot;CCPA&quot;).</p>
 <table>
 <thead><tr><th scope="col">CCPA category</th><th scope="col">What in newbie*</th><th scope="col">Disclosed for a business purpose to</th></tr></thead>
 <tbody>
-<tr><td data-label="CCPA category">Identifiers</td><td data-label="What in newbie*">Email address, account ID, push token, IP address (in hosting logs)</td><td data-label="Disclosed for a business purpose to">Supabase; the sign-in email service; Expo and Apple (push token); OpenAI (account ID inside photo links)</td></tr>
+<tr><td data-label="CCPA category">Identifiers</td><td data-label="What in newbie*">Email address, account ID, push token, IP address (in hosting logs), a random ID for the app on your phone (app stats)</td><td data-label="Disclosed for a business purpose to">Supabase; the sign-in email service; Expo and Apple (push token); OpenAI (account ID inside photo links); Sentry (account ID); PostHog (account ID and the app&#39;s random ID)</td></tr>
 <tr><td data-label="CCPA category">Personal information in Cal. Civ. Code 1798.80(e)</td><td data-label="What in newbie*">Name, email, job or school</td><td data-label="Disclosed for a business purpose to">Supabase; the sign-in email service</td></tr>
 <tr><td data-label="CCPA category">Characteristics of protected classifications</td><td data-label="What in newbie*">Age (from your birthday); your side (girls&#39; or guys&#39;), which may relate to sex or gender</td><td data-label="Disclosed for a business purpose to">Supabase</td></tr>
-<tr><td data-label="CCPA category">Internet or other electronic network activity</td><td data-label="What in newbie*">What you do in the app: RSVPs, check-ins, joins, saves, profiles opened, reads, mutes</td><td data-label="Disclosed for a business purpose to">Supabase</td></tr>
+<tr><td data-label="CCPA category">Internet or other electronic network activity</td><td data-label="What in newbie*">What you do in the app: RSVPs, check-ins, joins, saves, profiles opened, reads, mutes; crash reports and app stats</td><td data-label="Disclosed for a business purpose to">Supabase; Sentry and PostHog</td></tr>
 <tr><td data-label="CCPA category">Geolocation data</td><td data-label="What in newbie*"><strong>None precise.</strong> Your city and the neighborhoods you pick (not &quot;precise geolocation&quot;)</td><td data-label="Disclosed for a business purpose to">Supabase</td></tr>
 <tr><td data-label="CCPA category">Audio, electronic, visual or similar</td><td data-label="What in newbie*">Photos you upload</td><td data-label="Disclosed for a business purpose to">Supabase; OpenAI</td></tr>
 <tr><td data-label="CCPA category">Professional or employment-related</td><td data-label="What in newbie*">Job, if you add it</td><td data-label="Disclosed for a business purpose to">Supabase; OpenAI (checked like the bio)</td></tr>

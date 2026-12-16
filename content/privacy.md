@@ -1,4 +1,4 @@
-**Effective date:** December 7, 2026  ·  **Last updated:** December 7, 2026
+**Effective date:** December 15, 2026  ·  **Last updated:** December 15, 2026
 
 ## Who we are
 
@@ -38,6 +38,9 @@ support@joinnewbie.com.
 - When you share an event or invite a friend, it goes from your own phone to whoever you
   pick. We don't read your contacts and don't learn who you sent it to.
 - You can delete your account in the app at any time, and it's gone right away.
+- When the app crashes, it sends us a report about what went wrong (not what you wrote), and it
+  counts which features get used (like "RSVPed" or "opened an event", never which event or who).
+  Both use your account ID, never your name or email, and only once you've agreed to the terms.
 
 ## What we collect, and why
 
@@ -102,6 +105,10 @@ support@joinnewbie.com.
 | **Push token** | When you allow notifications. The phone gets it from Apple and Expo | To deliver the notifications you've switched on |
 | **Notifications we've sent you** | When something happens you asked to hear about | Shown in the app's bell, so you see them even with push off |
 | **Technical logs** | Every request to our servers | Our hosting provider keeps logs (such as IP address, time and the request made) to run and secure the service |
+| **Crash reports**: what went wrong (the error's type and a cleaned-up message), where in the app's code, which screen (its kind, such as "an event", never which one), the app version, phone model and iOS version, with your account ID once you've agreed to the terms | When the app crashes or something fails | To find and fix bugs |
+| **How you use the app**: actions such as RSVPing, filing a report, posting, changing a setting, and which kinds of screens you open, with your account ID | From the moment you agree to the terms (never before) | To understand which features work and whether people come back |
+
+See "Crash reports and app stats" below for exactly what is and isn't sent.
 
 ### What we don't collect
 
@@ -122,6 +129,52 @@ support@joinnewbie.com.
 - **Advertising identifiers.** We don't use the advertising ID, any advertising network or SDK,
   and we don't track you across other companies' apps or websites.
 - **Marketing email.** We don't send any.
+
+### Crash reports and app stats
+
+The app sends crash reports to Sentry and app stats to PostHog, starting with its next version;
+earlier versions send neither.
+
+**Who it's about.** Your account ID, and only once you've agreed to the terms (the end of
+sign-up). Before that, the app sends no app stats at all, and a crash report says only
+"anonymous". When you sign out or delete your account, the app forgets the ID and starts a new,
+unlinked one for whoever signs in next.
+
+**Crash reports (Sentry)** contain: the error's type and its message with anything that could be
+personal taken out (email addresses, @handles, phone numbers, IDs, codes and long numbers, links'
+details, anything in quotes of any kind; a database error is only its code), the lines of
+newbie*'s code it happened in, the kind of screen (for example "an event", never which event),
+where in the app (a code name such as "saveDraft"), the app version, phone model, iOS version,
+and whether the app was in a test build.
+
+**App stats (PostHog)** contain: the name of an action from a fixed list (for example
+"event_rsvp", "report_filed", "club_joined"), a few yes/no or category details fixed for each
+action (for example a report's reason, or whether a club is for everyone; never your side), the
+kind of screen opened, the app version, phone model and iOS version, and a random ID for the app
+on your phone, linked to your account ID.
+
+**Never sent to either:** your email, name, birthday, side, photos, bio or other profile text,
+messages, posts, announcements, what you search for, your city, neighborhoods or location, which
+event, club, person or place it was, what you typed into any form, web addresses with their
+details, or anything a server sent back. Also off: screen recording or screenshots, a record of
+your taps, the app's network requests, performance tracing, your phone's name, language or time
+zone, and turning your IP address into a place.
+
+**IP address.** Your phone's internet address reaches Sentry and PostHog with each report, as it
+does with any connection. Both are set not to store it, and the app turns off PostHog's lookup
+of a place from it.
+
+**How long they keep it:** Sentry keeps crash reports for 30 days, and PostHog keeps app stats
+for 1 year, both in the United States. Deleting your account stops anything new being sent;
+what's already there stays until those periods end, under your old account ID, which no longer
+matches any account.
+
+**Only crashes in the app's JavaScript are reported.** Sentry's iOS part can't run our scrubber,
+so it sends nothing of its own: no reports of crashes in Apple's or native code, no app-hang or
+"killed by iOS" reports, and no usage sessions. It only adds the phone model and iOS version to
+the app's own reports. No device identifier goes to Sentry: the report's user is your account ID
+or "anonymous", never an ID for your phone, and the per-device app code Sentry's iOS part makes
+is taken out.
 
 ### Permissions on your phone
 
@@ -352,6 +405,8 @@ provide their service.
 | **Google** (Google Workspace) | Our email: support@joinnewbie.com, privacy@joinnewbie.com, and club ownership proof sent by email | Whatever you send us by email |
 | **Apple** | The App Store; push delivery (above); turning a host's typed place text into map coordinates, and drawing the map; opening shared joinnewbie.com links in the app | Apple's own data about your App Store account (under Apple's privacy policy); the place text a host types; joinnewbie.com's app-link file (nothing about members) |
 | **GitHub** (GitHub Pages) | Hosts joinnewbie.com, including the page a shared link opens without the app | The visitor's IP address and the page they open (for a shared link, the event's or club's ID) |
+| **Sentry** (Functional Software, Inc.) | Crash and error reports | Crash reports as described in "Crash reports and app stats": cleaned-up error, code location, kind of screen, app version, phone model, iOS version, your account ID (after the terms). Stored in the United States, kept 30 days |
+| **PostHog** (PostHog, Inc.) | App stats | Actions from a fixed list, kinds of screens, app version, phone model, iOS version, a random ID for the app on your phone, your account ID (after the terms); never content. Stored in the United States, kept 1 year |
 
 **Instagram (Meta).** If you prove a club is yours by messaging newbie*'s Instagram account, that message goes through Instagram, under Instagram's terms. We don't connect
 the app to Instagram.
@@ -437,6 +492,9 @@ rules say).
     email itself; see "Banned accounts");
   - our hosting provider's sign-in log (email address, IP address, time) for up to 90 days after
     each sign-in, then it's deleted;
+  - crash reports and app stats the app already sent: crash reports, 30 days (Sentry); app
+    stats, 1 year (PostHog). They keep your old account ID, which no longer matches any
+    account, and nothing new is sent once the account is deleted;
   - anything in our hosting provider's backups and logs until those expire (backups after up to 7
     days, logs after up to 7 days).
 
@@ -515,10 +573,10 @@ by the CPRA ("CCPA").
 
 | CCPA category | What in newbie* | Disclosed for a business purpose to |
 |---|---|---|
-| Identifiers | Email address, account ID, push token, IP address (in hosting logs) | Supabase; the sign-in email service; Expo and Apple (push token); OpenAI (account ID inside photo links) |
+| Identifiers | Email address, account ID, push token, IP address (in hosting logs), a random ID for the app on your phone (app stats) | Supabase; the sign-in email service; Expo and Apple (push token); OpenAI (account ID inside photo links); Sentry (account ID); PostHog (account ID and the app's random ID) |
 | Personal information in Cal. Civ. Code 1798.80(e) | Name, email, job or school | Supabase; the sign-in email service |
 | Characteristics of protected classifications | Age (from your birthday); your side (girls' or guys'), which may relate to sex or gender | Supabase |
-| Internet or other electronic network activity | What you do in the app: RSVPs, check-ins, joins, saves, profiles opened, reads, mutes | Supabase |
+| Internet or other electronic network activity | What you do in the app: RSVPs, check-ins, joins, saves, profiles opened, reads, mutes; crash reports and app stats | Supabase; Sentry and PostHog |
 | Geolocation data | **None precise.** Your city and the neighborhoods you pick (not "precise geolocation") | Supabase |
 | Audio, electronic, visual or similar | Photos you upload | Supabase; OpenAI |
 | Professional or employment-related | Job, if you add it | Supabase; OpenAI (checked like the bio) |

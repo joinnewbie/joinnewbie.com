@@ -24,7 +24,9 @@ const TRACKERS = /google-analytics|googletagmanager|gtag\(|plausible|posthog|sen
 for (const file of htmlFiles(ROOT)) {
   const rel = relative(ROOT, file);
   const html = readFileSync(file, 'utf8');
-  if (TRACKERS.test(html)) errors.push(`${rel}: mentions a tracker or third-party font host`);
+  // Markup only (tags, <script> and <style>): the privacy page names Sentry and PostHog in its text.
+  const markup = html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>|<[^>]*>|[^<]+/g, (m) => (m.startsWith('<') ? m : ''));
+  if (TRACKERS.test(markup)) errors.push(`${rel}: mentions a tracker or third-party font host`);
   for (const [, tag] of html.matchAll(/<script\b([^>]*)>/g)) {
     const src = tag.match(/src="([^"]+)"/);
     if (!src) errors.push(`${rel}: inline <script> (use a file in assets/)`);
