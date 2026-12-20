@@ -64,6 +64,11 @@ a { color: inherit; }
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 26px; border-radius: 999px; font: 600 17px var(--text); text-decoration: none; border: 0; cursor: pointer; }
 .btn.navy { background: var(--navy); color: var(--cream); }
 .btn.navy:hover { background: #14174f; }
+/* The waitlist's coral "save my seat" pill, in the top bar until launch (SITE.waitlistApi). */
+.btn.coral { background: var(--coral); color: var(--navy); font-weight: 700; box-shadow: 0 2px 0 rgba(4, 6, 52, .12); }
+.btn.coral:hover { filter: brightness(1.04); }
+.navlinks .seat { padding: 0 20px; font-size: 16px; white-space: nowrap; }
+.navlinks .seat:hover { text-decoration: none; }
 
 /* ---------- landing ---------- */
 .hero { background: var(--sky); padding-bottom: 80px; overflow: hidden; }

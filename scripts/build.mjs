@@ -2,7 +2,8 @@
 // `npm run build` writes index.html, business/, support/, privacy/, terms/, community-rules/,
 // the share fallback pages e/ and c/, .well-known/apple-app-site-association, 404.html and
 // sitemap.xml from src/pages/*.html and content/*.md. Commit the output.
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+// With SITE.waitlistApi set it also builds the pre-launch waitlist (below, "The waitlist").
+import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Marked } from 'marked';
@@ -18,7 +19,24 @@ const SITE = {
   // The team is the one TestFlight builds are signed with (the app repo's eas.json, "testflight").
   // If the app moves to another Apple team, change it here, rebuild and deploy.
   appleAppId: '7HFKZB5R48.com.joinnewbie.app',
+  // The pre-launch waitlist's function: https://<REF>.supabase.co/functions/v1/waitlist (the
+  // waitlist repo's docs/PUBLISH.md, "The website"). Empty: no waitlist, and the build is exactly
+  // the site without it. Set it only when Jonny publishes the waitlist, then build, check, commit.
+  // For a local preview, set WAITLIST_API instead (never committed: `npm run check` fails any
+  // origin that isn't https or is localhost).
+  waitlistApi: '',
 };
+
+// The waitlist (the waitlist repo's docs/lucy/WAITLIST.md, "On joinnewbie.com"): the form at the
+// top of the home page, the pages its emails link to, the crewneck rules and Lucy's admin page.
+// Only pages that load its scripts may connect to the function's origin (the CSP below).
+const WAITLIST = (() => {
+  const api = (process.env.WAITLIST_API ?? SITE.waitlistApi).trim().replace(/\/+$/, '');
+  if (!api) return null;
+  let url;
+  try { url = new URL(api); } catch { throw new Error(`waitlistApi isn't a URL: ${api}`); }
+  return { api, origin: url.origin };
+})();
 
 // What a texted https://joinnewbie.com shows (the app's "invite a friend"): Lucy's navy envelope
 // (the app repo's design/mockups/envelope.html, "B, classier, no words"). Home page only: event
@@ -108,23 +126,33 @@ const write = (p, s) => {
   writeFileSync(join(ROOT, p), s);
 };
 
-const CSP = [
+// connect-src stays 'none' everywhere except the waitlist's pages, which may reach its one origin.
+const csp = (connect = "'none'") => [
   "default-src 'self'",
   "img-src 'self'",
   "style-src 'self'",
   "font-src 'self'",
   "script-src 'self'",
-  "connect-src 'none'",
+  `connect-src ${connect}`,
   "form-action mailto:",
   "base-uri 'none'",
   "object-src 'none'",
 ].join('; ');
+const CSP = csp();
 
 function store(base) {
   const img = `<img src="${base}assets/img/app-store-badge.svg" alt="Download on the App Store" width="120" height="40">`;
   return SITE.appStoreUrl
     ? `<a class="store" href="${esc(SITE.appStoreUrl)}">${img}</a>`
     : `<span class="store">${img}<span class="soon">coming soon to the App Store</span></span>`;
+}
+
+// Until launch, with the waitlist on, the top bar's App Store badge becomes the coral "save my
+// seat" pill, which goes to the form (on the home page, waitlist.js opens the "for me" door).
+function navCta(base) {
+  return WAITLIST
+    ? `<a class="btn coral seat" href="${base}#waitlist" data-door="people">save my seat</a>`
+    : store(base);
 }
 
 function nav(base) {
@@ -134,7 +162,7 @@ function nav(base) {
       <a class="nl" href="${base}#how-it-works">how it works</a>
       <a class="nl" href="${base}#clubs">for clubs</a>
       <a class="nl" href="${base}support/">support</a>
-      ${store(base)}
+      ${navCta(base)}
     </nav>
   </header>`;
 }
@@ -156,7 +184,7 @@ function footer(base) {
 </footer>`;
 }
 
-function layout({ base, path, title, description, body, scripts = [], noindex = false, preview = null }) {
+function layout({ base, path, title, description, body, scripts = [], noindex = false, preview = null, waitlist = false, styles = [], bodyAttrs = '', referrer = 'strict-origin-when-cross-origin' }) {
   const url = `${SITE.url}/${path}`;
   const previewTags = preview
     ? `
@@ -175,9 +203,9 @@ function layout({ base, path, title, description, body, scripts = [], noindex = 
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="${CSP}">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<title>${esc(title)}</title>
+<meta http-equiv="Content-Security-Policy" content="${waitlist ? csp(WAITLIST.origin) : CSP}">
+<meta name="referrer" content="${referrer}">
+${waitlist ? `<meta name="waitlist-api" content="${esc(WAITLIST.api)}">\n` : ''}<title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<link rel="canonical" href="${url}">
 <meta property="og:type" content="website">
@@ -190,8 +218,8 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<link rel="canonical
 <link rel="icon" type="image/png" href="${base}assets/img/favicon.png">
 <link rel="apple-touch-icon" href="${base}assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="${base}assets/site.css">
-</head>
-<body>
+${styles.map((s) => `<link rel="stylesheet" href="${base}${s}">\n`).join('')}</head>
+<body${bodyAttrs}>
 <a class="skip" href="#main">skip to content</a>
 ${body}
 ${footer(base)}
@@ -261,15 +289,31 @@ const relativize = (html, base) => html.replace(/href="\/(?!\/)/g, `href="${base
 
 const pages = [];
 
-// Landing page
+// Landing page. With the waitlist on, its form takes the hero's place (Lucy's design B) and the
+// club box's button opens the form on "for my club"; the sections below stay as they are.
 pages.push({ path: '', file: 'index.html', base: '' });
+let home = fill(read('src/pages/home.html'), { nav: nav(''), store: store(''), base: '' });
+if (WAITLIST) {
+  const MAIN = '<main id="main">\n';
+  const CLUB = '<a class="btn navy" href="support/#start-a-club">start a club account</a>';
+  if (home.split(MAIN).length !== 2 || home.split(CLUB).length !== 2) {
+    throw new Error('src/pages/home.html changed: update the waitlist swap in scripts/build.mjs');
+  }
+  home = `${nav('')}\n\n${MAIN}${fill(read('src/pages/waitlist/home.html'), { base: '' })}\n${home.split(MAIN)[1]}`
+    .replace(CLUB, '<a class="btn navy" href="#waitlist" data-door="club">claim your club\'s spot</a>');
+}
 write('index.html', layout({
   base: '',
   path: '',
   title: 'newbie* · you won\'t be "new" for long',
   description: 'Find your people, plans and places near you. Events, clubs and spots picked from what you love.',
-  body: fill(read('src/pages/home.html'), { nav: nav(''), store: store(''), base: '' }),
+  body: home,
   preview: INVITE_PREVIEW,
+  ...(WAITLIST && {
+    waitlist: true,
+    styles: ['assets/waitlist/waitlist.css'],
+    scripts: ['assets/waitlist/api.js', 'assets/waitlist/ticket.js', 'assets/waitlist/waitlist.js'],
+  }),
 }));
 
 // Business inquiries
@@ -286,7 +330,14 @@ write('business/index.html', layout({
 // Text pages
 for (const page of TEXT_PAGES) {
   const base = '../';
-  const { html, toc } = renderMarkdown(read(`content/${page.slug}.md`));
+  let md = read(`content/${page.slug}.md`);
+  // The waitlist's privacy lines go in only while the waitlist is on, before "This website".
+  if (WAITLIST && page.slug === 'privacy') {
+    const at = md.indexOf('\n## This website');
+    if (at < 0) throw new Error('content/privacy.md has no "## This website": place the waitlist section in scripts/build.mjs');
+    md = `${md.slice(0, at)}\n${read('content/privacy-waitlist.md')}${md.slice(at)}`;
+  }
+  const { html, toc } = renderMarkdown(md);
   const article = relativize(markBlanks(html), base);
   const draftNote = page.draft
     ? `<p class="draftnote"><b>Draft, pending legal review.</b> This page isn't final until our lawyer signs off. Words in <mark class="blank">[brackets]</mark> are still being confirmed.</p>\n`
@@ -346,6 +397,79 @@ for (const page of SHARE_PAGES) {
   }));
 }
 
+// The waitlist's other pages. The email-link pages (confirm, spot, unsubscribe) show one button
+// that POSTs the token from the address (mail scanners open links); they and Lucy's admin page
+// are noindex, out of the sitemap, and send no referrer (the address carries a token).
+const TOKEN_PAGES = [
+  { slug: 'confirm', title: 'confirm your email', lede: 'one tap and your seat counts.', button: 'confirm my email' },
+  { slug: 'spot', title: 'see your spot', lede: "your ticket and your friends' seats.", button: 'see my spot' },
+  { slug: 'unsubscribe', title: 'unsubscribe', lede: 'stop getting emails about newbie*? your seat stays saved.', button: 'unsubscribe' },
+];
+const WAITLIST_DIRS = [...TOKEN_PAGES.map((p) => p.slug), 'crewneck-rules', 'waitlist-admin'];
+
+if (WAITLIST) {
+  const base = '../';
+  for (const page of TOKEN_PAGES) {
+    write(`${page.slug}/index.html`, layout({
+      base,
+      path: `${page.slug}/`,
+      title: `${page.title} · newbie*`,
+      description: 'A link from your newbie* waitlist email.',
+      noindex: true,
+      referrer: 'no-referrer',
+      waitlist: true,
+      bodyAttrs: ` data-route="${page.slug}"`,
+      styles: ['assets/waitlist/waitlist.css'],
+      scripts: ['assets/waitlist/api.js', 'assets/waitlist/ticket.js', 'assets/waitlist/token-page.js'],
+      body: `${nav(base)}
+<main id="main" class="wl">
+  <div class="page">
+    <div class="card" id="app">
+      <h1>${esc(page.title)}</h1>
+      <p class="lede">${esc(page.lede)}</p>
+      <!-- Nothing happens until this is pressed: mail scanners open links. -->
+      <div class="submit"><button class="btn block" type="button" id="go" disabled>${esc(page.button)}</button></div>
+      <p class="err" id="go-error" role="status" aria-live="polite"></p>
+      <noscript><p class="hint">this page needs JavaScript. turn it on and reload, or write to support@joinnewbie.com.</p></noscript>
+    </div>
+  </div>
+</main>`,
+    }));
+  }
+
+  // The crewneck rules (the waitlist repo's docs/PLAN.md, "The crewneck"): a text page, no scripts.
+  const rules = renderMarkdown(read('content/crewneck-rules.md'));
+  pages.push({ path: 'crewneck-rules/' });
+  write('crewneck-rules/index.html', layout({
+    base,
+    path: 'crewneck-rules/',
+    title: 'crewneck rules · newbie*',
+    description: 'The rules for the newbie* founding friend crewneck: the first 25 founding friends get one. No purchase, no drawing.',
+    body: `<div class="head">
+  ${nav(base)}
+  <div class="wrap">
+    <h1>crewneck rules</h1>
+    <p>The first 25 founding friends on the newbie* waitlist each get a free newbie* crewneck. There's no drawing and no luck involved: if you're one of the first 25, it's yours.</p>
+  </div>
+</div>
+<main id="main" class="wrap cols single">
+  <article class="prose">
+${relativize(rules.html, base)}  </article>
+</main>`,
+  }));
+
+  // Lucy's admin page: its own layout (a tool, not a page of the site), the site's CSP rules.
+  write('waitlist-admin/index.html', fill(read('src/pages/waitlist/admin.html'), {
+    csp: csp(WAITLIST.origin),
+    api: esc(WAITLIST.api),
+  }));
+} else {
+  // Waitlist off: remove pages a preview build left behind, so the output is the site without it.
+  for (const dir of WAITLIST_DIRS) {
+    if (existsSync(join(ROOT, dir, 'index.html'))) rmSync(join(ROOT, dir), { recursive: true, force: true });
+  }
+}
+
 // Universal links (round T3): which paths open the app. Only the share pages; the rest of the
 // site stays in the browser. GitHub Pages serves dot folders because of .nojekyll.
 write('.well-known/apple-app-site-association', `${JSON.stringify({
@@ -382,3 +506,4 @@ ${pages.map((p) => `  <url><loc>${SITE.url}/${p.path}</loc></url>`).join('\n')}
 `);
 
 console.log(`built ${pages.length} pages + ${SHARE_PAGES.length} share pages + apple-app-site-association + 404.html + sitemap.xml`);
+if (WAITLIST) console.log(`with the waitlist (${WAITLIST.api}): its form on the home page, ${TOKEN_PAGES.map((p) => `${p.slug}/`).join(', ')}, crewneck-rules/, waitlist-admin/`);

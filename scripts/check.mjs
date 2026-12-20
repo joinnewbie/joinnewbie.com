@@ -1,7 +1,7 @@
 // Checks the built site: no third-party scripts, fonts or trackers; every local link and image
 // resolves; the legal pages carry the draft note until the lawyer signs off; Apple's required
-// pages exist; the share pages and the apple-app-site-association file are right (round T3). Run
-// after `npm run build`.
+// pages exist; the share pages and the apple-app-site-association file are right (round T3); the
+// CSP lets only the waitlist's pages connect, to one https origin. Run after `npm run build`.
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -19,6 +19,31 @@ function htmlFiles(dir) {
   });
 }
 
+// connect-src: 'none' on every page, except pages that load the waitlist's scripts
+// (assets/waitlist/), which get exactly one origin: the waitlist function's, https, never a local
+// address. So a local preview build (WAITLIST_API=http://127.0.0.1:...) can't pass by mistake.
+const LOCAL_HOST = /^(localhost|.*\.localhost|127(\.\d+){3}|0\.0\.0\.0|\[::1?\]|10(\.\d+){3}|192\.168(\.\d+){2}|172\.(1[6-9]|2\d|3[01])(\.\d+){2})$/i;
+function checkConnect(rel, html) {
+  const cspTag = html.match(/<meta http-equiv="Content-Security-Policy" content="([^"]*)">/);
+  if (!cspTag) { errors.push(`${rel}: no Content-Security-Policy`); return; }
+  const connect = cspTag[1].split(';').map((d) => d.trim().split(/\s+/)).find((d) => d[0] === 'connect-src');
+  const sources = connect ? connect.slice(1) : [];
+  const waitlist = /<script\b[^>]*\bsrc="[^"]*assets\/waitlist\//.test(html);
+  if (!waitlist) {
+    if (sources.join(' ') !== "'none'") errors.push(`${rel}: connect-src must be 'none' (only the waitlist's pages may connect)`);
+    return;
+  }
+  if (sources.length !== 1) { errors.push(`${rel}: a waitlist page needs exactly one connect-src origin, has ${sources.join(' ') || 'none'}`); return; }
+  let url;
+  try { url = new URL(sources[0]); } catch { errors.push(`${rel}: connect-src ${sources[0]} isn't an origin`); return; }
+  if (url.protocol !== 'https:') errors.push(`${rel}: connect-src ${sources[0]} isn't https`);
+  if (LOCAL_HOST.test(url.hostname)) errors.push(`${rel}: connect-src ${sources[0]} is a local address`);
+  if (url.origin !== sources[0]) errors.push(`${rel}: connect-src ${sources[0]} must be the origin alone (${url.origin})`);
+  const api = html.match(/<meta name="waitlist-api" content="([^"]*)">/);
+  if (!api) errors.push(`${rel}: loads the waitlist without <meta name="waitlist-api">`);
+  else if (!api[1].startsWith(`${url.origin}/`)) errors.push(`${rel}: waitlist-api ${api[1]} isn't on the connect-src origin`);
+}
+
 const TRACKERS = /google-analytics|googletagmanager|gtag\(|plausible|posthog|sentry|segment\.(io|com)|hotjar|facebook\.net|fbq\(|clarity\.ms|mixpanel|amplitude|fonts\.googleapis|fonts\.gstatic/i;
 
 for (const file of htmlFiles(ROOT)) {
@@ -27,6 +52,7 @@ for (const file of htmlFiles(ROOT)) {
   // Markup only (tags, <script> and <style>): the privacy page names Sentry and PostHog in its text.
   const markup = html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>|<[^>]*>|[^<]+/g, (m) => (m.startsWith('<') ? m : ''));
   if (TRACKERS.test(markup)) errors.push(`${rel}: mentions a tracker or third-party font host`);
+  checkConnect(rel, html);
   for (const [, tag] of html.matchAll(/<script\b([^>]*)>/g)) {
     const src = tag.match(/src="([^"]+)"/);
     if (!src) errors.push(`${rel}: inline <script> (use a file in assets/)`);
@@ -86,6 +112,19 @@ for (const page of ['e', 'c']) {
   if (!html.includes('id="open-app"')) errors.push(`${page}/index.html: no "open in newbie*" link`);
   if (readFileSync(join(ROOT, 'sitemap.xml'), 'utf8').includes(`/${page}/<`)) errors.push(`sitemap.xml lists /${page}/`);
 }
+
+// The waitlist (only built with SITE.waitlistApi): the email-link pages and Lucy's admin page stay
+// out of search and the sitemap, and the development-only mock API is never shipped.
+const sitemap = readFileSync(join(ROOT, 'sitemap.xml'), 'utf8');
+for (const page of ['confirm', 'spot', 'unsubscribe', 'waitlist-admin']) {
+  const file = join(ROOT, page, 'index.html');
+  if (!existsSync(file)) continue;
+  const html = readFileSync(file, 'utf8');
+  if (!/<meta name="robots" content="noindex[",]/.test(html)) errors.push(`${page}/index.html: not marked noindex`);
+  if (!html.includes('<meta name="referrer" content="no-referrer">')) errors.push(`${page}/index.html: may send its token as a referrer`);
+  if (sitemap.includes(`/${page}/<`)) errors.push(`sitemap.xml lists /${page}/`);
+}
+if (existsSync(join(ROOT, 'assets', 'waitlist', 'mock-api.js'))) errors.push('assets/waitlist/mock-api.js is for development only: remove it');
 
 if (errors.length) {
   console.error(errors.join('\n'));

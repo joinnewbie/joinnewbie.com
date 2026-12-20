@@ -1,0 +1,129 @@
+<!doctype html>
+<!-- Lucy's waitlist admin page (the waitlist repo's web/waitlist-admin/), built only when
+     SITE.waitlistApi is set. A tool, so its own layout rather than the site's nav and footer.
+     Not linked from the site, noindex, not in the sitemap. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="{{csp}}">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="waitlist-api" content="{{api}}">
+<title>waitlist admin · newbie*</title>
+<link rel="icon" type="image/png" href="../assets/img/favicon.png">
+<link rel="stylesheet" href="../assets/waitlist/admin.css">
+</head>
+<body>
+<header class="bar">
+  <img src="../assets/img/logo-navy.png" alt="newbie*" class="logo" width="640" height="219">
+  <span class="title">waitlist admin</span>
+  <span class="who" id="who" hidden></span>
+  <button type="button" class="link" id="sign-out" hidden>sign out</button>
+</header>
+
+<main id="main">
+  <!-- Sign in: an emailed link opens this page with ?t=; the button POSTs it. -->
+  <section id="sign-in" class="card narrow" hidden>
+    <h1>sign in</h1>
+    <form id="sign-in-form">
+      <label for="sign-in-email">your email</label>
+      <input id="sign-in-email" type="email" autocomplete="email" required>
+      <button type="submit" class="pill">email me a sign-in link</button>
+    </form>
+    <div id="sign-in-link" hidden>
+      <p>Tap to finish signing in. The link works once, for 30 minutes.</p>
+      <button type="button" class="pill" id="sign-in-button">sign in</button>
+    </div>
+    <p class="note" id="sign-in-note" role="status" aria-live="polite"></p>
+  </section>
+
+  <div id="app" hidden>
+    <nav class="tabs" role="tablist" aria-label="admin sections">
+      <button role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true">overview</button>
+      <button role="tab" id="tab-early" aria-controls="panel-early" aria-selected="false">early access</button>
+      <button role="tab" id="tab-people" aria-controls="panel-people" aria-selected="false">people</button>
+      <button role="tab" id="tab-clubs" aria-controls="panel-clubs" aria-selected="false">clubs</button>
+    </nav>
+    <p class="note" id="status" role="status" aria-live="polite"></p>
+
+    <section id="panel-overview" role="tabpanel" aria-labelledby="tab-overview">
+      <div class="tiles" id="tiles"></div>
+      <div class="grid">
+        <div class="card"><h2>by city</h2><table class="mini" id="by-city"></table></div>
+        <div class="card"><h2>by source</h2><table class="mini" id="by-source"></table><h2>by side</h2><table class="mini" id="by-side"></table></div>
+        <div class="card"><h2>top inviters</h2><table class="mini" id="inviters"></table></div>
+        <div class="card"><h2>crewnecks</h2><p class="note" id="crewneck-note"></p><table class="mini" id="crewnecks"></table></div>
+      </div>
+      <div class="card">
+        <h2>export</h2>
+        <div class="row">
+          <button type="button" class="pill ghost" data-export="signups">everyone (csv)</button>
+          <button type="button" class="pill ghost" data-export="early_access">picked &amp; invited testers (csv)</button>
+          <button type="button" class="pill ghost" data-export="clubs">clubs (csv)</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-early" role="tabpanel" aria-labelledby="tab-early" hidden>
+      <div class="grid two">
+        <div class="card">
+          <h2>testflight link</h2>
+          <form id="tf-form" class="row">
+            <label for="tf-url" class="sr">testflight public link</label>
+            <input id="tf-url" type="url" placeholder="https://testflight.apple.com/join/…" spellcheck="false">
+            <button type="submit" class="pill">save</button>
+          </form>
+          <p class="note" id="tf-note"></p>
+        </div>
+        <div class="card">
+          <h2>testing rounds</h2>
+          <div class="row">
+            <label for="round" class="sr">round</label>
+            <select id="round"></select>
+            <form id="round-form" class="row">
+              <label for="round-name" class="sr">new round name</label>
+              <input id="round-name" placeholder="new round, e.g. round 2" maxlength="60">
+              <button type="submit" class="pill ghost">add</button>
+            </form>
+          </div>
+          <p class="note" id="round-note"></p>
+          <div class="row">
+            <button type="button" class="pill" id="send-round">send the testflight link</button>
+            <button type="button" class="pill danger-ghost" id="send-confirm" hidden></button>
+          </div>
+          <p class="note" id="cap-note"></p>
+        </div>
+      </div>
+      <div class="card">
+        <h2>people who asked</h2>
+        <form class="filters" data-list="early"></form>
+        <div class="row actions">
+          <button type="button" class="pill" data-act="pick" data-list="early">pick selected for this round</button>
+          <button type="button" class="pill ghost" data-act="unpick" data-list="early">take selected out</button>
+          <span class="note" data-count="early"></span>
+        </div>
+        <div class="scroll"><table class="people" data-table="early"></table></div>
+        <div class="row pager" data-pager="early"></div>
+      </div>
+    </section>
+
+    <section id="panel-people" role="tabpanel" aria-labelledby="tab-people" hidden>
+      <div class="card">
+        <h2>everyone</h2>
+        <form class="filters" data-list="people"></form>
+        <div class="row actions"><span class="note" data-count="people"></span></div>
+        <div class="scroll"><table class="people" data-table="people"></table></div>
+        <div class="row pager" data-pager="people"></div>
+      </div>
+    </section>
+
+    <section id="panel-clubs" role="tabpanel" aria-labelledby="tab-clubs" hidden>
+      <div class="card"><h2>clubs</h2><p class="note">Check it's their club through the Instagram (the app's "show us it's your club"), then mark it founding: they get the "you're a founding club" email.</p>
+        <div class="scroll"><table class="people" id="clubs"></table></div></div>
+    </section>
+  </div>
+</main>
+<script src="../assets/waitlist/admin.js"></script>
+</body>
+</html>
