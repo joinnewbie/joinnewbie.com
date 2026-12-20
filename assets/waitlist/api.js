@@ -1,13 +1,16 @@
 // newbie* waitlist: the one client for docs/API.md, shared by every page, plus small DOM helpers
 // and the words for every error key. No framework, no storage, no cookies.
-// The API base is <meta name="waitlist-api">; `?api=mock` swaps in web/mock-api.js instead.
+// The API base is <meta name="waitlist-api">; `?api=mock` swaps in web/mock-api.js instead (localhost only).
 (function () {
   "use strict";
   const N = (window.Newbie = window.Newbie || {});
   const here = document.currentScript ? document.currentScript.src : location.href;
   const params = new URLSearchParams(location.search);
   N.params = params;
-  N.mock = params.get("api") === "mock";
+  // The mock is for local development only: on a real site `?api=mock` is ignored (mock-api.js
+  // isn't shipped there, and a typed-in parameter must not break the form).
+  const local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) || location.protocol === "file:";
+  N.mock = local && params.get("api") === "mock";
 
   // ---- DOM: build nodes with text, never HTML strings, so names from the API can't inject markup.
   N.h = function h(tag, attrs, ...kids) {
