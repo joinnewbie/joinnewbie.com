@@ -1,4 +1,4 @@
-**Effective date:** December 14, 2026  ·  **Last updated:** December 14, 2026
+**Effective date:** December 24, 2026  ·  **Last updated:** December 24, 2026
 
 ## 1. Agreeing to these terms
 
@@ -177,8 +177,8 @@ to the event. Everything in section 6 applies to found events too.
   to the same event as you (or within 30 days after it), or who's in the same group or club. In
   settings you can open it to anyone on your side. Either way, requests stay on your side.
   Ignoring a request is silent. Unfriending is silent.
-- **Messages** are between friends only. You can send text, and share an event or a place. No
-  photos in chats at launch. Each message is checked by an automatic service before it arrives;
+- **Messages** are between friends only. You can send text and photos, and share an event or
+  a place. Each message, photos included, is checked by an automatic service before it arrives;
   a message that breaks the community rules isn't delivered, and if the check isn't available,
   messages wait and may not be sent.
 - **Nobody at newbie* reads your messages** unless one is reported. A reported message is kept,
@@ -275,9 +275,9 @@ We have no tolerance for objectionable content or abusive people. If you post so
 
 - **You can report** anything in the app: a profile, event, activity, update, photo, club, group,
   post, announcement, message, friend request or place. Tap "…" and pick a reason. Reports are
-  private: the person you report isn't told who reported them. Reports about content are checked
-  again automatically and may be hidden at once; reports about a person always go to a person at
-  newbie*, usually within a day.
+  private: the person you report isn't told who reported them. Reported content is checked
+  again automatically and may be hidden at once. Every report, about content or about a person,
+  goes to a person at newbie*, usually within a day.
 - **You can block** anyone you've come across in newbie*. You're hidden from each other
   everywhere, right away: profiles, chats (which disappear for both of you), and each other's
   posts and names in groups. A block ends a friendship and any friend request. If you block a

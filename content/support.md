@@ -1,4 +1,4 @@
-**Last updated:** December 7, 2026
+**Last updated:** December 24, 2026
 
 ## contact us
 
@@ -159,12 +159,12 @@ ignore a request, they aren't told, and they can't ask again for 30 days.
 ### when can i message someone?
 
 Once you're friends: one of you sends a request and the other accepts. Nobody can message you
-until you've both said yes. Chats are text for now. Tap "+" in a chat to share an event or a
-place. Photos in chats are coming later.
+until you've both said yes. Tap "+" in a chat to send a photo, or to share an
+event or a place.
 
-Messages are checked automatically before they arrive. Nobody at newbie\* reads your chats
-unless a message is reported. To take back a message you sent, touch and hold it, then tap
-"unsend".
+Messages, photos included, are checked automatically before they arrive. Nobody at newbie\*
+reads your chats unless a message is reported. To take back a message you sent, touch and hold
+it, then tap "unsend".
 
 ### how do i mute a chat, a group or a club?
 
@@ -323,8 +323,8 @@ It shows what will be deleted, then asks you once more. It happens right away an
 **What's deleted:** your profile, photos, birthday and email; your spots at upcoming events
 (they go to the next person waiting); the events you host (upcoming ones are canceled and
 people going are told); your friends and friend requests; your chats, including the other
-person's messages in them; your groups and the posts you wrote in them; your notifications,
-blocks and the reports you sent.
+person's messages in them; your groups and the posts you wrote in them; your notifications
+and blocks.
 
 **Good to know:**
 
@@ -332,6 +332,7 @@ blocks and the reports you sent.
   upcoming events are canceled. To choose who takes over, hand the club to an admin first.
 - **Places you posted** that are live stay up. They never showed your name.
 - **Announcements you sent** for a club stay as the club's.
+- **Reports you sent** stay, without your name, so we can still act on them.
 - Reports other members sent, and our records of moderation decisions, are kept for safety,
   with no fixed end date (copies of reported photos go 180 days after the report is closed). Anything in those records that could quote what you wrote is removed when
   your account is deleted.

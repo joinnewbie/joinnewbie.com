@@ -1,4 +1,4 @@
-**Effective date:** December 23, 2026  ·  **Last updated:** December 23, 2026
+**Effective date:** December 24, 2026  ·  **Last updated:** December 24, 2026
 
 ## Who we are
 
@@ -309,9 +309,9 @@ photo, the report keeps the photo itself, so admins can still open it after it's
 sender deletes their account (see "How long we keep it").
 
 **When something is reported**, the reported content (not the person) is checked again, with the
-reason and any words the reporter added. A clear breach is hidden at once; anything else waits
-for a person. Three reports about the same content from different established accounts within 7
-days also hide it until a person looks. Reports about a person (harassment, "I feel unsafe",
+reason and any words the reporter added. A clear breach is hidden at once. Whatever the
+check finds, the report stays open until a person at newbie* decides. Three reports about the
+same content from different established accounts within 7 days also hide it until a person looks. Reports about a person (harassment, "I feel unsafe",
 "not who they say they are", "might be under 18") are never decided by software: two of them
 from different people within 7 days pause that person's messages, friend requests and group
 posts until an admin decides, and "I feel unsafe" and "under 18" reports alert our admins at
@@ -467,8 +467,8 @@ rules say).
 
   Still not deleted on a schedule: delivered messages, notifications, past RSVPs and check-ins,
   friend requests that were accepted, the decision on each thing you submitted, reports and
-  their snapshots, and lifted restrictions. They stay until your account is deleted (reports
-  and decisions about you stay longer, below).
+  their snapshots, and lifted restrictions. They stay until your account is deleted (reports,
+  and decisions about you, stay longer, below).
 - **When you delete your account** (profile → settings (the gear) → delete account), it happens at once, with no
   waiting period. We delete: your sign-in record and email, profile, birthday, photos (the
   files), interests, bio, Instagram handle, neighborhoods, settings, RSVPs, check-ins, badges and
@@ -476,7 +476,7 @@ rules say).
   a notice), your repeating events and their groups, your friendships and friend requests (both
   ways), **your chats, including the other person's messages and photos in them** (there's
   nobody left to talk to), your group memberships and the posts and photos you wrote in groups and your messages in event chats, places you saved, places
-  you posted that never went live, notifications, push tokens, blocks, reports you filed, reviews
+  you posted that never went live, notifications, push tokens, blocks, reviews
   you asked for, limits on your account, and everything you submitted for checking (a log of the
   decisions stays, without any reason that could quote what you wrote; below). Every file you
   uploaded goes too (profile photos, event covers, photos of places that never went live, the
@@ -495,6 +495,9 @@ rules say).
   - corrections a club's team made to who came to the club's events;
   - a photo you sent in a chat or group that someone reported: it's kept with the report, for
     our admins only, while the report exists;
+  - reports you filed, without your name, so we can still act on them (someone may be in danger).
+    They keep the reason you picked, anything you wrote and the snapshot of what you reported,
+    for as long as any other report;
   - reports other members filed about you, with their snapshots, and copies of any of your
     other photos they reported (kept until 180 days after the report is closed);
   - the log of moderation decisions about what you posted, and any warning, take-down or ban:
