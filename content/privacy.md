@@ -494,6 +494,9 @@ rules say).
 - **Clubs you own** go to the club's longest-serving admin. With no admin, the club is closed
   and its upcoming events are cancelled with the usual notice (a club that never went live is
   removed).
+- **Groups you started**, if you still run them, go to the group's longest-standing member and keep
+  their name and description. With nobody left, the group is closed (a group that never went live
+  is removed).
 - **What stays after you delete your account:**
   - "[event] has been cancelled" notices sent to people going to your events, which keep the
     event's title;
