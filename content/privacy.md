@@ -1,4 +1,4 @@
-**Effective date:** [date this version goes live]  ·  **Last updated:** [date this version goes live]
+**Effective date:** December 23, 2026  ·  **Last updated:** December 23, 2026
 
 ## Who we are
 
@@ -141,7 +141,8 @@ sign-up). Before that, the app sends no app stats at all, and a crash report say
 "anonymous". When you sign out or delete your account, the app forgets the ID and starts a new,
 unlinked one for whoever signs in next.
 
-**Turning app stats off.** Settings → privacy and safety → "share app stats". Off stops app
+**Turning app stats off.** Settings → privacy and safety → "share app stats". This switch is how
+you withdraw your consent to app stats, at any time. Off stops app
 stats from that phone at once: nothing more goes to PostHog, anything still waiting to go is
 dropped, and the random ID for the app on your phone is replaced, so if you turn it back on, the
 new stats aren't linked to the old ones. The choice is kept on that phone (turn it off on each
@@ -277,8 +278,9 @@ sent in a chat or a group. Your email isn't sent, and your first name is sent on
 thing being checked. Photos are sent as a link that expires after two minutes; the link's address
 includes your account ID.
 
-You agree to this check on sign-up's "our promise" step, which says:
-[the "our promise" line about the automatic check, as it is in the app]
+You agree to this check on sign-up's "our promise" step, which says, under "an automatic check":
+
+> Before anyone else sees them, your posts, photos, name, bio and messages are checked by an automated tool from OpenAI, for anything that breaks the community rules.
 
 - If the check flags something, it isn't published (a message isn't delivered). No person looks
   at it first. You see "not approved", "not posted" or "not sent: this breaks the community
