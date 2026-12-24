@@ -267,7 +267,7 @@ write('index.html', layout({
   base: '',
   path: '',
   title: 'newbie* · you won\'t be "new" for long',
-  description: 'Find your people, plans and places near you. Events, clubs and spots near you, picked from what you love.',
+  description: 'Find your people, plans and places near you. Events, clubs and spots picked from what you love.',
   body: fill(read('src/pages/home.html'), { nav: nav(''), store: store(''), base: '' }),
   preview: INVITE_PREVIEW,
 }));
