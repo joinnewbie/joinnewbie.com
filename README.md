@@ -27,7 +27,7 @@ The four text pages went live without the "draft, pending legal review" label on
 The HTML files at the root and in each page folder are **built**; don't edit them by hand.
 
 - Text pages: edit `content/<page>.md`.
-- Landing and business pages: edit `src/pages/home.html` and `src/pages/business.html`.
+- Landing and business pages: edit `src/pages/home.html.tmpl` and `src/pages/business.html.tmpl`.
 - Header, footer, page titles, the App Store link and the draft flags: `scripts/build.mjs`.
 - Styles: `assets/site.css`.
 
@@ -53,6 +53,27 @@ Commit the built files with the source. CI checks that the committed HTML matche
 
 Set `appStoreUrl` in `scripts/build.mjs` to the listing's URL. The badge becomes a link and
 "coming soon" goes away.
+
+### The waitlist (until launch)
+
+The pre-launch waitlist lives in its own repo (newbie-waitlist: `web/` is the front end, `docs/PUBLISH.md`
+the steps). Here it's off until `SITE.waitlistApi` in `scripts/build.mjs` is set to the waitlist
+function's URL, `https://<REF>.supabase.co/functions/v1/waitlist`. While it's empty the build is
+exactly the site without it. Set, `npm run build` adds:
+
+- the waitlist form at the top of the home page (Lucy's design B), the popping invite tags under it,
+  "save my seat" in place of the top bar's App Store badge, and "claim your club's spot" in the club box;
+- `/confirm/`, `/spot/`, `/unsubscribe/` (the pages its emails link to: noindex, no referrer, not in the
+  sitemap), `/crewneck-rules/`, and Lucy's `/waitlist-admin/` (noindex, not linked);
+- a waitlist section in the privacy policy (`content/privacy-waitlist.md`);
+- `connect-src <the function's origin>` in the CSP of the pages that load its scripts, and only those.
+  `npm run check` fails if any other page can connect, or if the origin isn't https or is local.
+
+Its scripts and admin page are copies of the waitlist repo's `web/` files in `assets/waitlist/`
+(`waitlist.css` is the same stylesheet scoped to `.wl`, so it and `site.css` don't clash); its polaroids are
+coral blocks with inline icons (no photos: Lucy, 2026-12-23). Don't copy `mock-api.js` (development only). To preview against a local
+waitlist stack: `WAITLIST_API=http://127.0.0.1:<port>/functions/v1/waitlist npm run build`, then
+`npm run build` again before committing.
 
 ## Fonts and images
 
