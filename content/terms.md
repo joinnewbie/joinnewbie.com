@@ -249,9 +249,9 @@ going.
   activities, club pages, posts, announcements, places and messages.
 - **You give us permission** to store, display, resize and check that content, and to show it
   to the members who are allowed to see it (a message only to the person you sent it to), for
-  as long as it's on newbie*. Places you post, and announcements you post for a club, stay after
-  you delete your account (places without your name; announcements as the club's), so the
-  permission for them continues. When you delete anything else, or your account, the permission
+  as long as it's on newbie*. Places you post, announcements you post for a club, and the
+  page of a club or group that continues without you stay after you delete your account (places
+  without your name; announcements as the club's), so the permission for them continues. When you delete anything else, or your account, the permission
   ends, apart from copies in backups until they expire and snapshots kept with reports.
 - **Only post what you have the right to post.** Photos on your profile must be of you. Photos
   of places, covers, logos and banners must be yours to share. Ask before posting a photo with

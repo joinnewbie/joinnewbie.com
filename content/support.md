@@ -333,13 +333,15 @@ It shows what will be deleted, then asks you once more. It happens right away an
 **What's deleted:** your profile, photos, birthday and email; your spots at upcoming events
 (they go to the next person waiting); the events you host (upcoming ones are canceled and
 people going are told); your friends and friend requests; your chats, including the other
-person's messages in them; your groups and the posts you wrote in them; your notifications
-and blocks.
+person's messages in them; your place in groups and the posts you wrote in them; your
+notifications and blocks.
 
 **Good to know:**
 
 - **Clubs you own** go to one of the club's admins. If it has none, the club closes and its
   upcoming events are canceled. To choose who takes over, hand the club to an admin first.
+- **Groups you started** go to the group's longest-standing member. If nobody is left, the group
+  closes.
 - **Places you posted** that are live stay up. They never showed your name.
 - **Announcements you sent** for a club stay as the club's.
 - **Reports you sent** stay, without your name, so we can still act on them.
