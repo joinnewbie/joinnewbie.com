@@ -333,9 +333,11 @@ and blocks.
 - **Places you posted** that are live stay up. They never showed your name.
 - **Announcements you sent** for a club stay as the club's.
 - **Reports you sent** stay, without your name, so we can still act on them.
-- Reports other members sent, and our records of moderation decisions, are kept for safety,
-  with no fixed end date (copies of reported photos go 180 days after the report is closed). Anything in those records that could quote what you wrote is removed when
-  your account is deleted.
+- **Reports other members sent about you** stay, with their snapshots of what was reported, for
+  safety and with no fixed end date (copies of reported photos go 180 days after the report is
+  closed).
+- **Our log of moderation decisions** about what you posted stays too. When your account is
+  deleted, we remove anything in it that could quote you.
 - You can sign up again with the same email, as a new account, unless the account was banned.
   A ban stays with the email even after the account is deleted (see "my account is suspended"
   below).

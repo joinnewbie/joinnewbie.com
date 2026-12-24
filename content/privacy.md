@@ -85,7 +85,7 @@ support@joinnewbie.com.
 | **Events and activities you host**: title, details, time, place and address, neighborhood, cover photo, ticket link (organizers and verified clubs only), "how to find us" note, whether it's 21+, whether the exact spot shows on the map, and the map point found for the place, announcements you post on it, and the reason you give if you cancel | When you post, edit, announce on or cancel an event or activity | To publish it to the side you chose, and to tell people going when it changes |
 | **"My city isn't here" requests** | When you name a city that isn't on the list | So an admin can add it. Deleted once an admin adds the city or dismisses the request |
 | **Counts for daily limits** | Each time you post, report, add a photo, ask for a review, and similar | To enforce daily limits (for example 3 events a day), so one account can't flood the app |
-| **Events found by newbie* you go to** | When you RSVP, check in or say hi, as for any event | The same as any event (above). A found event has no member host (the admin who posted it is recorded as its host), so no member sees its guest list as a host; nothing about you goes to the original organizer or listing |
+| **Events found by newbie\* you go to** | When you RSVP, check in or say hi, as for any event | The same as any event (above). A found event has no member host (the admin who posted it is recorded as its host), so no member sees its guest list as a host; nothing about you goes to the original organizer or listing |
 | **Sharing an event or club, and inviting a friend** | When you tap share, "bring a friend?", or "invite a friend" (sign-up, community, settings, and empty screens) | Nothing new is stored on our servers. The app opens iPhone's share sheet with a short message you can change: for an event or club, with a joinnewbie.com link to it (the link carries the event's or club's ID, not yours); for an invite, with joinnewbie.com itself (no ID). You pick who gets it. We don't see who you send it to, or whether you send it. The phone remembers which events it showed "bring a friend?" for, so it shows once per event |
 
 ### Safety and moderation
@@ -249,7 +249,7 @@ companies' own policies apply there.
 | **Someone you send a friend request to** | Your profile, and where you met (the event, group or club) |
 | **Hosts** | Who's going to their event and who's on its waitlist, the profiles of people going for 30 days after it, and who checked in (they can correct it for 7 days). Not your age or birthday, including for 21+ events |
 | **People going to an event you RSVP to on a visit**, and its host | That you're visiting and the city you're visiting from ("maya · visiting from LA"), next to your name on that event's who's going. Not your visit's dates, and nothing on your profile. Before your visit's first day you show only once you RSVP, and a visitor who hasn't RSVPed sees how many are going, not who |
-| **People who see an event found by newbie*** | The usual who's-going faces on your side (above). There's no member host: the admin who posted it is recorded as its host, and newbie*'s admins see who's going, as for every event |
+| **People who see an event found by newbie\*** | The usual who's-going faces on your side (above). There's no member host: the admin who posted it is recorded as its host, and newbie*'s admins see who's going, as for every event |
 | **Members who haven't RSVPed** | How many people are going; on your own side, some first names and first photos (above) |
 | **People going to an event on your side, and its host** | Your messages in its event chat, under your first name, and your messages stay there for them after you leave it (below) |
 | **The friend you message** | Your messages and photos to them, once checked. If either of you blocks the other, the chat (photos too) disappears for both. If you unfriend, it stays readable but nobody can send |
@@ -262,7 +262,7 @@ companies' own policies apply there.
 | **Event covers and details** | Once approved: members of the event's side (or everyone, if it's for everyone) |
 | **The "how to find us" note** | The host, admins, and people going (not the waitlist). Never copied into notifications |
 | **Reports** | You (your own) and our admins. The person you report is never told who reported them |
-| **newbie* admins** (the people newbie* appoints) | All profiles, including banned ones; every event, club, group and place, including ones waiting for review; who posted each place; every RSVP and waitlist; every "how to find us" note; all reports and their snapshots; posts and photos waiting for review; everyone's moderation history and the reasons admins recorded; limits on accounts; "my city isn't here" requests. photos in groups (like group posts); every event chat (below); **not** your messages or the photos in them (unless one is reported: then the admin sees that message's snapshot, and the photo), your birthday, your email in the app, or your neighborhoods |
+| **newbie\* admins** (the people newbie* appoints) | All profiles, including banned ones; every event, club, group and place, including ones waiting for review; who posted each place; every RSVP and waitlist; every "how to find us" note; all reports and their snapshots; posts and photos waiting for review; everyone's moderation history and the reasons admins recorded; limits on accounts; "my city isn't here" requests. photos in groups (like group posts); every event chat (below); **not** your messages or the photos in them (unless one is reported: then the admin sees that message's snapshot, and the photo), your birthday, your email in the app, or your neighborhoods |
 
 Your side isn't written on your profile, but members can infer it from the events, clubs and
 groups you're in.
@@ -303,7 +303,7 @@ Until a post is approved, only you can see it, marked "we're checking this", and
 edit, everyone else keeps seeing the version approved before. Admins can open posts and photos
 waiting for review. An admin's reason is recorded but not shown to you.
 
-**Nobody at newbie* reads private messages** unless one is reported. When a message is
+**Nobody at newbie\* reads private messages** unless one is reported. When a message is
 reported, our admins see a copy of it (and only it), taken when it was reported. When it's a
 photo, the report keeps the photo itself, so admins can still open it after it's unsent or its
 sender deletes their account (see "How long we keep it").
@@ -369,7 +369,7 @@ This is paid placement inside newbie*, not a sale of your data.
 
 ## Events found by newbie*
 
-Some events are **found by newbie***: newbie* finds them in public listings (such as a city's
+Some events are **found by newbie\***: newbie* finds them in public listings (such as a city's
 park calendar or an official event listing) and posts them, so there's something to do in
 every city. They're labeled "found by newbie*", and the event page shows where each came from,
 with "details" to the original listing. An admin posts each one by hand: they paste the

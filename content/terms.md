@@ -20,7 +20,7 @@ when.
   under 18 sign up. If we learn you're under 18, we'll close your account.
 - **Events with alcohol are for members 21 and older** (section 7).
 - **One account per person**, with your real first name and real, recent photos of you.
-- **You can't use newbie* if we've banned you**, or if the law doesn't allow you to.
+- **You can't use newbie\* if we've banned you**, or if the law doesn't allow you to.
 
 ## 3. Your account
 
@@ -45,7 +45,7 @@ account, write to support@joinnewbie.com.
   by event changes are told.
 - **Choosing a side to get into spaces meant for others** breaks these terms and can get you
   banned.
-- **newbie* is for making friends.** The sides don't promise anything about who you'll meet;
+- **newbie\* is for making friends.** The sides don't promise anything about who you'll meet;
   unwanted advances break the community rules (section 16).
 
 ### Visiting another city
@@ -109,7 +109,7 @@ that you're visiting from your home city once you RSVP. Section 6 applies to eve
 
 ### Events found by newbie*
 
-Some events in newbie* are **found by newbie*** from public listings, such as a city's park
+Some events in newbie* are **found by newbie\*** from public listings, such as a city's park
 calendar or an official event listing, so there's something to do in every city. newbie*
 doesn't organize, host, run or attend these events, and doesn't check their venues, organizers
 or the people who go. The details come from the original listing and can change or be wrong:
@@ -129,7 +129,7 @@ to the event. Everything in section 6 applies to found events too.
 
 - **Paid events are fine**, with an honest ticket link: the real price, and a link to where
   tickets are actually sold.
-- **newbie* doesn't sell tickets or take payments**, and takes no share of ticket sales. A
+- **newbie\* doesn't sell tickets or take payments**, and takes no share of ticket sales. A
   ticket link opens a page run by the host or another company. What you buy there is between
   you and them, under their terms, including refunds.
 - **Who can add a ticket link.** Today, organizers we approve, verified clubs (on their own
@@ -181,7 +181,7 @@ to the event. Everything in section 6 applies to found events too.
   a place. Each message, photos included, is checked by an automatic service before it arrives;
   a message that breaks the community rules isn't delivered, and if the check isn't available,
   messages wait and may not be sent.
-- **Nobody at newbie* reads your messages** unless one is reported. A reported message is kept,
+- **Nobody at newbie\* reads your messages** unless one is reported. A reported message is kept,
   as it was when reported, for our team to review, even if it's later unsent.
 - **You can unsend** your own messages, mute a chat, or report or block the other person from
   the chat. A block hides the chat for both of you.
@@ -225,7 +225,7 @@ going.
 
 ## 14. The map and your location
 
-- **newbie* doesn't use your phone's location.** You pick your city, and if you like, the
+- **newbie\* doesn't use your phone's location.** You pick your city, and if you like, the
   neighborhoods you want to see first. "Near you" means your city and your chosen
   neighborhoods.
 - **The map** on explore shows events, clubs and places, never people. Where a pin goes comes
@@ -336,7 +336,7 @@ change matters, we'll tell you in the app before it takes effect.
 
 ## 22. Legal terms
 
-**newbie* as it is.** newbie* is provided "as is" and "as available". To the fullest extent the
+**newbie\* as it is.** newbie* is provided "as is" and "as available". To the fullest extent the
 law allows, newbie LLC makes no promises or warranties, express or implied, including that
 newbie* will be uninterrupted, error-free or secure; that events, places, listings or profiles
 are accurate; or about the conduct of any member, host, club, venue or organizer. Some states
