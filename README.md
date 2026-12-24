@@ -27,7 +27,7 @@ The four text pages went live without the "draft, pending legal review" label on
 The HTML files at the root and in each page folder are **built**; don't edit them by hand.
 
 - Text pages: edit `content/<page>.md`.
-- Landing and business pages: edit `src/pages/home.html` and `src/pages/business.html`.
+- Landing and business pages: edit `src/pages/home.html.tmpl` and `src/pages/business.html.tmpl`.
 - Header, footer, page titles, the App Store link and the draft flags: `scripts/build.mjs`.
 - Styles: `assets/site.css`.
 

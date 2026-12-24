@@ -1,7 +1,7 @@
 // Builds joinnewbie.com: plain HTML files GitHub Pages serves as they are (no Jekyll, no Actions).
 // `npm run build` writes index.html, business/, support/, privacy/, terms/, community-rules/,
 // the share fallback pages e/ and c/, .well-known/apple-app-site-association, 404.html and
-// sitemap.xml from src/pages/*.html and content/*.md. Commit the output.
+// sitemap.xml from src/pages/*.html.tmpl and content/*.md. Commit the output.
 // With SITE.waitlistApi set it also builds the pre-launch waitlist (below, "The waitlist").
 import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -292,14 +292,14 @@ const pages = [];
 // Landing page. With the waitlist on, its form takes the hero's place (Lucy's design B) and the
 // club box's button opens the form on "for my club"; the sections below stay as they are.
 pages.push({ path: '', file: 'index.html', base: '' });
-let home = fill(read('src/pages/home.html'), { nav: nav(''), store: store(''), base: '' });
+let home = fill(read('src/pages/home.html.tmpl'), { nav: nav(''), store: store(''), base: '' });
 if (WAITLIST) {
   const MAIN = '<main id="main">\n';
   const CLUB = '<a class="btn navy" href="support/#start-a-club">start a club account</a>';
   if (home.split(MAIN).length !== 2 || home.split(CLUB).length !== 2) {
-    throw new Error('src/pages/home.html changed: update the waitlist swap in scripts/build.mjs');
+    throw new Error('src/pages/home.html.tmpl changed: update the waitlist swap in scripts/build.mjs');
   }
-  home = `${nav('')}\n\n${MAIN}${fill(read('src/pages/waitlist/home.html'), { base: '' })}\n${home.split(MAIN)[1]}`
+  home = `${nav('')}\n\n${MAIN}${fill(read('src/pages/waitlist/home.html.tmpl'), { base: '' })}\n${home.split(MAIN)[1]}`
     .replace(CLUB, '<a class="btn navy" href="#waitlist" data-door="club">claim your club\'s spot</a>');
 }
 write('index.html', layout({
@@ -323,7 +323,7 @@ write('business/index.html', layout({
   path: 'business/',
   title: 'for businesses · newbie*',
   description: 'Reach people in your city who are out making plans and finding new favorite spots.',
-  body: fill(read('src/pages/business.html'), { nav: nav('../'), base: '../' }),
+  body: fill(read('src/pages/business.html.tmpl'), { nav: nav('../'), base: '../' }),
   scripts: ['assets/business.js'],
 }));
 
@@ -459,7 +459,7 @@ ${relativize(rules.html, base)}  </article>
   }));
 
   // Lucy's admin page: its own layout (a tool, not a page of the site), the site's CSP rules.
-  write('waitlist-admin/index.html', fill(read('src/pages/waitlist/admin.html'), {
+  write('waitlist-admin/index.html', fill(read('src/pages/waitlist/admin.html.tmpl'), {
     csp: csp(WAITLIST.origin),
     api: esc(WAITLIST.api),
   }));

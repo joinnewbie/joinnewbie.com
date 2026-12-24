@@ -19,6 +19,21 @@ function htmlFiles(dir) {
   });
 }
 
+// GitHub Pages serves the whole repo, source included, so a template saved as .html is a live page
+// (an unstyled waitlist form, or the admin page with {{csp}} unfilled). Templates end in
+// .html.tmpl; any .html under src/ fails (src/pages/waitlist/ included).
+function templateHtml(dir) {
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir).flatMap((name) => {
+    const p = join(dir, name);
+    if (statSync(p).isDirectory()) return templateHtml(p);
+    return name.toLowerCase().endsWith('.html') ? [p] : [];
+  });
+}
+for (const p of templateHtml(join(ROOT, 'src'))) {
+  errors.push(`${relative(ROOT, p)}: GitHub Pages would serve this template as a page; name it .html.tmpl`);
+}
+
 // connect-src: 'none' on every page, except pages that load the waitlist's scripts
 // (assets/waitlist/), which get exactly one origin: the waitlist function's, https, never a local
 // address. So a local preview build (WAITLIST_API=http://127.0.0.1:...) can't pass by mistake.
