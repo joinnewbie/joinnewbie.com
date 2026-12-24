@@ -70,8 +70,8 @@ exactly the site without it. Set, `npm run build` adds:
   `npm run check` fails if any other page can connect, or if the origin isn't https or is local.
 
 Its scripts and admin page are copies of the waitlist repo's `web/` files in `assets/waitlist/`
-(`waitlist.css` is the same stylesheet scoped to `.wl`, so it and `site.css` don't clash); its photos are
-in `assets/img/waitlist/`. Don't copy `mock-api.js` (development only). To preview against a local
+(`waitlist.css` is the same stylesheet scoped to `.wl`, so it and `site.css` don't clash); its polaroids are
+coral blocks with inline icons (no photos: Lucy, 2026-12-23). Don't copy `mock-api.js` (development only). To preview against a local
 waitlist stack: `WAITLIST_API=http://127.0.0.1:<port>/functions/v1/waitlist npm run build`, then
 `npm run build` again before committing.
 

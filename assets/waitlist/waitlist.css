@@ -15,6 +15,7 @@
   --pink-text: #CC2698;
   --blue-text: #0071D0;
   --danger: #B42318;
+  --coral-light: #FFE9D8;
   --line: #E6E0C8; --line-soft: #EEEBDD; --slot: #E0D8B8;
   --font-heading: var(--head);
   --font-text: var(--text);
@@ -53,7 +54,10 @@
 
 .wl .pol { display: flex; justify-content: center; margin: 4px 0 0; padding: 8px 0 10px; }
 .wl .pol figure { margin: 0; width: 100px; height: 122px; background: var(--white); padding: 6px 6px 22px; box-shadow: 0 3px 12px rgba(4,6,52,.16); border-radius: 3px; flex: none; }
-.wl .pol img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.wl .pol .tile { width: 100%; height: 100%; background: var(--coral-light); display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 4px; padding: 4px; text-align: center; }
+.wl .pol .tile svg { width: 44%; height: auto; color: var(--coral); flex: none; }
+.wl .pol .tile span { max-width: 80%; font: 700 12px/1.1 var(--font-heading); color: var(--navy); text-wrap: balance; }
 .wl .pol figure:nth-child(1) { transform: rotate(-7deg) translate(12px, 6px); }
 .wl .pol figure:nth-child(2) { transform: rotate(2deg); z-index: 1; position: relative; }
 .wl .pol figure:nth-child(3) { transform: rotate(8deg) translate(-12px, 8px); }
@@ -66,6 +70,8 @@
   .wl .wl-hero .lede { font-size: 20px; }
   .wl .pol { justify-content: flex-start; margin: 30px 0 0 6px; }
   .wl .pol figure { width: 150px; height: 182px; padding: 8px 8px 30px; }
+  .wl .pol .tile { gap: 8px; }
+  .wl .pol .tile span { font-size: 17px; }
 }
 
 /* ---------- the form card ---------- */
