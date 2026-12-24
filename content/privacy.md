@@ -78,8 +78,8 @@ support@joinnewbie.com.
 | **Messages** (text, photos, and events or places you share) | When you send one to a friend | To deliver it to your friend. Each message is checked before it arrives (below). We also keep when you last read each chat and whether you muted it. Sharing an event or place sends a link to it (your friend sees it only if they can see the event or place) |
 | **Photos you send in chats and groups** | When you pick one with the "+" in a chat or group (from your photo library; up to 20 a day) | To show it to your friend, or to members of the group on your side, once the automatic check passes it. It's resized and re-saved on your phone first, which drops location data stored in the photo. We keep its size and which message or group post it belongs to |
 | **Clubs you start, run or join** | When you start a club (name, about, category, who it's for, neighborhood, logo, banner, Instagram, website), join or leave one, or are invited to its team | To show the club page, its events and announcements, and its members |
-| **Proof that a club is yours** | When you start a club, by the method you pick: a message from the club's Instagram account to newbie*'s Instagram, or an email from an address at the club's website domain | So a person at newbie* can check the club is really yours before it goes live. We keep which method you used, the Instagram handle or email address it came from, who checked it, when, and the answer (approved or not, with the reason), plus the short code we ask you to include and any note you add (up to 500 characters). These are deleted if the club is deleted. The message itself stays in newbie*'s Instagram inbox or email inbox |
-| **Groups and group posts** | When you join or leave a group (a club's, or a repeating event's: RSVPing offers "join the group", already ticked), post in it, or read it | To show posts to the group's members, unread dots, and who's in it |
+| **Proof that a club is yours** | When you start a club, by the method you pick: a message from the club's Instagram account to newbie*'s Instagram, an email from an address at the club's website domain, or, where the app offers it, a code we email to an address there | So a person at newbie* can check the club is really yours before it goes live, or you can confirm it with the emailed code. We keep which method you used, the Instagram handle or email address, who checked it (if a person did), when, and the answer (approved or not, with the reason), plus the short code we ask you to include and any note you add (up to 500 characters). These are deleted if the club is deleted. If we email you a code, we also keep the address it went to for up to 3 days, then only a scrambled form of it, to limit how many codes one address gets. The message itself stays in newbie*'s Instagram inbox or email inbox |
+| **Groups and group posts** | When you start, join or leave a group (a club's, one a member started, or a repeating event's: RSVPing offers "join the group", already ticked), invite a friend to one, post in it, or read it | To show posts to the group's members, unread dots, and who's in it. If you start a group, we keep its name, what it's about, how often you meet and who can join. Once the automatic check passes it, people on your side in your city see it, or only people who are invited, if you pick that |
 | **Places you post** (name, category, neighborhood, address, a photo, a description, website, Instagram) | When you post or edit a place | To show the place to everyone in your city, labeled "added by a member". **Your name isn't shown on places you post**; newbie* admins can see who posted each one |
 | **Places you save or have been to** | When you tap "want to try" or "been here" | To keep your lists and count places on your dashboard |
 | **Events and activities you host**: title, details, time, place and address, neighborhood, cover photo, ticket link (organizers and verified clubs only), "how to find us" note, whether it's 21+, whether the exact spot shows on the map, and the map point found for the place, announcements you post on it, and the reason you give if you cancel | When you post, edit, announce on or cancel an event or activity | To publish it to the side you chose, and to tell people going when it changes |
@@ -227,8 +227,8 @@ again to hide the dot; it isn't remembered for next time.
 To put an event or place on the map, the place name or address its host types is turned into
 map coordinates **on the phone, by Apple's geocoder**: Apple receives that text and the city's
 name (not your name or account) and returns coordinates, which we store with the event or place.
-This needs no location permission and the app never asks for one. Hosts can turn off "show the
-exact spot on the map": then members see the event as a circle over its neighborhood, and only
+This needs no location permission. Hosts can turn off "show the exact
+spot on the map": then members see the event as a circle over its neighborhood, and only
 the host, people going and newbie*'s admins get the exact point. The place and address the host
 types still show on the event page to everyone who can see the event, so a host who wants the
 spot private leaves the address out and puts it in "how to find us" (people going only). Events
@@ -255,7 +255,7 @@ companies' own policies apply there.
 | **People going to an event on your side, and its host** | Your messages in its event chat, under your first name, and your messages stay there for them after you leave it (below) |
 | **The friend you message** | Your messages and photos to them, once checked. If either of you blocks the other, the chat (photos too) disappears for both. If you unfriend, it stays readable but nobody can send |
 | **Club teams** (owner, admins, editors) | The club's members (with the month each joined), its team, its banned list and invites, and the club's numbers (members, growth, going counts) |
-| **Group admins** (club owners and admins, or the host of a repeating event) | The group's members and bans; they can remove posts and members |
+| **Group admins** (club owners and admins, the host of a repeating event, or the member who runs a group a member started) | The group's members and bans; they can remove posts and members |
 | **Everyone in your city** | Places, but never who posted them |
 | **Only you** | Your birthday, email, terms record, neighborhoods, visits to other cities, dashboard, check-ins, saved places, chats, friend list, restrictions, settings, and things you've submitted that are still being checked. People on a waitlist don't appear in who's going. You can't see anyone you've blocked or who has blocked you, or banned members |
 | **Your age** | Shown as the age you turn this year, which reveals your birth year but never your birthday |
@@ -312,15 +312,22 @@ sender deletes their account (see "How long we keep it").
 **When something is reported**, the reported content (not the person) is checked again, with the
 reason and any words the reporter added. A clear breach is hidden at once. Whatever the
 check finds, the report stays open until a person at newbie* decides. Three reports about the
-same content from different established accounts within 7 days also hide it until a person looks. Reports about a person (harassment, "I feel unsafe",
-"not who they say they are", "might be under 18") are never decided by software: two of them
-from different people within 7 days pause that person's messages, friend requests and group
-posts until an admin decides, and "I feel unsafe" and "under 18" reports alert our admins at
+same content from different established accounts within 7 days also hide it until a person looks.
+For an event, two such reports for spam are enough.
+
+Reports about a person (harassment, "I feel unsafe",
+"not who they say they are", "might be under 18") are never decided by software. Two of them
+from different people within 7 days do pause that person's messages, friend requests and group
+posts until an admin decides. Only two kinds of report count toward that pause: from someone they
+sent a friend request to, or from a member of at least a week, with an approved photo, who really
+knows them (they're friends, they've written to each other, or both said they were at the same
+event). "I feel unsafe" and "under 18" reports alert our admins at
 once. Three hidden messages within 24 hours pause the sender's messaging until an admin decides.
 
 **Not checked:** the check doesn't look for hateful images or spam. Members can report both.
 
-**Club ownership proof is checked by a person**, not by software (above).
+**Club ownership proof is checked by a person**, unless you confirm the club with a code we email
+to an address at its website (above).
 
 ## Chat before an event
 
@@ -412,7 +419,7 @@ provide their service.
 | Provider | What they do for us | What they receive |
 |---|---|---|
 | **Supabase** | Database, sign-in, photo storage, live chat updates and server functions | Everything listed above, plus technical logs. Live chat updates carry only ids, never message text. Stored in the United States (AWS us-east-2, Ohio) |
-| **Resend** (the sign-in email service) | Sends the sign-in code email, on Supabase's behalf | Your email address and the code email |
+| **Resend** (the sign-in email service) | Sends the sign-in code email, on Supabase's behalf, and the code that confirms a club, where the app offers it | The email address and the code email |
 | **Expo** (Expo Push Service) and **Apple** (Apple Push Notification service) | Deliver notifications to your phone | Your push token and the notification's text, for example an event's title and "starts in 2 hours", "[first name] sent you a message" (never the message), "[first name] wants to be friends", "[club]: new announcement" (never the text), or a badge's name. Getting a token sends your phone's Apple push token to Expo |
 | **Expo** (EAS Update) | Delivers small updates to the app's code between App Store versions | Your phone's request for an update: the app's version and update channel, the platform, a random ID for the app on your phone that Expo's update service makes, and the request's IP address. Nothing about your account |
 | **OpenAI**: the moderation model | Checks everything listed in "How posts, photos and messages are checked", and reported content again | Text (including **private messages**) and photos as links that expire after 120 seconds (the link's path contains your account ID). No emails; your first name only when it's the thing being checked |

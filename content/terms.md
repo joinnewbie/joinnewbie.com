@@ -144,7 +144,8 @@ to the event. Everything in section 6 applies to found events too.
   member with their own account. There are no shared club logins.
 - **Show us the club is yours.** Before a club goes live, its owner proves they run it: a message
   from the club's Instagram, or an email from an address at the club's website. A person at
-  newbie* checks it. Don't start a club for a group, business or brand you don't run.
+  newbie* checks it, or, where the app offers it, you confirm with a code we email to an address
+  at the club's website. Don't start a club for a group, business or brand you don't run.
 - **Joining a club.** Members join a club to see its events and announcements; joining a club
   also joins its group (section 10). A club can be for one side or for everyone.
 - **Organizers are responsible for their club**: its page (name, description, logo, banner,
@@ -164,8 +165,11 @@ to the event. Everything in section 6 applies to found events too.
 
 ## 10. Groups
 
-- **Groups belong to a club or to a repeating event.** A club's group is run by its organizers; a
-  repeating event's group by its host. Members start no groups of their own at launch.
+- **Groups belong to a club or a repeating event, or are started by a member.** A club's group is
+  run by its organizers, a repeating event's group by its host, and a member's group by the member
+  who started it.
+- **Starting a group.** Any member with an approved photo can start one, for people on their side:
+  anyone in their city, or only people who are invited. It's checked before anyone else sees it.
 - **Members can post** in their groups once they have an approved photo. Posts are checked
   before anyone else sees them. Club announcements show in the club's group.
 - **Group admins can** pin and remove posts, and remove or block members from the group.
@@ -177,11 +181,14 @@ to the event. Everything in section 6 applies to found events too.
   to the same event as you (or within 30 days after it), or who's in the same group or club. In
   settings you can open it to anyone on your side. Either way, requests stay on your side.
   Ignoring a request is silent. Unfriending is silent.
-- **Messages** are between friends only. You can send text and photos, and share an event or
+- **One-to-one messages** are between friends only. You can send text and photos, and share an event or
   a place. Each message, photos included, is checked by an automatic service before it arrives;
   a message that breaks the community rules isn't delivered, and if the check isn't available,
   messages wait and may not be sent.
-- **Nobody at newbie\* reads your messages** unless one is reported. A reported message is kept,
+- **Event chats.** People going to a one-time event, and its host, can write in its chat, each side
+  in its own. It's text only, open from a day before the event to a day after, and each message is
+  checked before it shows. The people in the chat can read it, and so can newbie*'s admins.
+- **Nobody at newbie\* reads your messages to friends** unless one is reported. A reported message is kept,
   as it was when reported, for our team to review, even if it's later unsent.
 - **You can unsend** your own messages, mute a chat, or report or block the other person from
   the chat. A block hides the chat for both of you.

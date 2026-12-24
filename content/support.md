@@ -163,11 +163,15 @@ ignore a request, they aren't told, and they can't ask again for 30 days.
 ### when can i message someone?
 
 Once you're friends: one of you sends a request and the other accepts. Nobody can message you
-until you've both said yes. Tap "+" in a chat to send a photo, or to share an
+one to one until you've both said yes. Tap "+" in a chat to send a photo, or to share an
 event or a place.
 
+When you're going to a one-time event, you can also write in its chat with the people going on
+your side. It's text only, and it's open from a day before the event to a day after.
+
 Messages, photos included, are checked automatically before they arrive. Nobody at newbie\*
-reads your chats unless a message is reported. To take back a message you sent, touch and hold
+reads your chats with friends unless a message is reported. Our admins can read event chats, as
+they can groups. To take back a message you sent, touch and hold
 it, then tap "unsend".
 
 ### how do i mute a chat, a group or a club?
@@ -206,7 +210,9 @@ yourself first. Then:
    the club's Instagram, use an email at the club's website, or tell us another way and we'll get
    in touch.
 
-A real person checks every club before it goes live, usually within a day. You can start one
+A real person checks that the club is yours before it goes live, usually within a day. If the app
+offers to email a code to an address at the club's website, typing in that code confirms it right
+away instead. You can start one
 club a week. A club for both sides needs you to be past your first two weeks.
 
 ### how do i add co-organizers?
@@ -338,8 +344,9 @@ and blocks.
 - **Announcements you sent** for a club stay as the club's.
 - **Reports you sent** stay, without your name, so we can still act on them.
 - **Reports other members sent about you** stay, with their snapshots of what was reported, for
-  safety and with no fixed end date (copies of reported photos go 180 days after the report is
-  closed).
+  safety and with no fixed end date (copies of reported profile, event, place and club photos go
+  180 days after the report is closed; a reported photo from a chat or group stays with the
+  report).
 - **Our log of moderation decisions** about what you posted stays too. When your account is
   deleted, we remove anything in it that could quote you.
 - You can sign up again with the same email, as a new account, unless the account was banned.
