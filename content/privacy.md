@@ -1,4 +1,4 @@
-**Effective date:** December 23, 2026  ·  **Last updated:** December 23, 2026
+**Effective date:** December 24, 2026  ·  **Last updated:** December 24, 2026
 
 ## Who we are
 
@@ -78,14 +78,14 @@ support@joinnewbie.com.
 | **Messages** (text, photos, and events or places you share) | When you send one to a friend | To deliver it to your friend. Each message is checked before it arrives (below). We also keep when you last read each chat and whether you muted it. Sharing an event or place sends a link to it (your friend sees it only if they can see the event or place) |
 | **Photos you send in chats and groups** | When you pick one with the "+" in a chat or group (from your photo library; up to 20 a day) | To show it to your friend, or to members of the group on your side, once the automatic check passes it. It's resized and re-saved on your phone first, which drops location data stored in the photo. We keep its size and which message or group post it belongs to |
 | **Clubs you start, run or join** | When you start a club (name, about, category, who it's for, neighborhood, logo, banner, Instagram, website), join or leave one, or are invited to its team | To show the club page, its events and announcements, and its members |
-| **Proof that a club is yours** | When you start a club, by the method you pick: a message from the club's Instagram account to newbie*'s Instagram, or an email from an address at the club's website domain | So a person at newbie* can check the club is really yours before it goes live. We keep which method you used, the Instagram handle or email address it came from, who checked it, when, and the answer (approved or not, with the reason), plus the short code we ask you to include and any note you add (up to 500 characters). These are deleted if the club is deleted. The message itself stays in newbie*'s Instagram inbox or email inbox |
-| **Groups and group posts** | When you join or leave a group (a club's, or a repeating event's: RSVPing offers "join the group", already ticked), post in it, or read it | To show posts to the group's members, unread dots, and who's in it |
+| **Proof that a club is yours** | When you start a club, by the method you pick: a message from the club's Instagram account to newbie*'s Instagram, an email from an address at the club's website domain, or, where the app offers it, a code we email to an address there | So a person at newbie* can check the club is really yours before it goes live, or you can confirm it with the emailed code. We keep which method you used, the Instagram handle or email address, who checked it (if a person did), when, and the answer (approved or not, with the reason), plus the short code we ask you to include and any note you add (up to 500 characters). These are deleted if the club is deleted. If we email you a code, we also keep the address it went to for up to 3 days, then only a scrambled form of it (unless it confirmed your club: then it's kept with the proof), to limit how many codes one address gets. The message itself stays in newbie*'s Instagram inbox or email inbox |
+| **Groups and group posts** | When you start, join or leave a group (a club's, one a member started, or a repeating event's: RSVPing offers "join the group", already ticked), invite a friend to one, post in it, or read it | To show posts to the group's members, unread dots, and who's in it. If you start a group, we keep its name, what it's about, how often you meet and who can join. Once the automatic check passes it, people on your side in your city see it, or only people who are invited, if you pick that |
 | **Places you post** (name, category, neighborhood, address, a photo, a description, website, Instagram) | When you post or edit a place | To show the place to everyone in your city, labeled "added by a member". **Your name isn't shown on places you post**; newbie* admins can see who posted each one |
 | **Places you save or have been to** | When you tap "want to try" or "been here" | To keep your lists and count places on your dashboard |
 | **Events and activities you host**: title, details, time, place and address, neighborhood, cover photo, ticket link (organizers and verified clubs only), "how to find us" note, whether it's 21+, whether the exact spot shows on the map, and the map point found for the place, announcements you post on it, and the reason you give if you cancel | When you post, edit, announce on or cancel an event or activity | To publish it to the side you chose, and to tell people going when it changes |
 | **"My city isn't here" requests** | When you name a city that isn't on the list | So an admin can add it. Deleted once an admin adds the city or dismisses the request |
 | **Counts for daily limits** | Each time you post, report, add a photo, ask for a review, and similar | To enforce daily limits (for example 3 events a day), so one account can't flood the app |
-| **Events found by newbie* you go to** | When you RSVP, check in or say hi, as for any event | The same as any event (above). A found event has no member host (the admin who posted it is recorded as its host), so no member sees its guest list as a host; nothing about you goes to the original organizer or listing |
+| **Events found by newbie\* you go to** | When you RSVP, check in or say hi, as for any event | The same as any event (above). A found event has no member host (the admin who posted it is recorded as its host), so no member sees its guest list as a host; nothing about you goes to the original organizer or listing |
 | **Sharing an event or club, and inviting a friend** | When you tap share, "bring a friend?", or "invite a friend" (sign-up, community, settings, and empty screens) | Nothing new is stored on our servers. The app opens iPhone's share sheet with a short message you can change: for an event or club, with a joinnewbie.com link to it (the link carries the event's or club's ID, not yours); for an invite, with joinnewbie.com itself (no ID). You pick who gets it. We don't see who you send it to, or whether you send it. The phone remembers which events it showed "bring a friend?" for, so it shows once per event |
 
 ### Safety and moderation
@@ -218,7 +218,8 @@ chosen neighborhoods first. Pins are events and places, never people. The map is
 Maps, so Apple receives the map area being looked at (not who is looking).
 
 **"You are here" (optional).** A "show me" button on the map asks for your location
-the first time you tap it. If you allow it, Apple Maps shows your dot and the map moves to it.
+the first time you tap it. If you allow it, Apple Maps shows your dot and the map moves to it,
+so the map area Apple receives (above) is then the one around you.
 Your location stays on your phone: newbie* never sends it to our servers or anyone else, never
 stores it, never puts it in analytics, and never shows it to other members. Tap the button
 again to hide the dot; it isn't remembered for next time.
@@ -226,8 +227,8 @@ again to hide the dot; it isn't remembered for next time.
 To put an event or place on the map, the place name or address its host types is turned into
 map coordinates **on the phone, by Apple's geocoder**: Apple receives that text and the city's
 name (not your name or account) and returns coordinates, which we store with the event or place.
-This needs no location permission and the app never asks for one. Hosts can turn off "show the
-exact spot on the map": then members see the event as a circle over its neighborhood, and only
+This needs no location permission. Hosts can turn off "show the exact
+spot on the map": then members see the event as a circle over its neighborhood, and only
 the host, people going and newbie*'s admins get the exact point. The place and address the host
 types still show on the event page to everyone who can see the event, so a host who wants the
 spot private leaves the address out and puts it in "how to find us" (people going only). Events
@@ -249,12 +250,12 @@ companies' own policies apply there.
 | **Someone you send a friend request to** | Your profile, and where you met (the event, group or club) |
 | **Hosts** | Who's going to their event and who's on its waitlist, the profiles of people going for 30 days after it, and who checked in (they can correct it for 7 days). Not your age or birthday, including for 21+ events |
 | **People going to an event you RSVP to on a visit**, and its host | That you're visiting and the city you're visiting from ("maya · visiting from LA"), next to your name on that event's who's going. Not your visit's dates, and nothing on your profile. Before your visit's first day you show only once you RSVP, and a visitor who hasn't RSVPed sees how many are going, not who |
-| **People who see an event found by newbie*** | The usual who's-going faces on your side (above). There's no member host: the admin who posted it is recorded as its host, and newbie*'s admins see who's going, as for every event |
+| **People who see an event found by newbie\*** | The usual who's-going faces on your side (above). There's no member host: the admin who posted it is recorded as its host, and newbie*'s admins see who's going, as for every event |
 | **Members who haven't RSVPed** | How many people are going; on your own side, some first names and first photos (above) |
 | **People going to an event on your side, and its host** | Your messages in its event chat, under your first name, and your messages stay there for them after you leave it (below) |
 | **The friend you message** | Your messages and photos to them, once checked. If either of you blocks the other, the chat (photos too) disappears for both. If you unfriend, it stays readable but nobody can send |
 | **Club teams** (owner, admins, editors) | The club's members (with the month each joined), its team, its banned list and invites, and the club's numbers (members, growth, going counts) |
-| **Group admins** (club owners and admins, or the host of a repeating event) | The group's members and bans; they can remove posts and members |
+| **Group admins** (club owners and admins, the host of a repeating event, or the member who runs a group a member started) | The group's members and bans; they can remove posts and members |
 | **Everyone in your city** | Places, but never who posted them |
 | **Only you** | Your birthday, email, terms record, neighborhoods, visits to other cities, dashboard, check-ins, saved places, chats, friend list, restrictions, settings, and things you've submitted that are still being checked. People on a waitlist don't appear in who's going. You can't see anyone you've blocked or who has blocked you, or banned members |
 | **Your age** | Shown as the age you turn this year, which reveals your birth year but never your birthday |
@@ -262,7 +263,7 @@ companies' own policies apply there.
 | **Event covers and details** | Once approved: members of the event's side (or everyone, if it's for everyone) |
 | **The "how to find us" note** | The host, admins, and people going (not the waitlist). Never copied into notifications |
 | **Reports** | You (your own) and our admins. The person you report is never told who reported them |
-| **newbie* admins** (the people newbie* appoints) | All profiles, including banned ones; every event, club, group and place, including ones waiting for review; who posted each place; every RSVP and waitlist; every "how to find us" note; all reports and their snapshots; posts and photos waiting for review; everyone's moderation history and the reasons admins recorded; limits on accounts; "my city isn't here" requests. photos in groups (like group posts); every event chat (below); **not** your messages or the photos in them (unless one is reported: then the admin sees that message's snapshot, and the photo), your birthday, your email in the app, or your neighborhoods |
+| **newbie\* admins** (the people newbie* appoints) | All profiles, including banned ones; every event, club, group and place, including ones waiting for review; who posted each place; every RSVP and waitlist; every "how to find us" note; all reports and their snapshots; posts and photos waiting for review; everyone's moderation history and the reasons admins recorded; limits on accounts; "my city isn't here" requests. photos in groups (like group posts); every event chat (below); **not** your messages or the photos in them (unless one is reported: then the admin sees that message's snapshot, and the photo), your birthday, your email in the app, or your neighborhoods |
 
 Your side isn't written on your profile, but members can infer it from the events, clubs and
 groups you're in.
@@ -273,7 +274,7 @@ Before other members see these, they're sent to an automatic moderation service 
 moderation model): a new or edited event or activity (its text and cover photo), a "how to find
 us" note, a host's announcement on an event, the reason a host gives when canceling an event,
 your first name, your bio (and hometown and job or school), each profile photo, your Instagram handle, a club page (its text, logo and banner), a
-club announcement, a group post, a message in an event's chat, a place (its text and photo), every message, and every photo
+club announcement, a group a member starts (its name, what it's about and how often it meets), a group post, a message in an event's chat, a place (its text and photo), every message, and every photo
 sent in a chat or a group. Your email isn't sent, and your first name is sent only when it's the
 thing being checked. Photos are sent as a link that expires after two minutes; the link's address
 includes your account ID.
@@ -303,23 +304,30 @@ Until a post is approved, only you can see it, marked "we're checking this", and
 edit, everyone else keeps seeing the version approved before. Admins can open posts and photos
 waiting for review. An admin's reason is recorded but not shown to you.
 
-**Nobody at newbie* reads private messages** unless one is reported. When a message is
+**Nobody at newbie\* reads private messages** unless one is reported. When a message is
 reported, our admins see a copy of it (and only it), taken when it was reported. When it's a
 photo, the report keeps the photo itself, so admins can still open it after it's unsent or its
 sender deletes their account (see "How long we keep it").
 
 **When something is reported**, the reported content (not the person) is checked again, with the
-reason and any words the reporter added. A clear breach is hidden at once; anything else waits
-for a person. Three reports about the same content from different established accounts within 7
-days also hide it until a person looks. Reports about a person (harassment, "I feel unsafe",
-"not who they say they are", "might be under 18") are never decided by software: two of them
-from different people within 7 days pause that person's messages, friend requests and group
-posts until an admin decides, and "I feel unsafe" and "under 18" reports alert our admins at
+reason and any words the reporter added. A clear breach is hidden at once. Whatever the
+check finds, the report stays open until a person at newbie* decides. Three reports about the
+same content from different established accounts within 7 days also hide it until a person looks.
+For an event, two such reports for spam are enough.
+
+Reports about a person (harassment, "I feel unsafe",
+"not who they say they are", "might be under 18") are never decided by software. Two of them
+from different people within 7 days do pause that person's messages, friend requests and group
+posts until an admin decides. Only two kinds of report count toward that pause: from someone they
+sent a friend request to, or from a member of at least a week, with an approved photo, who really
+knows them (they're friends, they've written to each other, or both said they were at the same
+event). "I feel unsafe" and "under 18" reports alert our admins at
 once. Three hidden messages within 24 hours pause the sender's messaging until an admin decides.
 
 **Not checked:** the check doesn't look for hateful images or spam. Members can report both.
 
-**Club ownership proof is checked by a person**, not by software (above).
+**Club ownership proof is checked by a person**, unless you confirm the club with a code we email
+to an address at its website (above).
 
 ## Chat before an event
 
@@ -369,7 +377,7 @@ This is paid placement inside newbie*, not a sale of your data.
 
 ## Events found by newbie*
 
-Some events are **found by newbie***: newbie* finds them in public listings (such as a city's
+Some events are **found by newbie\***: newbie* finds them in public listings (such as a city's
 park calendar or an official event listing) and posts them, so there's something to do in
 every city. They're labeled "found by newbie*", and the event page shows where each came from,
 with "details" to the original listing. An admin posts each one by hand: they paste the
@@ -411,7 +419,7 @@ provide their service.
 | Provider | What they do for us | What they receive |
 |---|---|---|
 | **Supabase** | Database, sign-in, photo storage, live chat updates and server functions | Everything listed above, plus technical logs. Live chat updates carry only ids, never message text. Stored in the United States (AWS us-east-2, Ohio) |
-| **Resend** (the sign-in email service) | Sends the sign-in code email, on Supabase's behalf | Your email address and the code email |
+| **Resend** (the sign-in email service) | Sends the sign-in code email, on Supabase's behalf, and the code that confirms a club, where the app offers it | The email address and the code email |
 | **Expo** (Expo Push Service) and **Apple** (Apple Push Notification service) | Deliver notifications to your phone | Your push token and the notification's text, for example an event's title and "starts in 2 hours", "[first name] sent you a message" (never the message), "[first name] wants to be friends", "[club]: new announcement" (never the text), or a badge's name. Getting a token sends your phone's Apple push token to Expo |
 | **Expo** (EAS Update) | Delivers small updates to the app's code between App Store versions | Your phone's request for an update: the app's version and update channel, the platform, a random ID for the app on your phone that Expo's update service makes, and the request's IP address. Nothing about your account |
 | **OpenAI**: the moderation model | Checks everything listed in "How posts, photos and messages are checked", and reported content again | Text (including **private messages**) and photos as links that expire after 120 seconds (the link's path contains your account ID). No emails; your first name only when it's the thing being checked |
@@ -467,8 +475,8 @@ rules say).
 
   Still not deleted on a schedule: delivered messages, notifications, past RSVPs and check-ins,
   friend requests that were accepted, the decision on each thing you submitted, reports and
-  their snapshots, and lifted restrictions. They stay until your account is deleted (reports
-  and decisions about you stay longer, below).
+  their snapshots, and lifted restrictions. They stay until your account is deleted (reports,
+  and decisions about you, stay longer, below).
 - **When you delete your account** (profile → settings (the gear) → delete account), it happens at once, with no
   waiting period. We delete: your sign-in record and email, profile, birthday, photos (the
   files), interests, bio, Instagram handle, neighborhoods, settings, RSVPs, check-ins, badges and
@@ -476,7 +484,7 @@ rules say).
   a notice), your repeating events and their groups, your friendships and friend requests (both
   ways), **your chats, including the other person's messages and photos in them** (there's
   nobody left to talk to), your group memberships and the posts and photos you wrote in groups and your messages in event chats, places you saved, places
-  you posted that never went live, notifications, push tokens, blocks, reports you filed, reviews
+  you posted that never went live, notifications, push tokens, blocks, reviews
   you asked for, limits on your account, and everything you submitted for checking (a log of the
   decisions stays, without any reason that could quote what you wrote; below). Every file you
   uploaded goes too (profile photos, event covers, photos of places that never went live, the
@@ -486,6 +494,9 @@ rules say).
 - **Clubs you own** go to the club's longest-serving admin. With no admin, the club is closed
   and its upcoming events are cancelled with the usual notice (a club that never went live is
   removed).
+- **Groups you started**, if you still run them, go to the group's longest-standing member and keep
+  their name and description. With nobody left, the group is closed (a group that never went live
+  is removed).
 - **What stays after you delete your account:**
   - "[event] has been cancelled" notices sent to people going to your events, which keep the
     event's title;
@@ -495,6 +506,9 @@ rules say).
   - corrections a club's team made to who came to the club's events;
   - a photo you sent in a chat or group that someone reported: it's kept with the report, for
     our admins only, while the report exists;
+  - reports you filed, without your name, so we can still act on them (someone may be in danger).
+    They keep the reason you picked, anything you wrote and the snapshot of what you reported,
+    for as long as any other report;
   - reports other members filed about you, with their snapshots, and copies of any of your
     other photos they reported (kept until 180 days after the report is closed);
   - the log of moderation decisions about what you posted, and any warning, take-down or ban:
