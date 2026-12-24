@@ -62,8 +62,12 @@ city and neighborhoods.
 
 ### do you use my location?
 
-No. newbie\* knows your city and nothing more. The map on explore shows events, clubs and
-places, never people, and it doesn't use your phone's location.
+Only if you ask, and only on your phone. On explore's map, tap the arrow ("show me") and your
+iPhone asks if newbie\* can use your location. Say yes, and you'll see a dot where you are. Your
+location is never sent to us, stored or shown to anyone. Tap the arrow again to hide the dot.
+
+If you say no, or never tap it, the map stays on the neighborhoods you picked, or your city. The
+map shows events, clubs and places, never other people.
 
 
 ## events and plans

@@ -218,7 +218,8 @@ chosen neighborhoods first. Pins are events and places, never people. The map is
 Maps, so Apple receives the map area being looked at (not who is looking).
 
 **"You are here" (optional).** A "show me" button on the map asks for your location
-the first time you tap it. If you allow it, Apple Maps shows your dot and the map moves to it.
+the first time you tap it. If you allow it, Apple Maps shows your dot and the map moves to it,
+so the map area Apple receives (above) is then the one around you.
 Your location stays on your phone: newbie* never sends it to our servers or anyone else, never
 stores it, never puts it in analytics, and never shows it to other members. Tap the button
 again to hide the dot; it isn't remembered for next time.

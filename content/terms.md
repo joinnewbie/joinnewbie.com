@@ -225,9 +225,12 @@ going.
 
 ## 14. The map and your location
 
-- **newbie\* doesn't use your phone's location.** You pick your city, and if you like, the
+- **newbie\* doesn't collect your location.** You pick your city, and if you like, the
   neighborhoods you want to see first. "Near you" means your city and your chosen
   neighborhoods.
+- **Seeing yourself on the map is optional.** If you tap "show me" (the arrow on explore's map)
+  and allow it, your phone shows a dot where you are. Your location stays on your phone: it's
+  never sent to us, stored or shown to other members.
 - **The map** on explore shows events, clubs and places, never people. Where a pin goes comes
   from the place written on the event or place, so it can be approximate or wrong. Check the
   address before you go.
