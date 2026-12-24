@@ -110,7 +110,7 @@
     invalid_email: "that email doesn't look right. check it and try again.",
     invalid_phone: "that phone number doesn't look right. it's optional, so you can leave it blank.",
     invalid_city: "pick your city, or choose \"somewhere else\" and type it.",
-    invalid_side: "pick a side: girls' side or guys' side.",
+    invalid_side: "pick a side: girls' side, guys' side or non-binary side.",
     invalid_interests: "one of those interests didn't work. untick it and try again.",
     consent_required: "tick the box so we can email you about your seat.",
     text_consent_needs_phone: "add a phone number for texts, or untick the texts box.",

@@ -17,6 +17,8 @@ const INTERESTS = ["running", "coffee", "brunch", "hiking", "music", "beach", "c
   "entrepreneurship", "climbing", "martial-arts", "skiing", "surfing"];
 const label = (slug) => (slug === "art" ? "art & culture" : slug === "beer-and-bars" ? "beer & bars" : slug.replaceAll("-", " "));
 
+const SIDES = { women: "girls' side", men: "guys' side", nonbinary: "non-binary side" };
+
 const ERRORS = {
   not_signed_in: "You're signed out. Sign in again.",
   link_expired: "That sign-in link has expired or was already used. Ask for a new one.",
@@ -170,7 +172,7 @@ async function loadSummary() {
   const rows = (table, items, cells) => table.replaceChildren(...items.map((x) => el("tr", {}, ...cells(x).map((c) => el("td", {}, c)))));
   rows($("#by-city"), s.by_city, (x) => [x.city, x.people]);
   rows($("#by-source"), s.by_source, (x) => [x.source, x.people]);
-  rows($("#by-side"), Object.entries(s.by_side), ([side, n]) => [side === "women" ? "girls' side" : "guys' side", n]);
+  rows($("#by-side"), Object.entries(s.by_side), ([side, n]) => [SIDES[side] || side, n]);
   rows($("#inviters"), s.top_inviters, (x) => [
     el("button", { class: "inviter", type: "button", text: x.first_name, title: `show who ${x.first_name} invited`,
       onclick: () => { selectTab("people"); setFilter("people", "invited_by", x.ref_code); } }),
@@ -214,7 +216,7 @@ function filterForm(name) {
   f.append(
     sel("early_access", "early access", status),
     sel("city", "city", [["", "any city"], ...CITIES.map((c) => [c, c])]),
-    sel("side", "side", [["", "both"], ["women", "girls' side"], ["men", "guys' side"]]),
+    sel("side", "side", [["", "all"], ...Object.entries(SIDES)]),
     sel("interest", "into", [["", "anything"], ...INTERESTS.map((i) => [i, label(i)])]),
     sel("club", "club", [["", "any or none"], ["any", "joined through a club"], ["none", "no club"], ...clubs.map((c) => [String(c.id), c.name])]),
     sel("confirmed", "email", [["", "any"], ["yes", "confirmed"], ["no", "not confirmed"]]),
@@ -279,7 +281,7 @@ function renderList(name) {
       onchange: () => updateCount(name) }))) : null,
     el("td", {}, el("b", { text: p.first_name }), el("br"), el("span", { class: "note", text: p.email })),
     el("td", { text: p.city }),
-    el("td", {}, el("span", { class: `tag ${p.side}`, text: p.side === "women" ? "girls'" : "guys'" })),
+    el("td", {}, el("span", { class: `tag ${p.side}`, text: (SIDES[p.side] || p.side).replace(/ side$/, "") })),
     el("td", { text: (p.interests || []).map(label).join(", ") }),
     early ? el("td", { class: "why", text: p.early_access_why || "" }) : el("td", { text: `${p.seat}${p.friends_count ? ` (${p.friends_count} friends)` : ""}` }),
     el("td", {}, p.confirmed ? el("span", { class: "tag", text: "confirmed" }) : el("span", { class: "tag no", text: "not confirmed" }),

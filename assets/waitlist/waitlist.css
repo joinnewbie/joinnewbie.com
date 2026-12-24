@@ -119,6 +119,7 @@
 .wl .choices.wide .choice span { width: 100%; font-weight: 600; min-height: 48px; white-space: nowrap; padding: 6px 10px; }
 .wl .choice.women input:checked + span { background: var(--pink); border-color: var(--pink); color: var(--navy); }
 .wl .choice.men input:checked + span { background: var(--blue); border-color: var(--blue); color: var(--navy); }
+.wl .choice.nonbinary input:checked + span { background: var(--purple); border-color: var(--purple); color: var(--navy); }
 .wl .choices[aria-invalid="true"] .choice span, .wl fieldset.bad .choice span { border-color: var(--danger); }
 .wl .more { min-height: var(--tap); padding: 6px 16px; border-radius: var(--radius-pill); border: 1.5px dashed var(--slot); background: transparent; font-size: 15px; font-weight: 600; cursor: pointer; }
 

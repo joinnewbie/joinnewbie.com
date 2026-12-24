@@ -1,4 +1,4 @@
-**Last updated:** December 14, 2026
+**Last updated:** December 24, 2026
 
 ## the short version
 
@@ -39,8 +39,8 @@ If someone is in danger, call 911.
   to go.
 - Tell the truth about the time, place, cost and who it's for. If plans change, post an update
   or cancel, so nobody shows up to nothing.
-- Pick the right side. "Girls only" and "guys only" posts are for that side; "everyone" is for
-  both.
+- Pick the right side. "Girls only", "guys only" and "non-binary only" posts are for that side;
+  "everyone" is for all sides.
 - No selling, spam, ads, pyramid schemes or asking people for money. Paid events are fine with
   an honest ticket link.
 - Places are for spots you genuinely recommend. Places shown first because a business paid are
