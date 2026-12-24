@@ -1,9 +1,9 @@
-**Effective date:** December 15, 2026  ·  **Last updated:** December 15, 2026
+**Effective date:** December 23, 2026  ·  **Last updated:** December 23, 2026
 
 ## Who we are
 
-newbie* is an iPhone app for people who are new to a city (or just looking for their people)
-to find in-person events, activities, clubs, groups and places, and to make friends there. It is
+newbie* is an iPhone app for finding your people, wherever you live: in-person events,
+activities, clubs, groups and places, and friends to go with. It is
 run by newbie LLC, a Minnesota limited liability company, 18202 Minnetonka Boulevard, Deephaven, MN 55391
 ("newbie*", "we", "us"). Our website is joinnewbie.com.
 
@@ -30,8 +30,9 @@ support@joinnewbie.com.
 - Before an event, the people going on your side (and the host) can chat in its event chat.
   It's text only, open from a day before to a day after, and our admins can read it, as they
   can groups.
-- We check events, clubs, posts, places, bios, Instagram handles, photos and messages before
-  other members see them, and anyone can report or block.
+- We check events, clubs, posts, places, first names, bios, Instagram handles, photos and
+  messages before other members see them, with an automatic service from OpenAI, and anyone can
+  report or block.
 - Some places are "featured": a local business paid for them to be shown first, and they say
   so. Businesses never get your data. We don't sell your data, use advertising networks, or
   track you across other apps.
@@ -41,6 +42,7 @@ support@joinnewbie.com.
 - When the app crashes, it sends us a report about what went wrong (not what you wrote), and it
   counts which features get used (like "RSVPed" or "opened an event", never which event or who).
   Both use your account ID, never your name or email, and only once you've agreed to the terms.
+  You can turn app stats off in settings at any time.
 
 ## What we collect, and why
 
@@ -52,7 +54,7 @@ support@joinnewbie.com.
 | **Sign-in records** | Each time you sign in or the app refreshes your session | To keep you signed in and protect your account. Our hosting provider records the time, and may record your IP address and device type |
 | **Birthday** | Sign-up (the first question after your email) | To check you're 18 or over, to work out the age shown on your profile, to check you're 21 or over when you RSVP to an event marked 21+, and, if someone has set ages they want to meet for friends, to check whether you're in that range (they're never told your birthday, and you're never told their setting) |
 | **Terms you accepted** | Sign-up ("our promise") | Records which version of the terms you agreed to, and when |
-| **First name** | Sign-up (editable) | Shown on your profile, in who's going, in groups, clubs, chats and friend requests. Saved as you type it; it isn't sent to the automatic check |
+| **First name** | Sign-up (editable) | Shown on your profile, in who's going, in groups, clubs, chats and friend requests. Checked by the automatic check before others see it, like your bio: until it passes, others see your initial (or, after a change, your previous name) |
 | **Photos of you** (up to 6) | Sign-up (one) and edit profile; you pick them with the iPhone's photo picker | Shown on your profile so people can recognise you. An approved photo is needed before you can post, send friend requests or messages, or start a club |
 | **Side** (the girls' side or the guys' side) | Sign-up; only we can change it later, if you ask | Decides which events, clubs and groups you see and post to, and who you can friend and message (only your own side) |
 | **City, and the month you moved there** | Sign-up (editable); you pick from a list of US cities. If yours isn't listed, you can tell us its name | To show what's on in your city, and "new to [city] since [month]" on your profile |
@@ -106,7 +108,7 @@ support@joinnewbie.com.
 | **Notifications we've sent you** | When something happens you asked to hear about | Shown in the app's bell, so you see them even with push off |
 | **Technical logs** | Every request to our servers | Our hosting provider keeps logs (such as IP address, time and the request made) to run and secure the service |
 | **Crash reports**: what went wrong (the error's type and a cleaned-up message), where in the app's code, which screen (its kind, such as "an event", never which one), the app version, phone model and iOS version, with your account ID once you've agreed to the terms | When the app crashes or something fails | To find and fix bugs |
-| **How you use the app**: actions such as RSVPing, filing a report, posting, changing a setting, and which kinds of screens you open, with your account ID | From the moment you agree to the terms (never before) | To understand which features work and whether people come back |
+| **How you use the app**: actions such as RSVPing, filing a report, posting, changing a setting, and which kinds of screens you open, with your account ID | From the moment you agree to the terms (never before), until you turn "share app stats" off | To understand which features work and whether people come back |
 
 See "Crash reports and app stats" below for exactly what is and isn't sent.
 
@@ -132,13 +134,20 @@ See "Crash reports and app stats" below for exactly what is and isn't sent.
 
 ### Crash reports and app stats
 
-The app sends crash reports to Sentry and app stats to PostHog, starting with its next version;
-earlier versions send neither.
+The app sends crash reports to Sentry and app stats to PostHog.
 
 **Who it's about.** Your account ID, and only once you've agreed to the terms (the end of
 sign-up). Before that, the app sends no app stats at all, and a crash report says only
 "anonymous". When you sign out or delete your account, the app forgets the ID and starts a new,
 unlinked one for whoever signs in next.
+
+**Turning app stats off.** Settings → privacy and safety → "share app stats". This switch is how
+you withdraw your consent to app stats, at any time. Off stops app
+stats from that phone at once: nothing more goes to PostHog, anything still waiting to go is
+dropped, and the random ID for the app on your phone is replaced, so if you turn it back on, the
+new stats aren't linked to the old ones. The choice is kept on that phone (turn it off on each
+phone you use). Crash reports still come to us when something breaks, so we can fix it; they
+don't include app stats.
 
 **Crash reports (Sentry)** contain: the error's type and its message with anything that could be
 personal taken out (email addresses, @handles, phone numbers, IDs, codes and long numbers, links'
@@ -262,10 +271,16 @@ groups you're in.
 
 Before other members see these, they're sent to an automatic moderation service (OpenAI's
 moderation model): a new or edited event or activity (its text and cover photo), a "how to find
-us" note, a host's announcement on an event, your bio (and hometown and job or school), each profile photo, your Instagram handle, a club page (its text, logo and banner), a
+us" note, a host's announcement on an event, the reason a host gives when canceling an event,
+your first name, your bio (and hometown and job or school), each profile photo, your Instagram handle, a club page (its text, logo and banner), a
 club announcement, a group post, a message in an event's chat, a place (its text and photo), every message, and every photo
-sent in a chat or a group. Your name and email aren't sent. Photos are sent as a link that
-expires after two minutes; the link's address includes your account ID.
+sent in a chat or a group. Your email isn't sent, and your first name is sent only when it's the
+thing being checked. Photos are sent as a link that expires after two minutes; the link's address
+includes your account ID.
+
+You agree to this check on sign-up's "our promise" step, which says, under "an automatic check":
+
+> Before anyone else sees them, your posts, photos, name, bio and messages are checked by an automated tool from OpenAI, for anything that breaks the community rules.
 
 - If the check flags something, it isn't published (a message isn't delivered). No person looks
   at it first. You see "not approved", "not posted" or "not sent: this breaks the community
@@ -302,9 +317,7 @@ from different people within 7 days pause that person's messages, friend request
 posts until an admin decides, and "I feel unsafe" and "under 18" reports alert our admins at
 once. Three hidden messages within 24 hours pause the sender's messaging until an admin decides.
 
-**Not checked:** your first name (it shows straight away), and the reason a host gives when
-cancelling an event. Members can report either. The check also doesn't look for hateful images
-or spam.
+**Not checked:** the check doesn't look for hateful images or spam. Members can report both.
 
 **Club ownership proof is checked by a person**, not by software (above).
 
@@ -400,7 +413,8 @@ provide their service.
 | **Supabase** | Database, sign-in, photo storage, live chat updates and server functions | Everything listed above, plus technical logs. Live chat updates carry only ids, never message text. Stored in the United States (AWS us-east-2, Ohio) |
 | **Resend** (the sign-in email service) | Sends the sign-in code email, on Supabase's behalf | Your email address and the code email |
 | **Expo** (Expo Push Service) and **Apple** (Apple Push Notification service) | Deliver notifications to your phone | Your push token and the notification's text, for example an event's title and "starts in 2 hours", "[first name] sent you a message" (never the message), "[first name] wants to be friends", "[club]: new announcement" (never the text), or a badge's name. Getting a token sends your phone's Apple push token to Expo |
-| **OpenAI**: the moderation model | Checks everything listed in "How posts, photos and messages are checked", and reported content again | Text (including **private messages**) and photos as links that expire after 120 seconds (the link's path contains your account ID). No names or emails |
+| **Expo** (EAS Update) | Delivers small updates to the app's code between App Store versions | Your phone's request for an update: the app's version and update channel, the platform, a random ID for the app on your phone that Expo's update service makes, and the request's IP address. Nothing about your account |
+| **OpenAI**: the moderation model | Checks everything listed in "How posts, photos and messages are checked", and reported content again | Text (including **private messages**) and photos as links that expire after 120 seconds (the link's path contains your account ID). No emails; your first name only when it's the thing being checked |
 | **OpenAI**: a general model, as the second opinion | Reads content the first check isn't sure about, and reported content, against the community rules | The same text and photos, plus a report's reason and up to 500 characters of the reporter's words. Sent with storage off |
 | **Google** (Google Workspace) | Our email: support@joinnewbie.com, privacy@joinnewbie.com, and club ownership proof sent by email | Whatever you send us by email |
 | **Apple** | The App Store; push delivery (above); turning a host's typed place text into map coordinates, and drawing the map; opening shared joinnewbie.com links in the app | Apple's own data about your App Store account (under Apple's privacy policy); the place text a host types; joinnewbie.com's app-link file (nothing about members) |
@@ -455,7 +469,7 @@ rules say).
   friend requests that were accepted, the decision on each thing you submitted, reports and
   their snapshots, and lifted restrictions. They stay until your account is deleted (reports
   and decisions about you stay longer, below).
-- **When you delete your account** (profile → delete account), it happens at once, with no
+- **When you delete your account** (profile → settings (the gear) → delete account), it happens at once, with no
   waiting period. We delete: your sign-in record and email, profile, birthday, photos (the
   files), interests, bio, Instagram handle, neighborhoods, settings, RSVPs, check-ins, badges and
   your dashboard, the events you host (upcoming ones are cancelled first, and everyone going gets
@@ -536,6 +550,8 @@ rules say).
   optional, 18–99; "any age" clears it). Only you see it.
 - **Show or hide the "you are here" dot**: "show me" on explore's map; to stop the app asking
   the iPhone at all, turn location off for newbie* in the iPhone's Settings.
+- **Turn app stats off** (or back on): settings → privacy and safety → "share app stats". Crash
+  reports still come to us when something breaks (see "Crash reports and app stats").
 - **Choose which badges show on your profile**: profile → badges.
 - **Choose notifications**: the bell's settings (your plans, people, discover), or turn them off
   in iOS settings. Mute a chat, a group or a club. Safety and account messages always come
@@ -549,7 +565,7 @@ rules say).
 - **Report something**: tap "…" on any profile, event, update, club, group, post, announcement,
   message or place.
 - **Ask for a review** of something of yours that was hidden or not approved.
-- **Delete your account**: profile → delete account. It shows what will be deleted and asks you to
+- **Delete your account**: profile → settings (the gear) → delete account. It shows what will be deleted and asks you to
   confirm once more.
 - **Ask us** for a copy of your data, a correction, deletion, or to change your side:
   privacy@joinnewbie.com.
@@ -573,8 +589,8 @@ by the CPRA ("CCPA").
 
 | CCPA category | What in newbie* | Disclosed for a business purpose to |
 |---|---|---|
-| Identifiers | Email address, account ID, push token, IP address (in hosting logs), a random ID for the app on your phone (app stats) | Supabase; the sign-in email service; Expo and Apple (push token); OpenAI (account ID inside photo links); Sentry (account ID); PostHog (account ID and the app's random ID) |
-| Personal information in Cal. Civ. Code 1798.80(e) | Name, email, job or school | Supabase; the sign-in email service |
+| Identifiers | Email address, account ID, push token, IP address (in hosting logs), a random ID for the app on your phone (app stats, and app updates) | Supabase; the sign-in email service; Expo and Apple (push token); Expo (the app updates' random ID); OpenAI (account ID inside photo links); Sentry (account ID); PostHog (account ID and the app's random ID) |
+| Personal information in Cal. Civ. Code 1798.80(e) | Name, email, job or school | Supabase; the sign-in email service; OpenAI (first name and job or school, for the check) |
 | Characteristics of protected classifications | Age (from your birthday); your side (girls' or guys'), which may relate to sex or gender | Supabase |
 | Internet or other electronic network activity | What you do in the app: RSVPs, check-ins, joins, saves, profiles opened, reads, mutes; crash reports and app stats | Supabase; Sentry and PostHog |
 | Geolocation data | **None precise.** Your city and the neighborhoods you pick (not "precise geolocation") | Supabase |
@@ -599,8 +615,8 @@ by the CPRA ("CCPA").
 - **Your rights** (above): to know, delete, correct, opt out of sale or sharing, limit the use of
   sensitive personal information, and not be discriminated against. Requests:
   privacy@joinnewbie.com.
-- **Notice at collection:** sign-up's "our promise" step links to this policy before anything is
-  sent to us.
+- **Notice at collection:** sign-up's "our promise" step links to this policy, and asks you to
+  agree to the automatic check, before anything is sent to us.
 - **Do Not Track:** newbie* is an app and doesn't track you across sites or apps, so there's
   nothing for a "Do Not Track" or Global Privacy Control signal to change.
 - **"Shine the Light"** (Cal. Civ. Code 1798.83): we don't disclose personal information to
