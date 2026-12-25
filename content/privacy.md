@@ -14,7 +14,7 @@ support@joinnewbie.com.
 
 - newbie* is for adults only (18 and over).
 - We ask for your email, birthday, first name, a photo, your city, which side is yours (the
-  girls' side or the guys' side), your interests and a short bio. You can add your Instagram, the
+  girls' side, the guys' side or the non-binary side), your interests and a short bio. You can add your Instagram, the
   neighborhoods you care about, and your hometown and job or school if you want to.
 - Your birthday stays private. Other members see an age, never the date. We use it to check
   you're 18, and 21 for events marked 21+.
@@ -56,7 +56,7 @@ support@joinnewbie.com.
 | **Terms you accepted** | Sign-up ("our promise") | Records which version of the terms you agreed to, and when |
 | **First name** | Sign-up (editable) | Shown on your profile, in who's going, in groups, clubs, chats and friend requests. Checked by the automatic check before others see it, like your bio: until it passes, others see your initial (or, after a change, your previous name) |
 | **Photos of you** (up to 6) | Sign-up (one) and edit profile; you pick them with the iPhone's photo picker | Shown on your profile so people can recognise you. An approved photo is needed before you can post, send friend requests or messages, or start a club |
-| **Side** (the girls' side or the guys' side) | Sign-up; only we can change it later, if you ask | Decides which events, clubs and groups you see and post to, and who you can friend and message (only your own side) |
+| **Side** (the girls' side, the guys' side or the non-binary side) | Sign-up; only we can change it later, if you ask | Decides which events, clubs and groups you see and post to, and who you can friend and message (only your own side) |
 | **City, and the month you moved there** | Sign-up (editable); you pick from a list of US cities. If yours isn't listed, you can tell us its name | To show what's on in your city, and "new to [city] since [month]" on your profile |
 | **A visit to another city** (optional) | When you tap your city on home, pick "visiting somewhere" and choose a city and dates (up to 2 weeks, starting up to 30 days ahead, one at a time) | From the moment you set it up, you can see that city's events and places, read its club pages and RSVP to its events on the visit's days; home switches to that city on the visit's first day (before it, home shows a "your trip to [city]" card). **Only you can see your visit**: not your friends, not other members, not our admins. When you RSVP to an event there, the people going and its host see "[your name] · visiting from [your city]" on who's going, for that event only. Ending a visit cancels the plans you made on it that haven't happened yet. Visits you've been on are kept for 8 days after they end, so you can't visit the same city again for 7 days; only the system reads them |
 | **Neighborhoods you pick** (up to 8, optional) | Sign-up ("which areas do you want to see first?") and settings, for cities that have a list | To show what's in those areas first. **Only you can see them**: not your friends, not other members, not our admins, and never on your profile. Cleared when you change city |
@@ -246,7 +246,7 @@ companies' own policies apply there.
 | **People on your side in the same group or club** | Your profile, your first name and first photo in its member list, and your posts in the group |
 | **People on your side who can see an event, group or club you're in** | Your first name and first photo among who's going (upcoming events), and your profile for 30 days if they tap you. Not while you're in "only people I've met" mode. Brand-new accounts (about their first 7 days) can't see people this way |
 | **People you went to an event with** | For 30 days after an event you both went to (same side only), you appear in its "say hi to people you met" list, with "add friend" |
-| **People on the other side** | Your profile only if you're going to the same event (until 30 days after it), if you host something they can see, or if they host something you're going to. In groups and clubs open to everyone, your first name and initial only: no photo, no profile, no friend request, no message |
+| **People on another side** | Your profile only if you're going to the same event (until 30 days after it), if you host something they can see, or if they host something you're going to. In groups and clubs open to everyone, your first name and initial only: no photo, no profile, no friend request, no message |
 | **Someone you send a friend request to** | Your profile, and where you met (the event, group or club) |
 | **Hosts** | Who's going to their event and who's on its waitlist, the profiles of people going for 30 days after it, and who checked in (they can correct it for 7 days). Not your age or birthday, including for 21+ events |
 | **People going to an event you RSVP to on a visit**, and its host | That you're visiting and the city you're visiting from ("maya · visiting from LA"), next to your name on that event's who's going. Not your visit's dates, and nothing on your profile. Before your visit's first day you show only once you RSVP, and a visitor who hasn't RSVPed sees how many are going, not who |
@@ -348,7 +348,7 @@ within a side.
   and not if you've muted the chat or turned "event chats" off in settings → notifications.
 - **Who can read it:** the people in it, and newbie*'s admins, as for groups (unlike private
   messages between friends). The chat says so, under the pinned note: "people going and newbie*
-  can read this chat". People going on the other side can't, and people who aren't going see
+  can read this chat". People going on another side can't, and people who aren't going see
   only that there's a chat.
 - **Report and block** work as in groups. If you've blocked someone, or they've blocked you,
   neither of you sees the other's messages. The host or our admins can remove a message, or
@@ -605,7 +605,7 @@ by the CPRA ("CCPA").
 |---|---|---|
 | Identifiers | Email address, account ID, push token, IP address (in hosting logs), a random ID for the app on your phone (app stats, and app updates) | Supabase; the sign-in email service; Expo and Apple (push token); Expo (the app updates' random ID); OpenAI (account ID inside photo links); Sentry (account ID); PostHog (account ID and the app's random ID) |
 | Personal information in Cal. Civ. Code 1798.80(e) | Name, email, job or school | Supabase; the sign-in email service; OpenAI (first name and job or school, for the check) |
-| Characteristics of protected classifications | Age (from your birthday); your side (girls' or guys'), which may relate to sex or gender | Supabase |
+| Characteristics of protected classifications | Age (from your birthday); your side (girls', guys' or non-binary), which may relate to sex or gender | Supabase |
 | Internet or other electronic network activity | What you do in the app: RSVPs, check-ins, joins, saves, profiles opened, reads, mutes; crash reports and app stats | Supabase; Sentry and PostHog |
 | Geolocation data | **None precise.** Your city and the neighborhoods you pick (not "precise geolocation") | Supabase |
 | Audio, electronic, visual or similar | Photos you upload | Supabase; OpenAI |

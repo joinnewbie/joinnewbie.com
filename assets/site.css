@@ -1,5 +1,5 @@
 /* joinnewbie.com. Colors and type from the app's DESIGN.md. The site is gender neutral:
-   pink and blue only ever appear together, never one alone. */
+   pink, blue and the non-binary side's lilac (--purple) are never used alone. */
 
 @font-face {
   /* Rounded fallback for browsers without SF Pro Rounded (ui-rounded). Self-hosted, no font CDN. */
@@ -17,6 +17,7 @@
   --sky: #E2F1FF;          /* the very pale blue top, lighter than the guys' side blue */
   --pink: #FFD0FD;
   --blue: #A7D7FF;
+  --purple: #DACBFF;
   --coral: #FFA060;
   --coral-text: #C04D00;
   --danger-light: #FDE7E4;
@@ -105,10 +106,11 @@ a { color: inherit; }
 .step h3 { font: 700 22px/1.2 var(--head); margin: 0 0 6px; }
 .step p { margin: 0; font-size: 16px; color: var(--muted); }
 
-.sides { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.sides { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .side { border-radius: 28px; padding: 34px; }
 .side.girls { background: var(--pink); }
 .side.guys { background: var(--blue); }
+.side.nonbinary { background: var(--purple); }
 .side h3 { font: 700 30px var(--head); margin: 0 0 8px; }
 .side p { margin: 0; font-size: 17px; }
 .sm { color: var(--muted); font-size: 15px; }

@@ -1,5 +1,5 @@
 /* Lucy's admin page. Colors from docs/reference/DESIGN.md; system fonts only. */
-:root { --navy:#040634; --cream:#FFF9DF; --white:#fff; --coral:#FFA060; --coral-text:#C04D00; --pink:#FFD0FD; --blue:#A7D7FF;
+:root { --navy:#040634; --cream:#FFF9DF; --white:#fff; --coral:#FFA060; --coral-text:#C04D00; --pink:#FFD0FD; --blue:#A7D7FF; --purple:#DACBFF;
   --muted:#4A4C6E; --line:#E6E0C8; --danger:#B42318; --danger-light:#FDE7E4; --green:#26602A;
   --heading: ui-rounded, "SF Pro Rounded", -apple-system, sans-serif; --text: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
 * { box-sizing: border-box; }
@@ -54,7 +54,7 @@ table.mini td:last-child { text-align: right; font-variant-numeric: tabular-nums
 .people input[type="checkbox"] { width: 22px; height: 22px; min-height: 0; accent-color: var(--navy); }
 .people label.check { margin: 0; display: grid; place-items: center; min-width: 44px; min-height: 44px; }
 .tag { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; background: var(--cream); white-space: nowrap; }
-.tag.women { background: var(--pink); } .tag.men { background: var(--blue); }
+.tag.women { background: var(--pink); } .tag.men { background: var(--blue); } .tag.nonbinary { background: var(--purple); }
 .tag.asked { background: var(--cream); } .tag.picked { background: var(--coral); } .tag.invited { background: var(--navy); color: var(--cream); }
 .tag.no { background: var(--danger-light); color: var(--danger); }
 .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }

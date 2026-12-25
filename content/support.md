@@ -33,11 +33,11 @@ app and you're in. It's the same for signing up and signing back in.
 Adults 18 and over. We ask for your birthday when you sign up. Your profile shows your age,
 never your birthday.
 
-### what are the two sides?
+### what are the three sides?
 
-newbie\* is for making friends. There's a girls' side and a guys' side, and each has its own
-events, groups and vibe. Join the side that fits you. Events and clubs for everyone show on both
-sides.
+newbie\* is for making friends. There's a girls' side, a guys' side and a non-binary side, and each
+has its own events, groups and vibe. Join the side that fits you. Events and clubs for everyone
+show on all sides.
 
 ### can i change my side?
 
@@ -108,7 +108,7 @@ Tap "+" in the middle of the tab bar and pick:
 - **an activity**: a quick invite for your side, like "anyone want to play basketball at 7?".
   Meet somewhere public.
 - **a place**: a spot you genuinely recommend. Places never show who added them, and they show
-  on both sides.
+  on all sides.
 
 You need an approved photo of yourself on your profile before you can post.
 
@@ -204,7 +204,7 @@ screen). You run the club from your own newbie\* account, so you'll need an appr
 yourself first. Then:
 
 1. Tell us about your club: name, what kind, where you meet, and who can join (everyone, girls
-   only or guys only).
+   only, guys only or non-binary only).
 2. Add a logo, a banner photo, a short "about", and your Instagram and website.
 3. **Show us it's your club,** so nobody can pretend to run a club they don't. Message us from
    the club's Instagram, use an email at the club's website, or tell us another way and we'll get
@@ -213,7 +213,7 @@ yourself first. Then:
 A real person checks that the club is yours before it goes live, usually within a day. If the app
 offers to email a code to an address at the club's website, typing in that code confirms it right
 away instead. You can start one
-club a week. A club for both sides needs you to be past your first two weeks.
+club a week. A club for all sides needs you to be past your first two weeks.
 
 ### how do i add co-organizers?
 

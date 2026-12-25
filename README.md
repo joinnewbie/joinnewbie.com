@@ -5,7 +5,7 @@ The newbie\* website: a static site for GitHub Pages, built from the approved de
 
 | Page | What it is |
 |---|---|
-| `/` | Landing page: hero, how it works, the two sides, run a club, for businesses |
+| `/` | Landing page: hero, how it works, the three sides, run a club, for businesses |
 | `/business/` | Business inquiries. The form opens the visitor's email app with a message to partners@joinnewbie.com (no backend, no form service) |
 | `/support/` | Help and contact (Apple's Support URL) |
 | `/privacy/` | Privacy policy (Apple's Privacy Policy URL) |
@@ -18,7 +18,7 @@ The four text pages went live without the "draft, pending legal review" label on
 
 - **No tracking.** No analytics, ads, pixels, cookies or third-party scripts, fonts or images.
   Everything is served from this repo. `npm run check` fails the build if any appear.
-- **Gender neutral.** Pink and blue only ever appear together, never one alone. Coral and navy
+- **Gender neutral.** Pink, blue and the non-binary side's lilac are never used alone. Coral and navy
   are the site's colors.
 - Colors and type follow the app's `DESIGN.md`. Lowercase headings and buttons.
 

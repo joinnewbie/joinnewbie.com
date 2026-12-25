@@ -28,16 +28,16 @@ You sign in with a code we email you; there's no password. Keep your email accou
 anyone who can read your email can sign in as you. If you think someone else has used your
 account, write to support@joinnewbie.com.
 
-## 4. The girls' side and the guys' side
+## 4. The girls' side, the guys' side and the non-binary side
 
-- **When you join, you pick the girls' side or the guys' side.** Join the side that fits you.
+- **When you join, you pick the girls' side, the guys' side or the non-binary side.** Join the side that fits you.
   Each side has its own events, groups and vibe. Events, activities, clubs and groups can be for
-  one side ("girls only", "guys only") or for everyone. You see your side's and everyone's.
+  one side ("girls only", "guys only", "non-binary only") or for everyone. You see your side's and everyone's.
 - **Friends and messages stay on your side.** You can only send a friend request to, and
-  message, someone on your side. In clubs and groups for everyone, people from the other side
+  message, someone on your side. In clubs and groups for everyone, people from another side
   show by first name and initial only.
-- **Your side is your choice.** We don't check identity, sex or gender. A "girls only" or "guys
-  only" event, club or group means only members on that side can see and join it. It doesn't
+- **Your side is your choice.** We don't check identity, sex or gender. A "girls only", "guys
+  only" or "non-binary only" event, club or group means only members on that side can see and join it. It doesn't
   guarantee who will be there in person, or who is on the other end of a message.
 - **You can't change your side yourself after joining.** Write to support@joinnewbie.com and
   we'll sort it out. If we change it, your RSVPs to events that aren't for your new side, any
