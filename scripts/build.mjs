@@ -24,7 +24,7 @@ const SITE = {
   // the site without it. Set it only when Jonny publishes the waitlist, then build, check, commit.
   // For a local preview, set WAITLIST_API instead (never committed: `npm run check` fails any
   // origin that isn't https or is localhost).
-  waitlistApi: '',
+  waitlistApi: 'https://dnqqnqaokqpquxginzdx.supabase.co/functions/v1/waitlist',
 };
 
 // The waitlist (the waitlist repo's docs/lucy/WAITLIST.md, "On joinnewbie.com"): the form at the
