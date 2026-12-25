@@ -649,9 +649,10 @@ children.
 On iPhones with iOS 26 or later, the app asks Apple whether you're 18 or over when you first open
 it, and may ask again later. Apple may ask you before it answers. The app gets an age range, never
 your birthday, and uses it only on your phone: it isn't sent to us or anyone else. If Apple says
-you're under 18, you can't use newbie* on that phone. If you already have an account, you're signed
-out there, and the account isn't deleted. If Apple gives no answer, the birthday you enter decides,
-unless Apple has already said on that phone that you're under 18.
+you're under 18, you can't use newbie* on that phone until Apple says you're 18 or over. If you
+already have an account, you're signed out there, and the account isn't deleted. If Apple gives no
+answer, the birthday you enter decides, unless Apple has already said on that phone that you're
+under 18.
 
 ## Security
 
