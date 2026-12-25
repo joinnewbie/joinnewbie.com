@@ -62,8 +62,12 @@ city and neighborhoods.
 
 ### do you use my location?
 
-No. newbie\* knows your city and nothing more. The map on explore shows events, clubs and
-places, never people, and it doesn't use your phone's location.
+Only if you ask, and only on your phone. On explore's map, tap the arrow ("show me") and your
+iPhone asks if newbie\* can use your location. Say yes, and you'll see a dot where you are. Your
+location is never sent to us, stored or shown to anyone. Tap the arrow again to hide the dot.
+
+If you say no, or never tap it, the map stays on the neighborhoods you picked, or your city. The
+map shows events, clubs and places, never other people.
 
 
 ## events and plans
@@ -159,12 +163,16 @@ ignore a request, they aren't told, and they can't ask again for 30 days.
 ### when can i message someone?
 
 Once you're friends: one of you sends a request and the other accepts. Nobody can message you
-until you've both said yes. Chats are text for now. Tap "+" in a chat to share an event or a
-place. Photos in chats are coming later.
+one to one until you've both said yes. Tap "+" in a chat to send a photo, or to share an
+event or a place.
 
-Messages are checked automatically before they arrive. Nobody at newbie\* reads your chats
-unless a message is reported. To take back a message you sent, touch and hold it, then tap
-"unsend".
+When you're going to a one-time event, you can also write in its chat with the people going on
+your side. It's text only, and it's open from a day before the event to a day after.
+
+Messages, photos included, are checked automatically before they arrive. Nobody at newbie\*
+reads your chats with friends unless a message is reported. Our admins can read event chats, as
+they can groups. To take back a message you sent, touch and hold
+it, then tap "unsend".
 
 ### how do i mute a chat, a group or a club?
 
@@ -202,7 +210,9 @@ yourself first. Then:
    the club's Instagram, use an email at the club's website, or tell us another way and we'll get
    in touch.
 
-A real person checks every club before it goes live, usually within a day. You can start one
+A real person checks that the club is yours before it goes live, usually within a day. If the app
+offers to email a code to an address at the club's website, typing in that code confirms it right
+away instead. You can start one
 club a week. A club for all sides needs you to be past your first two weeks.
 
 ### how do i add co-organizers?
@@ -323,18 +333,24 @@ It shows what will be deleted, then asks you once more. It happens right away an
 **What's deleted:** your profile, photos, birthday and email; your spots at upcoming events
 (they go to the next person waiting); the events you host (upcoming ones are canceled and
 people going are told); your friends and friend requests; your chats, including the other
-person's messages in them; your groups and the posts you wrote in them; your notifications,
-blocks and the reports you sent.
+person's messages in them; your place in groups and the posts you wrote in them; your
+notifications and blocks.
 
 **Good to know:**
 
 - **Clubs you own** go to one of the club's admins. If it has none, the club closes and its
   upcoming events are canceled. To choose who takes over, hand the club to an admin first.
+- **Groups you started** go to the group's longest-standing member. If nobody is left, the group
+  closes.
 - **Places you posted** that are live stay up. They never showed your name.
 - **Announcements you sent** for a club stay as the club's.
-- Reports other members sent, and our records of moderation decisions, are kept for safety,
-  with no fixed end date (copies of reported photos go 180 days after the report is closed). Anything in those records that could quote what you wrote is removed when
-  your account is deleted.
+- **Reports you sent** stay, without your name, so we can still act on them.
+- **Reports other members sent about you** stay, with their snapshots of what was reported, for
+  safety and with no fixed end date (copies of reported profile, event, place and club photos go
+  180 days after the report is closed; a reported photo from a chat or group stays with the
+  report).
+- **Our log of moderation decisions** about what you posted stays too. When your account is
+  deleted, we remove anything in it that could quote you.
 - You can sign up again with the same email, as a new account, unless the account was banned.
   A ban stays with the email even after the account is deleted (see "my account is suspended"
   below).

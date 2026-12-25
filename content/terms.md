@@ -20,7 +20,7 @@ when.
   under 18 sign up. If we learn you're under 18, we'll close your account.
 - **Events with alcohol are for members 21 and older** (section 7).
 - **One account per person**, with your real first name and real, recent photos of you.
-- **You can't use newbie* if we've banned you**, or if the law doesn't allow you to.
+- **You can't use newbie\* if we've banned you**, or if the law doesn't allow you to.
 
 ## 3. Your account
 
@@ -45,7 +45,7 @@ account, write to support@joinnewbie.com.
   by event changes are told.
 - **Choosing a side to get into spaces meant for others** breaks these terms and can get you
   banned.
-- **newbie* is for making friends.** The sides don't promise anything about who you'll meet;
+- **newbie\* is for making friends.** The sides don't promise anything about who you'll meet;
   unwanted advances break the community rules (section 16).
 
 ### Visiting another city
@@ -109,7 +109,7 @@ that you're visiting from your home city once you RSVP. Section 6 applies to eve
 
 ### Events found by newbie*
 
-Some events in newbie* are **found by newbie*** from public listings, such as a city's park
+Some events in newbie* are **found by newbie\*** from public listings, such as a city's park
 calendar or an official event listing, so there's something to do in every city. newbie*
 doesn't organize, host, run or attend these events, and doesn't check their venues, organizers
 or the people who go. The details come from the original listing and can change or be wrong:
@@ -129,7 +129,7 @@ to the event. Everything in section 6 applies to found events too.
 
 - **Paid events are fine**, with an honest ticket link: the real price, and a link to where
   tickets are actually sold.
-- **newbie* doesn't sell tickets or take payments**, and takes no share of ticket sales. A
+- **newbie\* doesn't sell tickets or take payments**, and takes no share of ticket sales. A
   ticket link opens a page run by the host or another company. What you buy there is between
   you and them, under their terms, including refunds.
 - **Who can add a ticket link.** Today, organizers we approve, verified clubs (on their own
@@ -144,7 +144,8 @@ to the event. Everything in section 6 applies to found events too.
   member with their own account. There are no shared club logins.
 - **Show us the club is yours.** Before a club goes live, its owner proves they run it: a message
   from the club's Instagram, or an email from an address at the club's website. A person at
-  newbie* checks it. Don't start a club for a group, business or brand you don't run.
+  newbie* checks it, or, where the app offers it, you confirm with a code we email to an address
+  at the club's website. Don't start a club for a group, business or brand you don't run.
 - **Joining a club.** Members join a club to see its events and announcements; joining a club
   also joins its group (section 10). A club can be for one side or for everyone.
 - **Organizers are responsible for their club**: its page (name, description, logo, banner,
@@ -164,8 +165,11 @@ to the event. Everything in section 6 applies to found events too.
 
 ## 10. Groups
 
-- **Groups belong to a club or to a repeating event.** A club's group is run by its organizers; a
-  repeating event's group by its host. Members start no groups of their own at launch.
+- **Groups belong to a club or a repeating event, or are started by a member.** A club's group is
+  run by its organizers, a repeating event's group by its host, and a member's group by the member
+  who started it.
+- **Starting a group.** Any member with an approved photo can start one, for people on their side:
+  anyone in their city, or only people who are invited. It's checked before anyone else sees it.
 - **Members can post** in their groups once they have an approved photo. Posts are checked
   before anyone else sees them. Club announcements show in the club's group.
 - **Group admins can** pin and remove posts, and remove or block members from the group.
@@ -177,11 +181,14 @@ to the event. Everything in section 6 applies to found events too.
   to the same event as you (or within 30 days after it), or who's in the same group or club. In
   settings you can open it to anyone on your side. Either way, requests stay on your side.
   Ignoring a request is silent. Unfriending is silent.
-- **Messages** are between friends only. You can send text, and share an event or a place. No
-  photos in chats at launch. Each message is checked by an automatic service before it arrives;
+- **One-to-one messages** are between friends only. You can send text and photos, and share an event or
+  a place. Each message, photos included, is checked by an automatic service before it arrives;
   a message that breaks the community rules isn't delivered, and if the check isn't available,
   messages wait and may not be sent.
-- **Nobody at newbie* reads your messages** unless one is reported. A reported message is kept,
+- **Event chats.** People going to a one-time event, and its host, can write in its chat, each side
+  in its own. It's text only, open from a day before the event to a day after, and each message is
+  checked before it shows. The people in the chat can read it, and so can newbie*'s admins.
+- **Nobody at newbie\* reads your messages to friends** unless one is reported. A reported message is kept,
   as it was when reported, for our team to review, even if it's later unsent.
 - **You can unsend** your own messages, mute a chat, or report or block the other person from
   the chat. A block hides the chat for both of you.
@@ -225,9 +232,12 @@ going.
 
 ## 14. The map and your location
 
-- **newbie* doesn't use your phone's location.** You pick your city, and if you like, the
+- **newbie\* doesn't collect your location.** You pick your city, and if you like, the
   neighborhoods you want to see first. "Near you" means your city and your chosen
   neighborhoods.
+- **Seeing yourself on the map is optional.** If you tap "show me" (the arrow on explore's map)
+  and allow it, your phone shows a dot where you are. Your location stays on your phone: it's
+  never sent to us, stored or shown to other members.
 - **The map** on explore shows events, clubs and places, never people. Where a pin goes comes
   from the place written on the event or place, so it can be approximate or wrong. Check the
   address before you go.
@@ -239,9 +249,9 @@ going.
   activities, club pages, posts, announcements, places and messages.
 - **You give us permission** to store, display, resize and check that content, and to show it
   to the members who are allowed to see it (a message only to the person you sent it to), for
-  as long as it's on newbie*. Places you post, and announcements you post for a club, stay after
-  you delete your account (places without your name; announcements as the club's), so the
-  permission for them continues. When you delete anything else, or your account, the permission
+  as long as it's on newbie*. Places you post, announcements you post for a club, and the
+  page of a club or group that continues without you stay after you delete your account (places
+  without your name; announcements as the club's), so the permission for them continues. When you delete anything else, or your account, the permission
   ends, apart from copies in backups until they expire and snapshots kept with reports.
 - **Only post what you have the right to post.** Photos on your profile must be of you. Photos
   of places, covers, logos and banners must be yours to share. Ask before posting a photo with
@@ -275,9 +285,9 @@ We have no tolerance for objectionable content or abusive people. If you post so
 
 - **You can report** anything in the app: a profile, event, activity, update, photo, club, group,
   post, announcement, message, friend request or place. Tap "…" and pick a reason. Reports are
-  private: the person you report isn't told who reported them. Reports about content are checked
-  again automatically and may be hidden at once; reports about a person always go to a person at
-  newbie*, usually within a day.
+  private: the person you report isn't told who reported them. Reported content is checked
+  again automatically and may be hidden at once. Every report, about content or about a person,
+  goes to a person at newbie*, usually within a day.
 - **You can block** anyone you've come across in newbie*. You're hidden from each other
   everywhere, right away: profiles, chats (which disappear for both of you), and each other's
   posts and names in groups. A block ends a friendship and any friend request. If you block a
@@ -336,7 +346,7 @@ change matters, we'll tell you in the app before it takes effect.
 
 ## 22. Legal terms
 
-**newbie* as it is.** newbie* is provided "as is" and "as available". To the fullest extent the
+**newbie\* as it is.** newbie* is provided "as is" and "as available". To the fullest extent the
 law allows, newbie LLC makes no promises or warranties, express or implied, including that
 newbie* will be uninterrupted, error-free or secure; that events, places, listings or profiles
 are accurate; or about the conduct of any member, host, club, venue or organizer. Some states
