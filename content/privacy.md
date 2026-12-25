@@ -204,8 +204,9 @@ What stays on your phone: your sign-in session, unfinished drafts (sign-up answe
 you're writing), the events "bring a friend?" has already shown for, and an image cache of photos
 you've seen. Signing out wipes the session, drafts and cache. A few small notes about the app
 itself stay after signing out, on the phone only and never sent to us: your light or dark
-choice; whether you've hidden "your first week" and which of its items it has already shown
-ticked; and when the phone last showed Apple's rating prompt (or you last reported, blocked or
+choice; that the app has asked Apple whether you're 18 or over (or how many times asking failed),
+or that Apple said you're under 18; whether you've hidden "your first week" and which of its items
+it has already shown ticked; and when the phone last showed Apple's rating prompt (or you last reported, blocked or
 canceled a plan, so it doesn't ask right after). "Your first week" works out its items from what
 newbie* already knows (your RSVPs, events you host, friends and friend requests); it stores
 nothing new on our servers.
@@ -644,6 +645,13 @@ long we keep it"). Our database refuses any birthday under 18 too. If we learn t
 under 18 has an account, we close it. Tell us at privacy@joinnewbie.com, or report them in the
 app ("they might be under 18" alerts our admins at once). We don't knowingly collect data from
 children.
+
+On iPhones with iOS 26 or later, the app asks Apple whether you're 18 or over when you first open
+it, and may ask again later. Apple may ask you before it answers. The app gets an age range, never
+your birthday, and uses it only on your phone: it isn't sent to us or anyone else. If Apple says
+you're under 18, you can't use newbie* on that phone. If you already have an account, you're signed
+out there, and the account isn't deleted. If Apple gives no answer, the birthday you enter decides,
+unless Apple has already said on that phone that you're under 18.
 
 ## Security
 
